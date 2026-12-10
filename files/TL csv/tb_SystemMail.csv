@@ -174,3 +174,10 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5	Unkown6	Unkown7
 200	11	3	Chloe	[Battle Room] Participation Reward	Your participation reward for [Battle Room] has arrived.<br><br>The Starry Forest League is sending you a reward as a token of our gratitude.<br>Please check the attached items.	Icon/Mail/SendImage_System	
 245	18	14	Chloe	[Overclock] Failure Reward	You failed the Overclock, but here is a modest predetermined reward.	Icon/Mail/SendImage_System	
 246	19	15	Chloe	[Mini Game] Reward	You scored {0} points in the mini game, so we're giving you a reward.	Icon/Mail/SendImage_System	
+102	20	1	Chloe	[Ranking] Monthly Challenge 1st Place Reward	You achieved 1st place in the Monthly Challenge Ranking.<br>This is a reward for the SoulWorker who set the best record. Please check the attached items.	Icon/Mail/SendImage_System	
+103	20	2	Chloe	[Ranking] Monthly Challenge 2nd Place Reward	You achieved 2nd place in the Monthly Challenge Ranking.<br>We have sent your reward, so please check the attached items.	Icon/Mail/SendImage_System	
+104	20	3	Chloe	[Ranking] Monthly Challenge 3rd Place Reward	You achieved 3rd place in the Monthly Challenge Ranking.<br>We have sent your reward, so please check the attached items.	Icon/Mail/SendImage_System	
+105	20	4	Chloe	[Ranking] Monthly Challenge 4th-5th Place Reward	You achieved 4th-5th place in the Monthly Challenge Ranking.<br>We have sent your ranking reward, so please check the attached items.	Icon/Mail/SendImage_System	
+106	20	5	Chloe	[Ranking] Monthly Challenge 6th-10th Place Reward	You achieved 6th-10th place in the Monthly Challenge Ranking.<br>We have sent your ranking reward, so please check the attached items.	Icon/Mail/SendImage_System	
+107	20	6	Chloe	[Ranking] Monthly Challenge Participation Reward	We have sent your Monthly Challenge Ranking participation reward. Please check the attached items.	Icon/Mail/SendImage_System	
+108	20	0	Chloe	[Ranking] Monthly Challenge Reward	Your Monthly Challenge Ranking reward has arrived.<br>We have sent your reward, so please check the attached items.	Icon/Mail/SendImage_System	

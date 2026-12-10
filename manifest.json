@@ -1,7 +1,7 @@
 {
-  "version": "2026.1121.0929",
-  "released": "2026-11-20T23:29:33Z",
-  "notes": "fix JP source typos",
+  "version": "2026.1210.1814",
+  "released": "2026-12-10T09:14:29Z",
+  "notes": "bad kar",
   "files": [
     {
       "path": "TL csv/tb_Achievement_Script.csv",
@@ -47,8 +47,8 @@
     },
     {
       "path": "TL csv/tb_Monster_script.csv",
-      "size": 118505,
-      "sha256": "c9a5135cfcebfd83ed4aa8ae75af07be27e6b3ae39d4dfa3ac02b346035904ba",
+      "size": 118572,
+      "sha256": "20025284e55123b19fffe6961b3c02e3fd20c9844a1a12bc73584afc77858e9b",
       "kind": "translation"
     },
     {
@@ -65,8 +65,8 @@
     },
     {
       "path": "TL csv/tb_Shop_String.csv",
-      "size": 6951,
-      "sha256": "aa5624b8a545259357ee39597c4b62f277fa6d0916ce32ae1e126f51ee9ac689",
+      "size": 6974,
+      "sha256": "1abfd931a71ff5fd9b70182573313f306fbfd6ffe9b05bfb58200d0fd226548b",
       "kind": "translation"
     },
     {
@@ -83,14 +83,14 @@
     },
     {
       "path": "TL csv/tb_SystemMail.csv",
-      "size": 29422,
-      "sha256": "f6bbc9db7c5b573b7c59d58c5565a2f8c29c7c9d90b32b602c50a6deae9779e1",
+      "size": 30930,
+      "sha256": "d6574df8eb2da4f0f7312cf553681d2b142a090714af8bf25b2d816eb82d4d70",
       "kind": "translation"
     },
     {
       "path": "TL csv/tb_Title_String.csv",
-      "size": 121737,
-      "sha256": "6649ce01711106241a7b2b7d9810639948b8842dfa37e7fe6bebdb27d119d0a9",
+      "size": 123648,
+      "sha256": "4cf821b41016c538a61a1fb1f6b301201648b620f5785a1967dbae1aff89280b",
       "kind": "translation"
     },
     {
@@ -101,35 +101,47 @@
     },
     {
       "path": "TL csv/tb_UI_String.csv",
-      "size": 734950,
-      "sha256": "73d891095387632454295905806c4774953b27b508d0789d116113cf0a390dc3",
+      "size": 741158,
+      "sha256": "fc6e197384d215d742983e5b6a800de1899b2a36b97c334f9ace55feb9731af3",
       "kind": "translation",
       "patches": [
         {
+          "from": "73d891095387632454295905806c4774953b27b508d0789d116113cf0a390dc3",
+          "path": "patches/TL csv/tb_UI_String.csv.73d891095387.rp",
+          "size": 2237,
+          "sha256": "bf2d6fab1d747e4619926e5baebb1875413906e482c1017c25c21f44a6164ad9"
+        },
+        {
           "from": "16bd2c5312932fc9806fd214721599cb62ad4a7e0bd8c5ba778c027b14138a21",
           "path": "patches/TL csv/tb_UI_String.csv.16bd2c531293.rp",
-          "size": 934,
-          "sha256": "7dc29fe8e0ab4e17ee4a1a549cc71bf30581fc4c30ffd3a4be4c8aed494a2014"
+          "size": 2972,
+          "sha256": "a05a8fdcda60535a08fd2c2bb58054fdb06def51afa41ecdcdef503bd23512e0"
         }
       ]
     },
     {
       "path": "TL csv/tb_item_script.csv",
-      "size": 11861182,
-      "sha256": "5fb1de4438b001aed3f75825ed03c5b87551c9521a69e074c062be1b8425f71d",
+      "size": 11914008,
+      "sha256": "0b8a8d4aab02572445dfa5978d122a5d1f98ff62f98edff4e642f0a9e344af1f",
       "kind": "translation",
       "patches": [
         {
+          "from": "5fb1de4438b001aed3f75825ed03c5b87551c9521a69e074c062be1b8425f71d",
+          "path": "patches/TL csv/tb_item_script.csv.5fb1de4438b0.rp",
+          "size": 22413,
+          "sha256": "11400d4be825ab5f8dcd4a10af4f03d03d37da0965dcfb27d5aa5d6e2da0a100"
+        },
+        {
           "from": "31efd95df7df4c46c94c551bb6079d5f828d5750dfafa44b383cb014d8855449",
           "path": "patches/TL csv/tb_item_script.csv.31efd95df7df.rp",
-          "size": 261,
-          "sha256": "a155ece91c4a34864e94523280f9ed5967da73cf0c9ed9ec3a51f1c2825b3f42"
+          "size": 22532,
+          "sha256": "35e4a00df73dbb229822ec60c820c2495ad73fb3c5982a28cd79bab62f1856e4"
         },
         {
           "from": "13929ba6243446e1e683465592f8b1c3b59ad36e67b5a35e940bcb0399d3a871",
           "path": "patches/TL csv/tb_item_script.csv.13929ba62434.rp",
-          "size": 1218,
-          "sha256": "4afb5db5cad3d22dda0dcc456a2f489f9c9f461b4ec1c94b20c83a5ba27fe195"
+          "size": 23400,
+          "sha256": "f13a39b607e19d4f4474c18055532c3508d454d7cc96e1800228c4a83123ec97"
         }
       ]
     },
