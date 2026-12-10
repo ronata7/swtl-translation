@@ -1,7 +1,7 @@
 {
-  "version": "2026.1210.1814",
-  "released": "2026-12-10T09:14:29Z",
-  "notes": "bad kar",
+  "version": "2026.1211.0852",
+  "released": "2026-12-10T23:52:06Z",
+  "notes": "kar work",
   "files": [
     {
       "path": "TL csv/tb_Achievement_Script.csv",
@@ -71,9 +71,17 @@
     },
     {
       "path": "TL csv/tb_Skill_Script.csv",
-      "size": 1145670,
-      "sha256": "a0ac1cd5df6f416abc92463fbba1e6628b4b120422dc14642c3cecc98cf86975",
-      "kind": "translation"
+      "size": 1145460,
+      "sha256": "2c57907fa1a5c8a0f8f918cb45740edb122b630697fea71c1a207a3c73cfcc45",
+      "kind": "translation",
+      "patches": [
+        {
+          "from": "a0ac1cd5df6f416abc92463fbba1e6628b4b120422dc14642c3cecc98cf86975",
+          "path": "patches/TL csv/tb_Skill_Script.csv.a0ac1cd5df6f.rp",
+          "size": 3017,
+          "sha256": "e1d966d7ce32307be6fd4ef2aafc678f60233ff371c13622bf84ca0497c80c33"
+        }
+      ]
     },
     {
       "path": "TL csv/tb_Speech_String.csv",
@@ -101,47 +109,59 @@
     },
     {
       "path": "TL csv/tb_UI_String.csv",
-      "size": 741158,
-      "sha256": "fc6e197384d215d742983e5b6a800de1899b2a36b97c334f9ace55feb9731af3",
+      "size": 741070,
+      "sha256": "a2375c76d2e402053defbe2b551c1cf9ecc3ce8ce8f2157e532853228432e580",
       "kind": "translation",
       "patches": [
         {
+          "from": "fc6e197384d215d742983e5b6a800de1899b2a36b97c334f9ace55feb9731af3",
+          "path": "patches/TL csv/tb_UI_String.csv.fc6e197384d2.rp",
+          "size": 1261,
+          "sha256": "955ea82b846ba4e36011fdd5045f891028fdbe0ee53744d4fd7ab593425bd496"
+        },
+        {
           "from": "73d891095387632454295905806c4774953b27b508d0789d116113cf0a390dc3",
           "path": "patches/TL csv/tb_UI_String.csv.73d891095387.rp",
-          "size": 2237,
-          "sha256": "bf2d6fab1d747e4619926e5baebb1875413906e482c1017c25c21f44a6164ad9"
+          "size": 3171,
+          "sha256": "61b18f60dc55c8735fedfa85a69d0bc869432b300a061c917421ddab51d7e18f"
         },
         {
           "from": "16bd2c5312932fc9806fd214721599cb62ad4a7e0bd8c5ba778c027b14138a21",
           "path": "patches/TL csv/tb_UI_String.csv.16bd2c531293.rp",
-          "size": 2972,
-          "sha256": "a05a8fdcda60535a08fd2c2bb58054fdb06def51afa41ecdcdef503bd23512e0"
+          "size": 3783,
+          "sha256": "d40c4bf1570240a96f63e60a3c71044ea0c331695ef676d3d527d8e76701a067"
         }
       ]
     },
     {
       "path": "TL csv/tb_item_script.csv",
-      "size": 11914008,
-      "sha256": "0b8a8d4aab02572445dfa5978d122a5d1f98ff62f98edff4e642f0a9e344af1f",
+      "size": 11906958,
+      "sha256": "c5dc97dff3c57f91a00ace25f8d417adc6fdb4c9e384453b609d045bb6ce82a7",
       "kind": "translation",
       "patches": [
         {
+          "from": "0b8a8d4aab02572445dfa5978d122a5d1f98ff62f98edff4e642f0a9e344af1f",
+          "path": "patches/TL csv/tb_item_script.csv.0b8a8d4aab02.rp",
+          "size": 17191,
+          "sha256": "21eee2a0504a93edfc051a83ce98f611a2314bade8418c88f6001a06d1414068"
+        },
+        {
           "from": "5fb1de4438b001aed3f75825ed03c5b87551c9521a69e074c062be1b8425f71d",
           "path": "patches/TL csv/tb_item_script.csv.5fb1de4438b0.rp",
-          "size": 22413,
-          "sha256": "11400d4be825ab5f8dcd4a10af4f03d03d37da0965dcfb27d5aa5d6e2da0a100"
+          "size": 39528,
+          "sha256": "350a11bb18df02951d57b299bbee36d940fe74319b51d0efe455a74d653c12ed"
         },
         {
           "from": "31efd95df7df4c46c94c551bb6079d5f828d5750dfafa44b383cb014d8855449",
           "path": "patches/TL csv/tb_item_script.csv.31efd95df7df.rp",
-          "size": 22532,
-          "sha256": "35e4a00df73dbb229822ec60c820c2495ad73fb3c5982a28cd79bab62f1856e4"
+          "size": 39641,
+          "sha256": "4937bb619360c401719652ca23f89f1decac053f96f54dff9c1e9863214893c1"
         },
         {
           "from": "13929ba6243446e1e683465592f8b1c3b59ad36e67b5a35e940bcb0399d3a871",
           "path": "patches/TL csv/tb_item_script.csv.13929ba62434.rp",
-          "size": 23400,
-          "sha256": "f13a39b607e19d4f4474c18055532c3508d454d7cc96e1800228c4a83123ec97"
+          "size": 40073,
+          "sha256": "2ad1bf18376ed8fe3f7d56c8980dc5c2d8c927aacb17fb6662a2c1d48d342cb4"
         }
       ]
     },

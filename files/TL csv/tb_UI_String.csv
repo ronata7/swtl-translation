@@ -3204,9 +3204,9 @@ Unkown1	Unkown2	Unkown3
 26061	0	Evade Magic Attack [%]	
 26062	0	Attack Hit Rate: Effect (unused)	
 26063	0	Magic Hit Rate: Effect (unused)	
-26064	0	Defense Penetration [%]	
+26064	0	Penetration [%]	
 26065	0	Red. Enemy Magic defense [%]	
-26066	0	Shorter Cooldown [%]	
+26066	0	Cooldown Reduction [%]	
 26067	0	More DMG: PvP [%]	
 26068	0	DMG Reduction: PvP [%]	
 26069	0	More DMG: Normal [%]	
@@ -6938,7 +6938,7 @@ Unkown1	Unkown2	Unkown3
 10527	0	Mould in the Darkness	
 10528	0	Corrupted Memory	
 10529	0	Fire Flame Reappeared	
-10530	0	Land of Fresh Blood	
+10530	0	Bloody Land	
 10531	0	Glowing Streets	
 10532	0	Path of Damnation	
 58248	0	Not intended for the My Room ranking title.	
@@ -8892,15 +8892,15 @@ Unkown1	Unkown2	Unkown3
 1065	0	Long Straight Blended Ponytail	
 18584	0	Slash Wound	
 18585	0	Drop Raven	
-18586	0	Cat Blade, First Form: Flash	
-18587	0	Cat Blade, Second Form: Hidden Claw	
+18586	0	Cat Blade, 1st Form: Flash	
+18587	0	Cat Blade, 2nd Form: Hidden Claw	
 18588	0	Bloody Battle Stance	
 18589	0	Predator's Craving	
-18590	0	Cat Blade, Third Form: Hawk Hunt	
-18591	0	Cat Blade, Fourth Form: Moon Slash	
-18592	0	Cat Blade, Fifth Form: Air Raid	
-18593	0	Cat Blade, Sixth Form: Oni	
-18594	0	Cat Blade, Zero Form: Blade Storm	
+18590	0	Cat Blade, 3rd Form: Falconry	
+18591	0	Cat Blade, 4th Form: Moon Slash	
+18592	0	Cat Blade, 5th Form: Air Raid	
+18593	0	Cat Blade, 6th Form: Oni	
+18594	0	Cat Blade, Zeroth Form: Blade Storm	
 18595	0	Predator's Rage	
 18596	0	End drawed by predator	
 18597	0	Break Erosion	
@@ -11290,7 +11290,7 @@ Unkown1	Unkown2	Unkown3
 82046	0	Recommended: Lv. 51 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Silent Road / Concentrated Force / Rising Monster / Nightmare Return	
 82047	0	Recommended: Lv. 53 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: The Ark / Blue Heart / Time for Penance / Clashing Destiny	
 82048	0	Recommended: Lv. 55 or Higher<br>Boss: Siege Proto Zero<br><br>Casual Raids are also known as the [Alternate Vacuum] that 1 ~ 4 Players can challenge as Solo or Party.<br>Various useful items can be obtained in Casual Raids including Crafting Materials of [Darkness Born] Set (Lv. 55). <br>If "Level 55 Reward PKG" is already equipped, there is no need to obtain [Darkness Born] Set. As this Set is just entry-level equipment for entering Golden Citadel.<br>However, Casual Raids are the place to earn a lot of Zenny. So, it is recommended to enter depending on the situation.<br>Casual Raids can be found at Rocco Town, Candus City, Grace City, and Ruin Fortress.	
-82051	0	Recommended: Lv. 55 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Fire Flame Reappeared / Earth to Blood / Glowing Streets / Path of Damnation	
+82051	0	Recommended: Lv. 55 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Fire Flame Reappeared / Bloody Land / Glowing Streets / Path of Damnation	
 82052	0	Recommended: Lv. 56 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: First Voice / Ha-Ha-Ha Square / Mould in the Darkness / Corrupted Memory	
 82053	0	Recommended: Lv. 57 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Garden Entrance / Bloody Harvest / Fallen Path / Hunting Area of Predator	
 82054	0	Recommended: Lv. 58 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Dead Meat Breeding Ground / Greed and Decline / Lost Salvation / Best Toy	
@@ -13081,9 +13081,9 @@ Unkown1	Unkown2	Unkown3
 191626	0	[Earthquake - Volcano] Total Damage +[5%]<br>[Earthquake - Fire Pillar] Damage per Hit +[4%]	
 191627	0	[Exceed Driver - Pursuit] Total Damage +[5%]	
 191628	0	[Rapid Vulcan] Total Damage +[5%]	
-191629	0	[Cat Blade, Second Form: Hidden Claw - Charge] Total Damage +5%	
+191629	0	[Cat Blade, 2nd Form: Hidden Claw - Charge] Total Damage +5%	
 191630	0	[Call of Predator: The End - Detect] Total Damage +[5%]	
-191631	0	[Sixth Form: Melody of Ghost - Black Blood] Damage per Hit +[5%]	
+191631	0	[Cat Blade, 6th Form: Oni - Black Blood] Damage per Hit +[5%]	
 191632	0	[Vicious Woodpecker - Final Strike] Damage per Hit +[5%]	
 191633	0	[Supernova - Overcharge] Total Damage +[5%]	
 191634	0	[Ascending Tornado - Movement] Total Damage +[5%]	
@@ -13570,7 +13570,7 @@ Unkown1	Unkown2	Unkown3
 29314	0	Counter/Counter Stream fail: HP -49% in 3s<br>On success: enhanced atk, all CD down	
 29315	0	Jump: boss Dmg +30%<br>Enhances Beast Party/Reckless Princess skills	
 29316	0	Skill use: Move Spd -20%, Dmg +3% 10s (x5)<br>At x5: Move Spd -100%, Dmg +20% 10s	
-29317	0	Cat Blade, Second Form is enhanced<br>Enhanced damage without charging	
+29317	0	Cat Blade, 2nd Form is enhanced<br>Enhanced damage without charging	
 29318	0	On hit: Reload stack, Dmg +10% 10s (CD 5s)<br>On death: revive SV+100, reset CDs (100s)	
 29319	0	Skills using shotgun change to powerful shotgun	
 29320	0	On attack: 50% chance of extra Light/Dark attack	
@@ -14214,7 +14214,7 @@ Unkown1	Unkown2	Unkown3
 29334	0	Counter fail: HP -20%/3s<br>Success: enhanced atk, CD down<br>C.Stream: auto counter	
 29335	0	Jump: boss Dmg +40%<br>Enhances jump active attack skills	
 29336	0	Skill use: Move Spd -20%, Dmg +3% 10s (x5)<br>At x5: Dmg +20% 10s	
-29337	0	Cat Blade, Second Form further enhanced<br>Enhanced damage without charging	
+29337	0	Cat Blade, 2nd Form further enhanced<br>Enhanced damage without charging	
 29338	0	On hit: Reload stack, Dmg +12% 10s (CD 5s)<br>On death: revive SV+100, reset CDs (100s)	
 29339	0	Skills using shotgun change to stronger shotgun	
 29340	0	On attack: 50% chance of stronger Light/Dark attack	
@@ -14270,12 +14270,12 @@ Unkown1	Unkown2	Unkown3
 19873	0	Ghosty Hunt	
 19874	0	Full Burst	
 19875	0	Operation Ashes	
-19876	0	Cat Blade, First Form Revised: Thunderbolt Arrow	
-19877	0	Cat Blade, Second Form Revised: Silvervine Blossom	
-19878	0	Cat Blade, Third Form Revised: Gap Slash	
+19876	0	Cat Blade, 1st Form Revised: Thunderclap Arrow	
+19877	0	Cat Blade, 2nd Form Revised: Silver Vine Flower	
+19878	0	Cat Blade, 3rd Form Revised: Void Slash	
 19879	0	Vertical Clear	
 19880	0	Triple Sniping	
-19881	0	Lash Impale	
+19881	0	Rash Impale	
 19882	0	Chain Pierce	
 54424	0	Costumes with open Peta Brooch slots cannot be packaged.	
 37067	0	Farming Maze	
@@ -14702,31 +14702,31 @@ Unkown1	Unkown2	Unkown3
 1006025	0	Liberator can be used up to 2 times for a set duration.	
 1006026	0	Bullet Storm can be used up to 3 times for a set duration.	
 1006027	0	Recovers 100 SV when using Limit Break (Cooldown: 60s).	
-1007001	0	Cat Blade, Second Form: Hidden Claw applies 3 stacks of Black Blood Mark.	
+1007001	0	Cat Blade, 2nd Form: Hidden Claw applies 3 stacks of Black Blood Mark.	
 1007002	0	Restores 20% Max HP when using Blood Stance.	
-1007003	0	When using Cat Blade, First Form Revised: Thunderbolt Arrow, fire an additional projectile.	
-1007004	0	When Cat Blade, Fourth Form: Moon Slash hits, apply up to 4 stacks of Black Blood Mark.	
-1007005	0	The final attack of Cat Blade, Sixth Form: Demon God's Song deals additional damage.	
-1007006	0	When using Cat Blade, Second Form Revised: Silvervine Blossom, perform an additional attack.	
+1007003	0	When using Cat Blade, 1st Form Revised: Thunderclap Arrow, fire an additional projectile.	
+1007004	0	When Cat Blade, 4th Form: Moon Slash hits, apply up to 4 stacks of Black Blood Mark.	
+1007005	0	The final attack of Cat Blade, 6th Form: Demon God's Song deals additional damage.	
+1007006	0	When using Cat Blade, 2nd Form Revised: Silver Vine Flower, perform an additional attack.	
 1007007	0	Applies 1 stack of Black Blood Mark per Predator's Rage junk energy orb attack.	
-1007008	0	The forward slash of Cat Blade, Zero Form: Blade Storm applies 3 stacks of Black Blood Mark.	
-1007009	0	Cat Blade, Second Form: Hidden Claw applies 4 stacks of Black Blood Mark.	
+1007008	0	The forward slash of Cat Blade, Zeroth Form: Blade Storm applies 3 stacks of Black Blood Mark.	
+1007009	0	Cat Blade, 2nd Form: Hidden Claw applies 4 stacks of Black Blood Mark.	
 1007010	0	Blood Stance's personal buff is also applied to party members.	
-1007011	0	When using Cat Blade, First Form Revised: Thunderbolt Arrow, additionally fire an exploding projectile.	
-1007012	0	The slam of Cat Blade, Fourth Form: Moon Slash deals additional damage to enemies over a wide area.	
-1007013	0	The channeling time of Cat Blade, Sixth Form: Demon God's Song increases by 50%.	
+1007011	0	When using Cat Blade, 1st Form Revised: Thunderclap Arrow, additionally fire an exploding projectile.	
+1007012	0	The slam of Cat Blade, 4th Form: Moon Slash deals additional damage to enemies over a wide area.	
+1007013	0	The channeling time of Cat Blade, 6th Form: Demon God's Song increases by 50%.	
 1007014	0	The final attack of Predator's Tone detonates Black Blood Marks.	
-1007015	0	The number of follow-up strikes of Cat Blade, Zero Form: Blade Storm increases.	
-1007016	0	Cat Blade, Second Form: Hidden Claw can be used up to 2 times for a set time.	
+1007015	0	The number of follow-up strikes of Cat Blade, Zeroth Form: Blade Storm increases.	
+1007016	0	Cat Blade, 2nd Form: Hidden Claw can be used up to 2 times for a set time.	
 1007017	0	When using Blood Stance, grants 10% cooldown reduction to allies within range.	
-1007018	0	Cat Blade, First Form Revised: Thunderbolt Arrow can be used up to 3 times for a set time.	
-1007019	0	The attack speed of Cat Blade, Fourth Form: Moon Slash is fixed at 100%, but its damage increases greatly.	
-1007020	0	The attack speed of Cat Blade, Sixth Form: Demon God's Song increases, and each attack deals additional damage.	
-1007021	0	The attack speed of Cat Blade, Second Form Revised: Silvervine Blossom is fixed at 100%, but its damage increases greatly.	
-1007022	0	The damage of Cat Blade, Third Form Revised: Gap Slash increases, and it applies 7 stacks of Black Blood Mark.	
+1007018	0	Cat Blade, 1st Form Revised: Thunderclap Arrow can be used up to 3 times for a set time.	
+1007019	0	The attack speed of Cat Blade, 4th Form: Moon Slash is fixed at 100%, but its damage increases greatly.	
+1007020	0	The attack speed of Cat Blade, 6th Form: Demon God's Song increases, and each attack deals additional damage.	
+1007021	0	The attack speed of Cat Blade, 2nd Form Revised: Silver Vine Flower is fixed at 100%, but its damage increases greatly.	
+1007022	0	The damage of Cat Blade, 3rd Form Revised: Void Slash increases, and it applies 7 stacks of Black Blood Mark.	
 1007023	0	When performing the upward slash of Predator's Doom, detonates marks on enemies and reapplies Black Blood Mark.	
 1007024	0	When using Predator's Thirst, grants a +10% Damage increase buff for 10s.	
-1007025	0	Cat Blade, Zero Form: Blade Storm detonates Black Blood Marks and applies 3 stacks of Black Blood Mark.	
+1007025	0	Cat Blade, Zeroth Form: Blade Storm detonates Black Blood Marks and applies 3 stacks of Black Blood Mark.	
 1008001	0	Deals additional damage on Vicious Woodpecker's final attack.	
 1008002	0	Grants Invincibility while using Ascending Tornado.	
 1008003	0	Significantly increases Mambas Coil's shockwave damage.	
@@ -14781,7 +14781,7 @@ Unkown1	Unkown2	Unkown3
 1010001	0	Increases Infinity Brandish's channeling duration by 20%.	
 1010002	0	Increases Blade Waltz's channeling duration by 20%.	
 1010003	0	When using Dreamscape, pulls monsters in a large area.	
-1010004	0	Increases Lash Impale usage count by 1.	
+1010004	0	Increases Rash Impale usage count by 1.	
 1010005	0	Fires 5 additional Shear Blades for Chain Pierce.	
 1010006	0	Launches 1 additional sword wave when using Dark Breaker.	
 1010007	0	Increases Silent Leap tornado count by 1.	
@@ -14790,7 +14790,7 @@ Unkown1	Unkown2	Unkown3
 1010010	0	Increases Infinity Brandish's channeling duration by 30%.	
 1010011	0	Grants Invincibility while using Blade Waltz.	
 1010012	0	Monster pull force is strengthened within Dreamscape field.	
-1010013	0	Increases Lash Impale usage count by 1.	
+1010013	0	Increases Rash Impale usage count by 1.	
 1010014	0	Fires 5 additional Shear Blades for Chain Pierce.	
 1010015	0	Launches 1 additional sword wave when using Dark Breaker.	
 1010016	0	Increases Silent Leap tornado count by 2.	
@@ -14799,7 +14799,7 @@ Unkown1	Unkown2	Unkown3
 1010019	0	Fires a sword wave on each attack of Infinity Brandish.	
 1010020	0	Increases Blade Waltz's hit count.	
 1010021	0	Applies a +5% Damage Taken increase debuff to monsters within Dreamscape field.	
-1010022	0	When using Lash Impale, additionally summons 5 more powerful Shear Blades to deal damage.	
+1010022	0	When using Rash Impale, additionally summons 5 more powerful Shear Blades to deal damage.	
 1010023	0	Chain Pierce can be used up to 2 times for a set duration.	
 1010024	0	Dark Breaker can be used up to 2 times for a set duration.	
 1010025	0	Increases Silent Leap tornado count by 1, and deals massive damage upon ground impact.	
@@ -14925,13 +14925,13 @@ Unkown1	Unkown2	Unkown3
 41963	0	My rage is boiling over... Something is pouring power into me...	
 41964	0	I refuse to be alone. I'll drown you in my sorrow too.	
 41965	0	What are you doing? Hurry up and come over here! Come play with me!	
-6228	0	<font color='#FFFFFF'><font size="30">Tip.</font> The <font color='#1744e6'>Sorrow</font> Fist attacks in the <font color='#fae719'>opposite</font> way from the Fists of the other emotions.	
-6229	0	<font color='#FFFFFF'><font size="30">Tip.</font> The <font color='#e61717'>Anger</font> Fist is the strongest, so it must be suppressed in a special way.	
+6228	0	<font color='#FFFFFF'><font size="30">Tip.</font> The <font color='#1744e6'>Sorrow</font> Fisto attacks in the <font color='#fae719'>opposite</font> way from the Fistos of the other emotions.	
+6229	0	<font color='#FFFFFF'><font size="30">Tip.</font> The <font color='#e61717'>Anger</font> Fisto is the strongest, so it must be suppressed in a special way.	
 41966	0	Ugh... my joy...	
 41967	0	Ugh... my rage...	
 41968	0	Ugh... my sorrow...	
 41969	0	Ugh... my pleasure...	
-710160	0	SOME SOME Convenience Store	
+710160	0	SOME SOME Store	
 41970	0	Don't run! Face me fair and square!	
 41971	0	What kind of emotion is this...?	
 41972	0	Ugh... my head is pounding... Gwaaah!	
