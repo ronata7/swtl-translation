@@ -130,16 +130,16 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 5551	Hide and Seek (Party) I	Recover [2%] SG per sec	Icon/Skill/GunJazz/Icon_GJazz_Skill_Hide	SG Recovery	
 5552	Hide and Seek (Party) III	Recover [3%] SG per sec	Icon/Skill/GunJazz/Icon_GJazz_Skill_Hide	SG Recovery	
 5553	Hide and Seek (Party) V	Recover [5%] SG per sec	Icon/Skill/GunJazz/Icon_GJazz_Skill_Hide	SG Recovery	
-5561	Take Aim (Oneself) I	Ignores 6% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Defense Penetration	
-5562	Take Aim (Oneself) II	Ignores 7% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Defense Penetration	
-5563	Take Aim (Oneself) III	Ignores 9% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Defense Penetration	
-5564	Take Aim (Oneself) IV	Ignores 11% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Defense Penetration	
-5565	Take Aim (Oneself) V	Ignores 15% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Defense Penetration	
-5566	Take Aim (Party) I	Ignores 1% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Defense Penetration	
-5567	Take Aim (Party) II	Ignores 2% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Defense Penetration	
-5568	Take Aim (Party) III	Ignores 3% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Defense Penetration	
-5569	Take Aim (Party) IV	Ignores 4% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Defense Penetration	
-5570	Take Aim (Party) V	Ignores 5% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Defense Penetration	
+5561	Take Aim (Oneself) I	Ignores 6% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Penetration	
+5562	Take Aim (Oneself) II	Ignores 7% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Penetration	
+5563	Take Aim (Oneself) III	Ignores 9% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Penetration	
+5564	Take Aim (Oneself) IV	Ignores 11% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Penetration	
+5565	Take Aim (Oneself) V	Ignores 15% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Penetration	
+5566	Take Aim (Party) I	Ignores 1% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Penetration	
+5567	Take Aim (Party) II	Ignores 2% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Penetration	
+5568	Take Aim (Party) III	Ignores 3% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Penetration	
+5569	Take Aim (Party) IV	Ignores 4% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Penetration	
+5570	Take Aim (Party) V	Ignores 5% of Enemy's Defense	Icon/Skill/GunJazz/Icon_GJazz_Skill_TakeAim	Penetration	
 5571	Hide and Seek I 	Nullifies damage.	Icon/Buff/Icon_Common_Buff_Immun	Invincible	
 5572	Hide and Seek II	Nullifies damage.	Icon/Buff/Icon_Common_Buff_Immun	Invincible	
 5573	Hide and Seek III	Nullifies damage.	Icon/Buff/Icon_Common_Buff_Immun	Invincible	
@@ -160,9 +160,9 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 6011	Grim Countdown Ability A I 	Recovers 10% of damage as HP when hits accurately.	Icon/Buff/Icon_Common_Buff_VampHP2	HP Drain	
 6012	Grim Countdown Ability A II 	Recovers 15% of damage as HP when hits accurately.	Icon/Buff/Icon_Common_Buff_VampHP2	HP Drain	
 6013	Grim Countdown Ability A III	Recovers 20% of damage as HP when hits accurately.	Icon/Buff/Icon_Common_Buff_VampHP2	HP Drain	
-6021	Cruel Slash Ability A I 	Ignores 10% of Enemy's Defense	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_CruelSlash_A	Defense Penetration	
-6022	Cruel Slash Ability A II	Ignores 20% of Enemy's Defense	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_CruelSlash_A	Defense Penetration	
-6023	Cruel Slash Ability A III 	Ignores 30% of Enemy's Defense	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_CruelSlash_A	Defense Penetration	
+6021	Cruel Slash Ability A I 	Ignores 10% of Enemy's Defense	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_CruelSlash_A	Penetration	
+6022	Cruel Slash Ability A II	Ignores 20% of Enemy's Defense	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_CruelSlash_A	Penetration	
+6023	Cruel Slash Ability A III 	Ignores 30% of Enemy's Defense	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_CruelSlash_A	Penetration	
 6031	Cruel Slash Ability B I	Critical Damage: +[100%]	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_CruelSlash_B	Increased Critical Rate	
 6032	Cruel Slash Ability B II 	Critical Damage: +[150%]	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_CruelSlash_B	Increased Critical Rate	
 6033	Cruel Slash Ability B III 	Critical Damage: +[200%]	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_CruelSlash_B	Increased Critical Rate	
@@ -295,7 +295,7 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 7525	Limit Break V (Party)	Attack-related damage +3%	Icon/Skill/HammerStol/Icon_Hamerstoll_Skill_LimitBrake	Limit Break	
 7526	Reduced Defense 	Defense -20%	Icon/Buff/Icon_Common_Debuff_Def	Reduced Defense	
 7527	Limit Break	Recovers 7% SG every 3 sec	Icon/Skill/HammerStol/Icon_Hamerstoll_Skill_LimitBrake	Limit Break	
-7528	Defense Penetration Up	Defense Penetration +[5%]	Icon/Buff/Icon_Common_Buff_Penetration	Defense Penetration Up	
+7528	Penetration Up	Penetration +[5%]	Icon/Buff/Icon_Common_Buff_Penetration	Penetration Up	
 7530	Erosion	Super Armor Break +15%<br>Movement Speed +20%<br>Activates Super Armor. 	Icon/Buff/Icon_Common_Buff_BreakErode	0	
 7531	Limit Break I	Attack-related damage +1%	Icon/Skill/HammerStol/Icon_Hamerstoll_Skill_LimitBrake	Limit Break	
 7532	Limit Break II	Attack-related damage +2%	Icon/Skill/HammerStol/Icon_Hamerstoll_Skill_LimitBrake	Limit Break	
@@ -1020,9 +1020,9 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 18009	Holy Flame I 	-	0	0	
 18010	Holy Flame II 	-	0	0	
 18011	Holy Flame III	-	0	0	
-6091	Insanity Eruption I 	Increase Critical Damage & Defense Penetration. Reduce SG Consumption.	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_SGPassive2	Insanity Eruption	
-6092	Insanity Eruption II 	Increase Critical Damage & Defense Penetration. Reduce SG Consumption.	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_SGPassive2	Insanity Eruption	
-6093	Insanity Eruption III 	Increase Critical Damage & Defense Penetration. Reduce SG Consumption.	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_SGPassive2	Insanity Eruption	
+6091	Insanity Eruption I 	Increase Critical Damage & Penetration. Reduce SG Consumption.	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_SGPassive2	Insanity Eruption	
+6092	Insanity Eruption II 	Increase Critical Damage & Penetration. Reduce SG Consumption.	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_SGPassive2	Insanity Eruption	
+6093	Insanity Eruption III 	Increase Critical Damage & Penetration. Reduce SG Consumption.	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_SGPassive2	Insanity Eruption	
 6103	Death Tornado 	Increase Movement Speed & Attack Speed	Icon/Skill/Mistscythe/Icon_Mcythe_Skill_DeathTornado_B	Increased Agility and Attack Speed	
 30608	Movement Speed Reduction	Movement Speed got decreased. 	Icon/Buff/Icon_Common_Debuff_MSR	Movement Speed Reduction	
 30612	Decreased Attack Speed 	Attack speed got decreased. 	Icon/Buff/Icon_Common_Debuff_MSR	Decreased Attack Speed	
@@ -1047,7 +1047,7 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 56611	Natural Instinct	When you attack (20% chance): Critical Rate +30%, Attack Damage +40% for 10 sec. Cooldown: 40 sec	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Rate and Attack Damage	
 56612	Natural Instinct	When you attack (20% chance): Critical Rate +35%, Attack Damage +45% for 10 sec. Cooldown: 40 sec	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Rate and Attack Damage	
 56613	Natural Instinct	When you attack (20% chance): Critical Rate +40%, Attack Damage +50% for 10 sec. Cooldown: 40 sec	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Rate and Attack Damage	
-5614	Grasp the fortune 	Increases Attack Damage & Defense Penetration. 	Icon/Skill/GunJazz/Icon_Gjazz_Skill_SGPassive2	Increased Defense Penetration and Attack Damage	
+5614	Grasp the fortune 	Increases Attack Damage & Penetration. 	Icon/Skill/GunJazz/Icon_Gjazz_Skill_SGPassive2	Increased Penetration and Attack Damage	
 9000	Freezing 	Being unable to move for 5 sec. 	Icon/Buff/Icon_Common_Debuff_Freezing	Freezing	
 9001	Sleep	Being slept for 10 sec. Player recovers 30% of HP when gets hit or after 10 sec. 	Icon/Buff/Icon_Common_Debuff_Sleep	Sleep	
 9002	HP Loss	Lose 2% HP every 1 sec for 5 sec. (Max 5 stacks)	Icon/Buff/Icon_Common_Buff_Akashic	HP Loss	
@@ -1170,12 +1170,12 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 54421	Unrestrained	When equipped: Attack speed +3%, Movement Speed+10% 	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Speed	
 54422	Unrestrained	When equipped: Attack speed +4%, Movement Speed+12% 	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Speed	
 54423	Unrestrained	When equipped: Attack speed +5%, Movement Speed+14% 	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Speed	
-54511	Torrent	When you land a Critical Hit (5% chance): Enemy Defense Penetration +2% for 2 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Defense Penetration	
-54512	Torrent	When you land a Critical Hit (5% chance): Enemy Defense Penetration +3% for 2 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Defense Penetration	
-54513	Torrent	When you land a Critical Hit (5% chance): Enemy Defense Penetration +4% for 2 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Defense Penetration	
-54521	Torrent	When you land a Critical Hit (7% chance): Enemy Defense Penetration +3% for 3 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Defense Penetration	
-54522	Torrent	When you land a Critical Hit (7% chance): Enemy Defense Penetration +4% for 3 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Defense Penetration	
-54523	Torrent	When you land a Critical Hit (7% chance): Enemy Defense Penetration +5% for 3 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Defense Penetration	
+54511	Torrent	When you land a Critical Hit (5% chance): Enemy Penetration +2% for 2 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Penetration	
+54512	Torrent	When you land a Critical Hit (5% chance): Enemy Penetration +3% for 2 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Penetration	
+54513	Torrent	When you land a Critical Hit (5% chance): Enemy Penetration +4% for 2 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Penetration	
+54521	Torrent	When you land a Critical Hit (7% chance): Enemy Penetration +3% for 3 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Penetration	
+54522	Torrent	When you land a Critical Hit (7% chance): Enemy Penetration +4% for 3 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Penetration	
+54523	Torrent	When you land a Critical Hit (7% chance): Enemy Penetration +5% for 3 sec. Cooldown: 1 sec. Max 2 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Penetration	
 54611	Death Sentence	When using a skill: Attack +700 for 3 sec (Cooldown: 30 sec)	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Damage	
 54612	Death Sentence	When using a skill: Attack +900 for 3 sec (Cooldown: 30 sec)	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Damage	
 54613	Death Sentence	When using a skill: Attack +1200 for 3 sec (Cooldown: 30 sec)	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Damage	
@@ -1227,12 +1227,12 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 60142	Combat Flow	When Equipped: Attack Speed +[11%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Speed	
 60143	Combat Flow	When Equipped: Attack Speed +[13%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Speed	
 60144	Combat Flow	When Equipped: Attack Speed +[15%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Speed	
-60145	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +3%, Defense Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
-60146	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +7%, Defense Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
-60147	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +10%, Defense Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
-60148	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +5%, Defense Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
-60149	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +9%, Defense Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
-60150	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +12%, Defense Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
+60145	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +3%, Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
+60146	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +7%, Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
+60147	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +10%, Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
+60148	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +5%, Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
+60149	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +9%, Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
+60150	Decisive Battle	When equipped: Damage inflicted to bosses/ named monsters +12%, Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	Increased damage and armor penetration	
 60151	Earthly Desires 	When you obtain an item: Movement Speed +3% for 5 sec. 	Icon/Buff/Icon_Common_Buff_Akashic	Increased Movement Speed	
 60152	Earthly Desires 	When you obtain an item: Movement Speed +5% for 5 sec. 	Icon/Buff/Icon_Common_Buff_Akashic	Increased Movement Speed	
 60153	Earthly Desires 	When you obtain an item: Movement Speed +7% for 5 sec. 	Icon/Buff/Icon_Common_Buff_Akashic	Increased Movement Speed	
@@ -1299,23 +1299,23 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 8502	Awakening 	Max damage is fixed.<br>Damage Taken -25%.<br>Movement Speed +20%.<br>Gain Super Armor.	Icon/Buff/Icon_Common_Buff_BreakErode	0	
 8511	Target in sight 	[Prey Lock-On] Deals damage to marked targets by performing a special attack.	Icon/Buff/Icon_Common_Debuff_Poison	Target in sight	
 8521	Life Drain 	Recovers 25% of HP followed by damage from attacks within 3 sec.	Icon/Buff/Icon_Common_Buff_VampHP2	HP Drain	
-8531	Defense Penetration Up	Defense Penetration Up for [30sec]	Icon/Skill/DesperRoar/Icon_DesperRoar_Skill_SeizeField_B	Increased Defense Penetration	
+8531	Penetration Up	Penetration Up for [30sec]	Icon/Skill/DesperRoar/Icon_DesperRoar_Skill_SeizeField_B	Increased Penetration	
 8541	Critical Damage Up I	Critical Damage: +[50%]	Icon/Skill/DesperRoar/Icon_DesperRoar_Skill_SoulChange	Increased Critical Damage	
 8542	Critical Damage Up II	Critical Damage: +[100%]	Icon/Skill/DesperRoar/Icon_DesperRoar_Skill_SoulChange	Increased Critical Damage	
 8543	Critical Damage Up III	Critical Damage: +[150%]	Icon/Skill/DesperRoar/Icon_DesperRoar_Skill_SoulChange	Increased Critical Damage	
-8551	Defense Penetration Up	Defense Penetration +[5%]	Icon/Buff/Icon_Common_Buff_Penetration	Defense Penetration Up	
-8552	Defense Penetration Up	Defense Penetration +[10%]	Icon/Buff/Icon_Common_Buff_Penetration	Defense Penetration Up	
-8553	Defense Penetration Up	Defense Penetration +[15%]	Icon/Buff/Icon_Common_Buff_Penetration	Defense Penetration Up	
+8551	Penetration Up	Penetration +[5%]	Icon/Buff/Icon_Common_Buff_Penetration	Penetration Up	
+8552	Penetration Up	Penetration +[10%]	Icon/Buff/Icon_Common_Buff_Penetration	Penetration Up	
+8553	Penetration Up	Penetration +[15%]	Icon/Buff/Icon_Common_Buff_Penetration	Penetration Up	
 8561	Quick Hands	Attack Speed +5% for 15 sec. Max 3 stacks	Icon/Skill/DesperRoar/Icon_DesperRoar_Skill_DarkBlood_A	0	
 8571	Upgraded Dark Blood I	Critical Rate & Super Armor Break +5% for 10 sec.	Icon/Skill/DesperRoar/Icon_DesperRoar_Skill_SGPassive2	Upgraded Dark Blood	
 8572	Upgraded Dark Blood II	Critical Rate & Super Armor Break +7% for 10 sec.	Icon/Skill/DesperRoar/Icon_DesperRoar_Skill_SGPassive2	Upgraded Dark Blood	
 8573	Upgraded Dark Blood III	Critical Rate & Super Armor Break +10% for 10 sec.	Icon/Skill/DesperRoar/Icon_DesperRoar_Skill_SGPassive2	Upgraded Dark Blood	
-60193	Decisive Battle	When equipped: Damage to Boss/Named +2%, Defense Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Defense Penetration Up	
-60194	Decisive Battle	When equipped: Damage to Boss/Named +3%, Defense Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Defense Penetration Up	
-60195	Decisive Battle	When equipped: Damage to Boss/Named +4%, Defense Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Defense Penetration Up	
-60196	Decisive Battle	When equipped: Damage to Boss/Named +4%, Defense Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Defense Penetration Up	
-60197	Decisive Battle	When equipped: Damage to Boss/Named +5%, Defense Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Defense Penetration Up	
-60198	Decisive Battle	When equipped: Damage to Boss/Named +6%, Defense Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Defense Penetration Up	
+60193	Decisive Battle	When equipped: Damage to Boss/Named +2%, Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Penetration Up	
+60194	Decisive Battle	When equipped: Damage to Boss/Named +3%, Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Penetration Up	
+60195	Decisive Battle	When equipped: Damage to Boss/Named +4%, Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Penetration Up	
+60196	Decisive Battle	When equipped: Damage to Boss/Named +4%, Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Penetration Up	
+60197	Decisive Battle	When equipped: Damage to Boss/Named +5%, Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Penetration Up	
+60198	Decisive Battle	When equipped: Damage to Boss/Named +6%, Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	Attack DMG Up / Penetration Up	
 60199	Combat Flow	When Equipped: Attack Speed +[4%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Speed	
 60200	Combat Flow	When Equipped: Attack Speed +[6%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Speed	
 60201	Combat Flow	When Equipped: Attack Speed +[8%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Speed	
@@ -1492,18 +1492,18 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 63305	HellFire	Deals 10000 damage to nearby allies every 1 sec.	Icon/Buff/Icon_Common_Debuff_Hell_fier	HellFire	
 63306	Burning Flesh	Receive 5,000 Damage per second.	Icon/Buff/Icon_Common_Debuff_Hell_fier	Burning Flesh	
 63307	The Chosen One	Heal nearby allies 5,000 HP per second.	Icon/Buff/Icon_Common_Buff_HP_Recovery	The Chosen One	
-60241	Trample	Critical Damage +1500, Defense Penetration 1%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Defense Penetration	
-60242	Trample	Critical Damage +2500, Defense Penetration 2%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Defense Penetration	
-60243	Trample	Critical Damage +4000, Defense Penetration 3%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Defense Penetration	
-60244	Trample	Critical Damage +2000, Defense Penetration 3%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Defense Penetration	
-60245	Trample	Critical Damage +3500, Defense Penetration 4%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Defense Penetration	
-60246	Trample	Critical Damage +5000, Defense Penetration 5%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Defense Penetration	
+60241	Trample	Critical Damage +1500, Penetration 1%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Penetration	
+60242	Trample	Critical Damage +2500, Penetration 2%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Penetration	
+60243	Trample	Critical Damage +4000, Penetration 3%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Penetration	
+60244	Trample	Critical Damage +2000, Penetration 3%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Penetration	
+60245	Trample	Critical Damage +3500, Penetration 4%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Penetration	
+60246	Trample	Critical Damage +5000, Penetration 5%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Damage & Penetration	
 8611	Position: Bloodbath	Leave [Bloodstain] on the enemies you attacked.	Icon/Buff/Icon_Common_Buff_ATK	Position: Bloodbath	
 8612	Bloodstain	Received Damage +1%.	Icon/Buff/Icon_Common_Debuff_Bleed	Bloodstain	
 8613	Bloodstain	Received Damage +2%.	Icon/Buff/Icon_Common_Debuff_Bleed	Bloodstain	
 8614	Bloodstain	Received Damage +3%.	Icon/Buff/Icon_Common_Debuff_Bleed	Bloodstain	
-9500	Erosion	Critical Rate +5%, Defense Penetration +5%, Movement Speed +20%. Gain Super Armor.	Icon/Buff/Icon_Common_Buff_BreakErode	0	
-9501	Awakening	Critical Rate +10%, Defense Penetration +10%, Movement Speed +20%. Gain Super Armor.	Icon/Buff/Icon_Common_Buff_BreakErode	0	
+9500	Erosion	Critical Rate +5%, Penetration +5%, Movement Speed +20%. Gain Super Armor.	Icon/Buff/Icon_Common_Buff_BreakErode	0	
+9501	Awakening	Critical Rate +10%, Penetration +10%, Movement Speed +20%. Gain Super Armor.	Icon/Buff/Icon_Common_Buff_BreakErode	0	
 9520	Scan Weakness I	Critical Rate: +[3%]	Icon/Skill/Royalrifle/Icon_RoyarRifle_Skill_HuneyBee	Scan Weakness	
 9521	Scan Weakness II	Critical Rate: +[4%]	Icon/Skill/Royalrifle/Icon_RoyarRifle_Skill_HuneyBee	Scan Weakness	
 9522	Scan Weakness III	Critical Rate: +[5%]	Icon/Skill/Royalrifle/Icon_RoyarRifle_Skill_HuneyBee	Scan Weakness	
@@ -1605,12 +1605,12 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 60281	Realization	When equipped: (Every 15 sec) SV +[7]	Icon/Buff/Icon_Common_Buff_Akashic	SV Recovery	
 60282	Realization	When equipped: (Every 15 sec) SV +[9]	Icon/Buff/Icon_Common_Buff_Akashic	SV Recovery	
 60283	Realization	When equipped: (Every 15 sec) SV +[11]	Icon/Buff/Icon_Common_Buff_Akashic	SV Recovery	
-60284	Torrent	Successful Critical Hits (3% Probabilty): Defense Penetration +[1%] for [2sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
-60285	Torrent	Successful Critical Hits (3% Probabilty): Defense Penetration +[2%] for [2sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
-60286	Torrent	Successful Critical Hits (3% Probabilty): Defense Penetration +[3%] for [2sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
-60287	Torrent	Successful Critical Hits (5% Probabilty): Defense Penetration +[1%] for [3sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
-60288	Torrent	Successful Critical Hits (5% Probabilty): Defense Penetration +[2%] for [3sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
-60289	Torrent	Successful Critical Hits (5% Probabilty): Defense Penetration +[3%] for [3sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
+60284	Torrent	Successful Critical Hits (3% Probabilty): Penetration +[1%] for [2sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
+60285	Torrent	Successful Critical Hits (3% Probabilty): Penetration +[2%] for [2sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
+60286	Torrent	Successful Critical Hits (3% Probabilty): Penetration +[3%] for [2sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
+60287	Torrent	Successful Critical Hits (5% Probabilty): Penetration +[1%] for [3sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
+60288	Torrent	Successful Critical Hits (5% Probabilty): Penetration +[2%] for [3sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
+60289	Torrent	Successful Critical Hits (5% Probabilty): Penetration +[3%] for [3sec] (Max Stack: 2)	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
 60290	Spirit of Sacrifice	When equipped: Accuracy +[50]	Icon/Buff/Icon_Common_Buff_Akashic	Accuracy Up	
 60291	Spirit of Sacrifice	When equipped: Accuracy +[70]	Icon/Buff/Icon_Common_Buff_Akashic	Accuracy Up	
 60292	Spirit of Sacrifice	When equipped: Accuracy +[120]	Icon/Buff/Icon_Common_Buff_Akashic	Accuracy Up	
@@ -1629,18 +1629,18 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 60305	Judgment	When equipped: Extra damage +3% to bosses / named monsters	Icon/Buff/Icon_Common_Buff_Akashic	More Damage to Boss / Named	
 60306	Judgment	When equipped: Extra damage +6% to bosses / named monsters	Icon/Buff/Icon_Common_Buff_Akashic	More Damage to Boss / Named	
 60307	Judgment	When equipped: Extra damage +9% to bosses / named monsters	Icon/Buff/Icon_Common_Buff_Akashic	More Damage to Boss / Named	
-60308	Trample	When Equipped: Critical Damage +[500] and Defense Penetration +[1%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
-60309	Trample	When Equipped: Critical Damage +[1500] and Defense Penetration +[2%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
-60310	Trample	When Equipped: Critical Damage +[2500] and Defense Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
-60311	Trample	When Equipped: Critical Damage +[1000] and Defense Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
-60312	Trample	When Equipped: Critical Damage +[2000] and Defense Penetration +[4%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
-60313	Trample	When Equipped: Critical Damage +[3000] and Defense Penetration +[5%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
-60314	Trample	When equipped: Defense Penetration +[1%]	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
-60315	Trample	When equipped: Defense Penetration +[2%]	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
-60316	Trample	When equipped: Defense Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
-60317	Trample	When equipped: Defense Penetration +[2%]	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
-60318	Trample	When equipped: Defense Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
-60319	Trample	When equipped: Defense Penetration +[4%]	Icon/Buff/Icon_Common_Buff_Akashic	Defense Penetration Up	
+60308	Trample	When Equipped: Critical Damage +[500] and Penetration +[1%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
+60309	Trample	When Equipped: Critical Damage +[1500] and Penetration +[2%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
+60310	Trample	When Equipped: Critical Damage +[2500] and Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
+60311	Trample	When Equipped: Critical Damage +[1000] and Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
+60312	Trample	When Equipped: Critical Damage +[2000] and Penetration +[4%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
+60313	Trample	When Equipped: Critical Damage +[3000] and Penetration +[5%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
+60314	Trample	When equipped: Penetration +[1%]	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
+60315	Trample	When equipped: Penetration +[2%]	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
+60316	Trample	When equipped: Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
+60317	Trample	When equipped: Penetration +[2%]	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
+60318	Trample	When equipped: Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
+60319	Trample	When equipped: Penetration +[4%]	Icon/Buff/Icon_Common_Buff_Akashic	Penetration Up	
 60320	Last Trick up the Sleeve	When Equipped: Crit DMG +[1500] / Accuracy +[30]	Icon/Buff/Icon_Common_Buff_Akashic	Crit DMG / Accuracy Up	
 60321	Last Trick up the Sleeve	When Equipped: Crit DMG +[2000] / Accuracy +[50]	Icon/Buff/Icon_Common_Buff_Akashic	Crit DMG / Accuracy Up	
 60322	Last Trick up the Sleeve	When Equipped: Crit DMG +[2500] / Accuracy +[80]	Icon/Buff/Icon_Common_Buff_Akashic	Crit DMG / Accuracy Up	
@@ -1652,12 +1652,12 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 63603	Blessing of the Forest	More Damage to Boss / Named +[200%]	Icon/Buff/Icon_Common_Buff_Warm	Blessing of the Forest	
 9034	Less Damage Taken	Reduces damage received -20%	Icon/Skill/BombingSpear/Icon_BombingSpear_Skill_AscendingTornado	Less Damage Taken	
 9035	Less Damage Taken	Reduces damage received -20%	Icon/Skill/BombingSpear/Icon_BombingSpear_Skill_ViciousWoodpecker	Less Damage Taken	
-60326	Transition State	Defense Penetration +[1%] & Attack +[1200]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
-60327	Transition State	Defense Penetration +[2%] & Attack +[1500]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
-60328	Transition State	Defense Penetration +[3%] & Attack +[1800]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
-60329	Transition State	Defense Penetration +[2%] & Attack +[1400]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
-60330	Transition State	Defense Penetration +[3%] & Attack +[1700]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
-60331	Transition State	Defense Penetration +[4%] & Attack +[2000]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
+60326	Transition State	Penetration +[1%] & Attack +[1200]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
+60327	Transition State	Penetration +[2%] & Attack +[1500]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
+60328	Transition State	Penetration +[3%] & Attack +[1800]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
+60329	Transition State	Penetration +[2%] & Attack +[1400]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
+60330	Transition State	Penetration +[3%] & Attack +[1700]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
+60331	Transition State	Penetration +[4%] & Attack +[2000]	Icon/Buff/Icon_Common_Buff_Akashic	Transition State	
 60333	Melody to Cheer Up	When Equipped: (Every 50 sec) Recover HP [1%] every [1sec] for [10sec] & More DMG to Boss / Named +[3%] for [50sec]	Icon/Buff/Icon_Common_Buff_Akashic	Melody to Cheer Up	
 60334	Melody to Cheer Up	When Equipped: (Every 50 sec) Recover HP [2%] every [1sec] for [10sec] & More DMG to Boss / Named +[4%] for [50sec]	Icon/Buff/Icon_Common_Buff_Akashic	Melody to Cheer Up	
 60335	Melody to Cheer Up	When Equipped: (Every 50 sec) Recover HP [3%] every [1sec] for [10sec] & More DMG to Boss / Named +[5%] for [50sec]	Icon/Buff/Icon_Common_Buff_Akashic	Melody to Cheer Up	
@@ -1692,12 +1692,12 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 9604	Sharp Strike II	Super Armor Break +[20%] for [10sec]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_SGPassive2	Sharp Strike	
 9605	Sharp Strike III	Super Armor Break +[30%] for [10sec]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_SGPassive2	Sharp Strike	
 9606	Gap	-	Icon/Buff/Icon_Common_Debuff_Taboo_Skill	0	
-9607	Dreamscape I [ SELF ]	Defense Penetration +[3%] & Attack Speed +[1%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Individual)	
-9608	Dreamscape II [ SELF ]	Defense Penetration +[6%] & Attack Speed +[3%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Individual)	
-9609	Dreamscape III [ SELF ]	Defense Penetration +[10%] & Attack Speed +[5%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Individual)	
-9610	Dreamscape I [ TEAM ]	Defense Penetration +[1%] & Attack Speed +[1%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape_A	Dreamscape (Party)	
-9611	Dreamscape II [ TEAM ]	Defense Penetration +[3%] & Attack Speed +[3%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape_A	Dreamscape (Party)	
-9612	Dreamscape III [ TEAM ]	Defense Penetration +[5%] & Attack Speed +[5%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape_A	Dreamscape (Party)	
+9607	Dreamscape I [ SELF ]	Penetration +[3%] & Attack Speed +[1%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Individual)	
+9608	Dreamscape II [ SELF ]	Penetration +[6%] & Attack Speed +[3%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Individual)	
+9609	Dreamscape III [ SELF ]	Penetration +[10%] & Attack Speed +[5%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Individual)	
+9610	Dreamscape I [ TEAM ]	Penetration +[1%] & Attack Speed +[1%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape_A	Dreamscape (Party)	
+9611	Dreamscape II [ TEAM ]	Penetration +[3%] & Attack Speed +[3%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape_A	Dreamscape (Party)	
+9612	Dreamscape III [ TEAM ]	Penetration +[5%] & Attack Speed +[5%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape_A	Dreamscape (Party)	
 9613	Reinforcement I	Critical Rate: +[2%]<br>Attack Damage: +[1%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Reinforce	Reinforcement	
 9614	Reinforcement II	Critical Rate: +[4%]<br>Attack Damage: +[2%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Reinforce	Reinforcement	
 9615	Reinforcement III	Critical Rate: +[6%]<br>Attack Damage: +[3%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Reinforce	Reinforcement	
@@ -1707,12 +1707,12 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 62001	Enrage	Attack Damage & Accuracy Up (Significantly!)	Icon/Buff/Icon_Common_Buff_ATK	Enrage	
 62002	Weakness	Damage Reduction -[50%]	Icon/Buff/Icon_Common_Debuff_Def	Weakness	
 62003	Fear	Damage Reduction: Boss / Named -[100%]	Icon/Buff/Icon_Common_Debuff_Def	Fear	
-60364	Volcanic Viper	When Equipped: Critical Damage +[1500] & Defense Penetration +[1%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
-60365	Volcanic Viper	When Equipped: Critical Damage +[2500] & Defense Penetration +[2%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
-60366	Volcanic Viper	When Equipped: Critical Damage +[4000] & Defense Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
-60367	Volcanic Viper	When Equipped: Critical Damage +[2000] & Defense Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
-60368	Volcanic Viper	When Equipped: Critical Damage +[3500] & Defense Penetration +[4%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
-60369	Volcanic Viper	When Equipped: Critical Damage +[5000] & Defense Penetration +[5%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Defense Penetration Up	
+60364	Volcanic Viper	When Equipped: Critical Damage +[1500] & Penetration +[1%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
+60365	Volcanic Viper	When Equipped: Critical Damage +[2500] & Penetration +[2%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
+60366	Volcanic Viper	When Equipped: Critical Damage +[4000] & Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
+60367	Volcanic Viper	When Equipped: Critical Damage +[2000] & Penetration +[3%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
+60368	Volcanic Viper	When Equipped: Critical Damage +[3500] & Penetration +[4%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
+60369	Volcanic Viper	When Equipped: Critical Damage +[5000] & Penetration +[5%]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up / Penetration Up	
 60370	Vapor Thrust	When Equipped: Attack Damage +[500] and More DMG to Boss/Named +[7%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Damage	
 60371	Vapor Thrust	When Equipped: Attack Damage +[600] and More DMG to Boss/Named +[8%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Damage	
 60372	Vapor Thrust	When Equipped: Attack Damage +[700] and More DMG to Boss/Named +[9%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Damage	
@@ -1725,19 +1725,19 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 60379	Servant Shoot	Successful Hits (15% Probabilty): Crit DMG +[600] & More DMG to Boss/Named +[3%] for [2.5sec] (Max Stack: 4)	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up , More DMG to Boss / Named	
 60380	Servant Shoot	Successful Hits (15% Probabilty): Crit DMG +[650] & More DMG to Boss/Named +[4%] for [3.5sec] (Max Stack: 4)	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up , More DMG to Boss / Named	
 60381	Servant Shoot	When you land a hit (15% chance): Critical Damage +700, Extra Damage to Boss/Named +5% for 4.5 sec. Cooldown: 1.5 sec. Max 4 stacks [applies to part of the effect and duration]	Icon/Buff/Icon_Common_Buff_Akashic	Critical DMG Up , More DMG to Boss / Named	
-60382	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +3%, Defense Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Defense Penetration Up	
-60383	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +7%, Defense Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Defense Penetration Up	
-60384	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +10%, Defense Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Defense Penetration Up	
-60385	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +5%, Defense Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Defense Penetration Up	
-60386	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +9%, Defense Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Defense Penetration Up	
-60387	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +12%, Defense Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Defense Penetration Up	
+60382	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +3%, Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Penetration Up	
+60383	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +7%, Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Penetration Up	
+60384	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +10%, Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Penetration Up	
+60385	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +5%, Penetration +2%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Penetration Up	
+60386	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +9%, Penetration +3%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Penetration Up	
+60387	Please leave me alone	When equipped: Damage inflicted to bosses/ named monsters +12%, Penetration +5%	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named & Penetration Up	
 60388	Kick Start My Heart	When Equipped: (Every 10 sec) SV +[6] & Attack Damage +[800] for [5sec]	Icon/Buff/Icon_Common_Buff_Akashic	SV Recovery / Attack Damage	
 60389	Kick Start My Heart	When Equipped: (Every 10 sec) SV +[8] & Attack Damage +[1100] for [7sec]	Icon/Buff/Icon_Common_Buff_Akashic	SV Recovery / Attack Damage	
 60390	Kick Start My Heart	When Equipped: (Every 10 sec) SV +[9] & Attack Damage +[1500] for [10sec]	Icon/Buff/Icon_Common_Buff_Akashic	SV Recovery / Attack Damage	
 60391	Kick Start My Heart	When Equipped: (Every 10 sec) SV +[7] & Attack Damage +[1100] for [7sec]	Icon/Buff/Icon_Common_Buff_Akashic	SV Recovery / Attack Damage	
 60392	Kick Start My Heart	When Equipped: (Every 10 sec) SV +[9] & Attack Damage +[1400] for [9sec]	Icon/Buff/Icon_Common_Buff_Akashic	SV Recovery / Attack Damage	
 60393	Kick Start My Heart	When Equipped: (Every 10 sec) SV +[11] & Attack Damage +[1800] for [10sec]	Icon/Buff/Icon_Common_Buff_Akashic	SV Recovery / Attack Damage	
-60349	Steady Breathing	When Equipped: Recover Stamina [20%] every [5sec], Crit Damage +[5500] & Defense Penetration +[5%] for [10sec]	Icon/Buff/Icon_Common_Buff_Akashic	Stamina Recovery / Critical Damage / Defense Penetration Increase	
+60349	Steady Breathing	When Equipped: Recover Stamina [20%] every [5sec], Crit Damage +[5500] & Penetration +[5%] for [10sec]	Icon/Buff/Icon_Common_Buff_Akashic	Stamina Recovery / Critical Damage / Penetration Increase	
 60350	Vital Point Attack	When Equipped: Critical Rate +[9%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Rate	
 60351	Vital Point Attack	When Equipped: Critical Rate +[10%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Rate	
 60352	Vital Point Attack	When Equipped: Critical Rate +[11%]	Icon/Buff/Icon_Common_Buff_Akashic	Increased Critical Rate	
@@ -1948,7 +1948,7 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 42200	Exhaustion	Unable to use attacks or skills	Icon/Buff/AttackBan	Exhaustion	
 42201	Dehydration	Unable to use healing items	Icon/Buff/HealBan	Dehydration	
 42203	Safe Zone	Nullifies damage.	Icon/Buff/Icon_Common_Buff_Immun	Protection	
-61226	Decisive Battle	Equipping this item increases Attack Power by 5,000, Boss/Named Monster Damage by 20%, and Defense Penetration by 5%.	Icon/Buff/Icon_Common_Buff_Akashic	Attack Power, Boss/Named Monster Damage, and Defense Penetration Increased	
+61226	Decisive Battle	Equipping this item increases Attack Power by 5,000, Boss/Named Monster Damage by 20%, and Penetration by 5%.	Icon/Buff/Icon_Common_Buff_Akashic	Attack Power, Boss/Named Monster Damage, and Penetration Increased	
 42513	Tingling Thrill	A thrilling surge courses through your body, temporarily reducing Skill Cooldowns.	Icon/Buff/Icon_Common_Buff_Fisto	Tingling Thrill	
 46004	Core - Blow Up	Cooldown reduced by 50% (Cooldown: 60s)	Icon/Buff/CoreA_01	Core - Blow Up	
 46006	Core - Blow Up	Damage increased by 5% for 60s, gain 1% SG on hit	Icon/Buff/CoreA_02	Core - Blow Up	

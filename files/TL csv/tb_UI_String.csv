@@ -3368,9 +3368,9 @@ Unkown1	Unkown2	Unkown3
 26378	0	During Dashing, you have a 10% probability of receiving +{0}% Armor break for 5 sec.	
 26379	0	Kill Effect: Attack Damage +{0} for [5sec]	
 26380	0	Kill Effect: Super Armor Break +{0}% for [5sec]	
-26381	0	Kill Effect: Defense Penetration +{0}% for [5sec]	
+26381	0	Kill Effect: Penetration +{0}% for [5sec]	
 26382	0	Evasion has a 30% probability of increasing your attack Damage for 5 sec: +{0}	
-26500	0	When defeating an enemy, Defense Penetration +{0}% for 30 sec	
+26500	0	When defeating an enemy, Penetration +{0}% for 30 sec	
 27000	0	A hit has a 5% probability of increasing your attack Damage for 3 sec: +{0}%	
 27001	0	Damage received has a 20% probability of increasing your defense for 5 sec: +{0}%	
 27002	0	A crit has a 7% probability of increasing your crit Damage for 3 sec: +{0}%	
@@ -6959,7 +6959,7 @@ Unkown1	Unkown2	Unkown3
 27905	0	A hit has a 7% probability of increasing your Super Armor break by {0}% for 5 sec.	
 27906	0	Kill Effect: Critical Damage +{0} for [5sec]	
 27907	0	Kill Effect: Critical Rate +{0}% for [5sec]	
-27908	0	Kill Effect: Defense Penetration +{0}% for [5sec]	
+27908	0	Kill Effect: Penetration +{0}% for [5sec]	
 27909	0	Using a Skill has a 10% probability of increasing your crit Damage by {0}.	
 27910	0	A successful attack at HP above 70% increases your crit Damage by {0} for 3 sec.	
 27911	0	A successful attack at HP below 30% increases your crit Damage by {0} for 3 sec.	
@@ -9552,7 +9552,7 @@ Unkown1	Unkown2	Unkown3
 19107	0	Critical Damage increase <font color='#E0B94F'>800</font> / <font color='#F15F5F'>900</font> / <font color='#8041D9'>1000</font>	
 19108	0	Defense <font color='#E0B94F'>25%</font> / <font color='#F15F5F'>35%</font> / <font color='#8041D9'>50%</font> Increase	
 19109	0	Resist Critical <font color='#E0B94F'>3%</font> / <font color='#F15F5F'>4%</font> / <font color='#8041D9'>5%</font> Increase	
-19110	0	Enemy Defense Penetration <font color='#F15F5F'>3%</font> / <font color='#8041D9'>5%</font> Increase	
+19110	0	Enemy Penetration <font color='#F15F5F'>3%</font> / <font color='#8041D9'>5%</font> Increase	
 19111	0	Movement Speed <font color='#F15F5F'>3%</font> / <font color='#8041D9'>4%</font> Increase	
 19112	0	Critical <font color='#F15F5F'>1%</font> / <font color='#8041D9'>2%</font> Increase	
 19113	0	HP <font color='#E0B94F'>25%</font> / <font color='#F15F5F'>35%</font> / <font color='#8041D9'>50%</font> Increase	
@@ -12164,7 +12164,7 @@ Unkown1	Unkown2	Unkown3
 20534	0	When Hit by Enemies (30% Chance): Attack +{0} for [10sec]	
 20535	0	When Hit by Enemies (30% Chance): Crit[%] +{0}% for [10sec]	
 20536	0	When Hit by Enemies (30% Chance): Critical DMG +{0} for [10sec]	
-20537	0	When Hit by Enemies (30% Chance): Defense Penetration +{0}% for [10sec]	
+20537	0	When Hit by Enemies (30% Chance): Penetration +{0}% for [10sec]	
 20538	0	When hit, 30% chance to increase Super Armor Break Power (%) for 10 sec	
 20539	0	When Hit by Enemies (30% Chance): More DMG to Boss / Named[%] +{0}% for [10sec]	
 20540	0	When Hit by Enemies (30% Chance): Attack Speed +{0}% for [10sec]	
@@ -12176,7 +12176,7 @@ Unkown1	Unkown2	Unkown3
 20634	0	Successful Critical Hits (3% Chance): Attack +{0} for [3sec]	
 20635	0	Successful Critical Hits (3% Chance): Crit +{0}% for [3sec]	
 20636	0	Successful Critical Hits (3% Chance): Critical DMG +{0} for [3sec]	
-20637	0	Successful Critical Hits (3% Chance): Defense Penetration +{0}% for [3sec]	
+20637	0	Successful Critical Hits (3% Chance): Penetration +{0}% for [3sec]	
 20638	0	Successful Critical Hits (3% Chance): Super Armor Break +{0}% for [3sec]	
 20639	0	Successful Critical Hits (3% Chance): More DMG to Boss / Named[%] +{0}% for [3sec]	
 20640	0	Successful Critical Hits (3% Chance): Attack Speed +{0}% for [3sec]	
@@ -12188,7 +12188,7 @@ Unkown1	Unkown2	Unkown3
 20734	0	When Using Skills (20% Chance): Attack +{0} for [7sec]	
 20735	0	When Using Skills (20% Chance): Crit +{0}% for [7sec]	
 20736	0	When Using Skills (20% Chance): Critical DMG +{0} for [7sec]	
-20737	0	When Using Skills (20% Chance): Defense Penetration +{0}% for [7sec]	
+20737	0	When Using Skills (20% Chance): Penetration +{0}% for [7sec]	
 20738	0	When Using Skills (20% Chance): Super Armor Break +{0}% for [7sec]	
 20739	0	When Using Skills (20% Chance): More DMG to Boss / Named[%] +{0}% for [7sec]	
 20740	0	When Using Skills (20% Chance): Attack Speed +{0}% for [7sec]	
@@ -12893,12 +12893,12 @@ Unkown1	Unkown2	Unkown3
 19865	0	Titan's Massacre	
 20901	0	Successful Critical Hits in Desire Awakening: DMG to Boss / Named +{0}% for [5sec]	
 20902	0	Successful Hits: Recover SV +{0} (Cooldown: 10sec)	
-20903	0	Using Evasion Skills: Defense Penetration +{0} for [7sec]	
+20903	0	Using Evasion Skills: Penetration +{0} for [7sec]	
 20904	0	Successful Hits: Recover Stamina +{0} (Cooldown: 10sec)	
 20905	0	More than 70% of Stamina + Successful Critical Hits: Attack +{0} for [3sec]	
 20906	0	When Hit by Enemies (10% Chance): Recover HP +{0}% (Cooldown: 1sec)	
 20907	0	Successful Critical Hits when Current HP [35%] or Less: DMG to Boss / Named +{0}% for [5sec]	
-20908	0	Successful Critical Hits when Current HP [35%] or Less: Defense Penetration +{0}% for [5sec]	
+20908	0	Successful Critical Hits when Current HP [35%] or Less: Penetration +{0}% for [5sec]	
 20909	0	Successful Critical Hits: Attack +{0} (Cooldown: 3sec / Max Stack: 4 / Reset on Death)	
 20910	0	Successful Critical Hits when Current HP [35%] or Less: Critical DMG +{0} for [5sec]	
 20911	0	You Died: Recover SV +{0} (Cooldown: 60sec)	
@@ -13231,8 +13231,8 @@ Unkown1	Unkown2	Unkown3
 110011	0	Ave. Att. Speed	
 110012	0	Max. Boss DMG	
 110013	0	Ave. Boss DMG	
-110014	0	Max. Defense Penetration	
-110015	0	Ave. Defense Penetration	
+110014	0	Max. Penetration	
+110015	0	Ave. Penetration	
 110016	0	Total DMG	
 110017	0	DPS	
 110018	0	Total DMG %	
@@ -14882,11 +14882,11 @@ Unkown1	Unkown2	Unkown3
 58552	0	Title period data error.	
 6227	0	<font color='#FFFFFF'><font size="30">Tip.</font> Be sure to check the <font color='#FF0033'>Monthly Special Buff</font> that is held every month.	
 62145	0	Enlighten Brooches and ranking titles cannot be used.	
-62146	0	Players' Defense Penetration and Attack Speed increase by 30%.	
+62146	0	Players' Penetration and Attack Speed increase by 30%.	
 62147	0	Damage taken by the boss monster is reduced by 20%.	
 62148	0	Damage taken by players increases by 50%, but Additional Damage to Boss increases by 100%.	
 62149	0	The boss's Defense is reduced by 100%.	
-62150	0	Players' Defense Penetration is reduced by 50% and Cooldown is reduced by 10%.	
+62150	0	Players' Penetration is reduced by 50% and Cooldown is reduced by 10%.	
 62151	0	Penetration and Pierce Brooches cannot be used.	
 62152	0	Players' Cooldown is reduced by 30%, but Attack Speed is reduced by 50%.	
 62153	0	Players' Attack Speed increases by 20%, but Additional Damage to Boss is reduced by 100%.	
@@ -14914,7 +14914,7 @@ Unkown1	Unkown2	Unkown3
 62160	0	4th-5th	
 62161	0	6th-10th	
 62162	0	Participation	
-62163	0	Players' Cooldown is reduced by 10% and Defense Penetration increases by 30%.	
+62163	0	Players' Cooldown is reduced by 10% and Penetration increases by 30%.	
 62164	0	The boss monster recovers 1% of its Max HP every 10 sec.	
 62165	0	Monthly Ranking	
 62166	0	View Overall Ranking	

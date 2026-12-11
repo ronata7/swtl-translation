@@ -17,7 +17,7 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5	Unkown6
 21002	Icon/Buff/Icon_Common_Buff_CRI_0	Critical Damage Up	-	Critical Damage +{0}%	Critical Damage Up: [{0}%] +{1}%<br>Max Level: 78	
 21003	Icon/Buff/Icon_Common_Buff_MSR_0	Evasion Up	-	Evasion +{0}	Evasion Up: [{0}] +{1}<br>Max Level: 73	
 21004	Icon/Buff/Icon_Common_Buff_ASR_0	Attack Speed Up	-	Attack Speed +{0}%	Attack Speed Up: [{0}%] +{1}%<br>Max Level: 52	
-21005	Icon/Buff/Icon_Common_Buff_Penetration_0	Defense Penetration Up	-	Defense Penetration +{0}%	Defense Penetration Up: [{0}%] +{1}%<br>Max Level: 30	
+21005	Icon/Buff/Icon_Common_Buff_Penetration_0	Penetration Up	-	Penetration +{0}%	Penetration Up: [{0}%] +{1}%<br>Max Level: 30	
 22001	Icon/Buff/Icon_Common_Buff_VampHP2_01	Smooth Flow	-	Recover SG [5%] when Using Skills (Cooldown: 5sec)	-	
 22002	Icon/Buff/Icon_Common_Buff_MSR_01	Deep Breath	-	Recover Stamina [10%] in case of Using Evasion (Cooldown: 10sec)	-	
 22003	Icon/Buff/Icon_Common_Buff_Accuracy_01	Precision	-	Accuracy +[100] (Passive)	-	

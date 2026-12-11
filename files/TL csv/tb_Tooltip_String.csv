@@ -11,7 +11,7 @@ Unkown1	Unkown2	Unkown3
 35	Critical Damage	The additional damage that you inflict damage with a critical hit.	
 38	Damage Reduction	Reduces the damage from enemy attacks.	
 43	Evasion	Increases the chance of evading enemy attacks.	
-47	Enemy Defense Penetration	Ignores the enemy's defense rate by the correspondent value.	
+47	Enemy Penetration	Ignores the enemy's defense rate by the correspondent value.	
 49	Burn Resistance	Reduces the chance of being burnt.	
 50	Poison Resistance	Reduces the chance of being poisoned.	
 51	Electric Shock Resistance	Reduces the chance of being shocked	
