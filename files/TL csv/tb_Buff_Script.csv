@@ -689,12 +689,12 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 53523	Consecutive Management 	Every 60 sec: Recover 2% HP	Icon/Buff/Icon_Common_Buff_Akashic	HP Recovery	
 53531	Focus	Every 60 sec: Recover 1% SG	Icon/Buff/Icon_Common_Buff_Akashic	SG Recovery	
 53532	Focus	Every 60 sec: Recover 2% SG	Icon/Buff/Icon_Common_Buff_Akashic	SG Recovery	
-53533	Survival Expert 	When equipped: Max. HP +15%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
-53534	Survival Expert 	When equipped: Max. HP +20%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
-53535	Survival Expert 	When equipped: Max. HP +25%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
-53536	Survival Expert 	When equipped: Max. HP +20%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
-53537	Survival Expert 	When equipped: Max. HP +25%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
-53538	Survival Expert 	When equipped: Max. HP +30%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53533	Survival Expert 	When equipped: HP +15%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53534	Survival Expert 	When equipped: HP +20%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53535	Survival Expert 	When equipped: HP +25%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53536	Survival Expert 	When equipped: HP +20%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53537	Survival Expert 	When equipped: HP +25%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53538	Survival Expert 	When equipped: HP +30%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
 53539	Opening Beatdown	When equipped: Attack Damage +4%, Critical Rate +1%	Icon/Buff/Icon_Common_Buff_Akashic	Attack Boost	
 53540	Opening Beatdown	When equipped: Attack Damage +5%, Critical Rate +1%	Icon/Buff/Icon_Common_Buff_Akashic	Attack Boost	
 53541	Opening Beatdown	When equipped: Attack Damage +6%, Critical Rate +2%	Icon/Buff/Icon_Common_Buff_Akashic	Attack Boost	
@@ -800,7 +800,7 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 53641	Shiny 	Can be used when synthesizing A.R Cards to gain synthesis EXP. No stat increase effect.	0	0	
 53642	Stuffed	The 2x Synthesis EXP effect applies to A.R Cards purchased in the Item Mall. There is no stat increase effect.	0	0	
 53643	Stuffed	The 3x Synthesis EXP effect applies to A.R Cards purchased in the Item Mall. There is no stat increase effect.	0	0	
-53651	Cheer Up 	When equipped: Max. HP +5%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53651	Cheer Up 	When equipped: HP +5%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
 53652	Hunter	When you land a Critical Hit (20% chance): Recover 10% SG. Cooldown: 30 sec	Icon/Buff/Icon_Common_Buff_Akashic	SG Recovery	
 53653	Hunter	When you land a Critical Hit (20% chance): Recover 13% SG. Cooldown: 30 sec	Icon/Buff/Icon_Common_Buff_Akashic	SG Recovery	
 53654	Hunter	When you land a Critical Hit (20% chance): Recover 16% SG. Cooldown: 30 sec	Icon/Buff/Icon_Common_Buff_Akashic	SG Recovery	
@@ -843,12 +843,12 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 53691	Swordplay	When equipped: Attack Damage +6%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Damage	
 53692	Swordplay	When equipped: Attack Damage +9%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Damage	
 53693	Swordplay	When equipped: Attack Damage +13%	Icon/Buff/Icon_Common_Buff_Akashic	Increased Attack Damage	
-53694	All Set 	When equipped: Max. HP +8%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
-53695	All Set 	When equipped: Max. HP +13%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
-53696	All Set 	When equipped: Max. HP +18%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
-53697	All Set 	When equipped: Max. HP +12%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
-53698	All Set 	When equipped: Max. HP +17%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
-53699	All Set 	When equipped: Max. HP +22%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53694	All Set 	When equipped: HP +8%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53695	All Set 	When equipped: HP +13%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53696	All Set 	When equipped: HP +18%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53697	All Set 	When equipped: HP +12%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53698	All Set 	When equipped: HP +17%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
+53699	All Set 	When equipped: HP +22%	Icon/Buff/Icon_Common_Buff_Akashic	Increased HP	
 53700	Steady Breathing	When equipped: Recovers stamina 10% every 5.5 sec	Icon/Buff/Icon_Common_Buff_Akashic	Stamina Recovery	
 53701	Steady Breathing	When equipped: Recovers stamina 15% every 5.5 sec	Icon/Buff/Icon_Common_Buff_Akashic	Stamina Recovery	
 53702	Steady Breathing	When equipped: Recovers stamina 20% every 5.5 sec	Icon/Buff/Icon_Common_Buff_Akashic	Stamina Recovery	
@@ -1056,16 +1056,16 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 6620	Reduced cooldown I	Cooldown -7% for 5 sec	Icon/Skill/Howling/Icon_Howling_Skill_SGPassive2	Reduced cooldown	
 6621	Reduced cooldown II	Cooldown -11% for 5 sec	Icon/Skill/Howling/Icon_Howling_Skill_SGPassive2	Reduced cooldown	
 6622	Reduced cooldown III	Cooldown -15% for 5 sec	Icon/Skill/Howling/Icon_Howling_Skill_SGPassive2	Reduced cooldown	
-6640	Cheer Up I	Max HP +600 for 1 min. Max 3 stacks	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
-6641	Cheer Up II	Max HP +900 for 1 min. Max 3 stacks	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
-6642	Cheer Up III	Max HP +1200 for 1 min. Max 3 stacks	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
-6643	Cheer Up IV	Max HP +1500 for 1 min. Max 3 stacks	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
-6644	Cheer Up V	Max HP +2000 for 1 min. Max 3 stacks	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
-6645	Cheers I	Max HP +4000 for 2 min	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
-6646	Cheers II	Max HP +5000 for 2 min	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
-6647	Cheers III	Max HP +6000 for 2 min	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
-6648	Cheers IV	Max HP +8000 for 2 min	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
-6649	Cheers V	Max HP +10000 for 2 min	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
+6640	Cheer Up I	HP +600 for 1 min. Max 3 stacks	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
+6641	Cheer Up II	HP +900 for 1 min. Max 3 stacks	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
+6642	Cheer Up III	HP +1200 for 1 min. Max 3 stacks	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
+6643	Cheer Up IV	HP +1500 for 1 min. Max 3 stacks	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
+6644	Cheer Up V	HP +2000 for 1 min. Max 3 stacks	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
+6645	Cheers I	HP +4000 for 2 min	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
+6646	Cheers II	HP +5000 for 2 min	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
+6647	Cheers III	HP +6000 for 2 min	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
+6648	Cheers IV	HP +8000 for 2 min	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
+6649	Cheers V	HP +10000 for 2 min	Icon/Skill/Howling/Icon_Howling_Skill_WolvesShowtime	Increased HP	
 6650	SG Recovery 	Recovers about 4% SG every 1 sec. (Lasts 5 sec)	Icon/Skill/Howling/Icon_Howling_Skill_SoulScream_A	SG Recovery	
 6651	SG Recovery 	Recovers about 6% SG every 1 sec. (Lasts 5 sec)	Icon/Skill/Howling/Icon_Howling_Skill_SoulScream_A	SG Recovery	
 6652	SG Recovery 	Recovers about 10% SG every 1 sec. (Lasts 5 sec)	Icon/Skill/Howling/Icon_Howling_Skill_SoulScream_A	SG Recovery	
@@ -1852,7 +1852,7 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 60422	True Military Might I	Successful Critical Hits: More DMG to Boss / Named +[1%] for [5sec] (Cooldown: 2sec) (Max Stack: 30). Stacks are retained every 10 stacks (Duration: 180sec at Max Stacks).	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named	
 60423	True Military Might II	More DMG to Boss / Named +[10%] for [60sec].	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named	
 60424	True Military Might III	More DMG to Boss / Named +[30%] for [180sec]. (Cannot be stacked)	Icon/Buff/Icon_Common_Buff_Akashic	More DMG to Boss / Named	
-60630	Cover	Recovers 5% of Max HP every 1 sec for 120 sec.	Icon/Buff/Icon_Common_Buff_HP_Recovery	Max HP Recovery	
+60630	Cover	Recovers 5% of HP every 1 sec for 120 sec.	Icon/Buff/Icon_Common_Buff_HP_Recovery	HP Recovery	
 60637	High Caffeine	Cooldown Reduction +[1]%, Attack Speed +[1]%, and More Damage Taken +[100]%. (Duration: 10sec)	Icon/Buff/Icon_Common_Buff_Akashic	Cooldown Reduction, More Damage Taken	
 60638	High Caffeine	Cooldown Reduction +[3]%, Attack Speed +[3]%, and More Damage Taken +[100]%. (Duration: 10sec)	Icon/Buff/Icon_Common_Buff_Akashic	Cooldown Reduction, More Damage Taken	
 60639	High Caffeine	Cooldown Reduction +[5]%, Attack Speed +[5]%, and More Damage Taken +[100]%. (Duration: 10sec)	Icon/Buff/Icon_Common_Buff_Akashic	Cooldown Reduction, More Damage Taken	

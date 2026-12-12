@@ -1,7 +1,7 @@
 Unkown1	Unkown2	Unkown3	Unkown4	Unkown5	Unkown6	
 11001	Icon/Buff/Icon_Common_Buff_ATK_0	Attack Damage Up	ATK Increase	Attack Damage +{0}%	Attack Damage Up: [{0}%] +{1}%<br>Max Level: 82	
 11002	Icon/Buff/Icon_Common_Buff_Accuracy_0	Accuracy Up	ACU Increase	Accuracy +{0}	Accuracy Up: [{0}] +{1}<br>Max Level: 78	
-11003	Icon/Buff/Icon_Common_Buff_Reg_0	HP Up	HP Increase	Max HP +{0}%	Max HP Up: [{0}%] +{1}%<br>Max Level: 73	
+11003	Icon/Buff/Icon_Common_Buff_Reg_0	HP Up	HP Increase	HP +{0}%	HP Up: [{0}%] +{1}%<br>Max Level: 73	
 11004	Icon/Buff/Icon_Common_Buff_CRI_0	Critical Rate Up	CRI Increase	Critical Rate +{0}%	Critical Rate Up: [{0}%] +{1}%<br>Max Level: 52	
 11005	Icon/Buff/Icon_Common_Buff_ATK_0	More Damage to Boss	-	More Damage to Boss +{0}%	More Damage to Boss: [{0}%] +{1}%<br>Max Level: 30	
 12001	Icon/Buff/Icon_Common_Buff_VampHP2_01	Combat Breath	-	Recover SG [5%] in case of Critical Hits (Cooldown: 3sec)	-	
@@ -9,7 +9,7 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5	Unkown6
 12003	Icon/Buff/Icon_Common_Buff_ATK_01	Body Enhancement	-	Attack Damage +30% (Passive)	-	
 12101	Icon/Buff/Icon_Common_Buff_ATK_01	Rage	-	Attack Damage +50% when Being Attacked (Duration: 10sec / Duration can be reset)	-	
 12102	Icon/Buff/Icon_Common_Buff_Revive_01	Resurgence	-	Recover HP [50%] when less than 20% HP remaining (Cooldown: 60sec)	-	
-12103	Icon/Buff/Icon_Common_Buff_Reg_01	Body of Steel	-	Max HP +50% (Passive)	-	
+12103	Icon/Buff/Icon_Common_Buff_Reg_01	Body of Steel	-	HP +50% (Passive)	-	
 12201	Icon/Buff/Icon_Common_Buff_BreakErode_01	Craving	-	Recover SV [100] at the start of a battle	-	
 12202	Icon/Buff/Icon_Common_Buff_ASR_01	Declaration of War	-	More Damage to Boss +[30%] for 60sec at the start of a battle	-	
 12203	Icon/Buff/Icon_Common_Buff_ATK_01	Boss Hunter	-	More Damage to Boss +[15%] (Passive)	-	

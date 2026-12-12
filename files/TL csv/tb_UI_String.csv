@@ -366,7 +366,7 @@ Unkown1	Unkown2	Unkown3
 606	0	Current Soul Vapor	
 607	0	Soul Vapor	
 608	0	Movement Speed [%]	
-609	0	Attack Speed	
+609	0	Attack Speed [%]	
 610	0	Min. Attack Damage	
 611	0	Max. Attack Damage	
 612	0	Min. Magic Attack Damage	
@@ -449,7 +449,7 @@ Unkown1	Unkown2	Unkown3
 728	0	Lv.{0}	
 729	0	Recycle Shop [{0}]	
 730	0	Option Refinement [{0}]	
-731	0	Rank {0}	
+731	0	#{0}	
 732	0	casual raids are also known as the [Alternate Vacuum], and take place in a Team Maze on high difficulty. Prepare well before attempting them.	
 733	0	The most difficult raid, [Golden Citadel], takes place in a Maze with 5 sections. Be sure that you aren't blinded by the golden temptation.	
 734	0	Challenge your limits in the extreme combat training simulation, Steel Grave. You can challenge it 5 times per day.	
@@ -885,7 +885,7 @@ Unkown1	Unkown2	Unkown3
 2273	0	Your H.E.M.S invoice was sent to {0}.	
 2274	0	You returned the H.E.M.S message to {0}.	
 2275	0	Messages containing invoices cannot be returned.	
-2276	0	Returned messages cannot be returned again. 	
+2276	0	Returned messages cannot be returned again.	
 2277	0	You cannot return system messages.	
 2278	0	Delete all	
 2279	0	Receive all	
@@ -1324,7 +1324,7 @@ Unkown1	Unkown2	Unkown3
 7000	0	Preset	
 7001	0	Reset<br>Skill tree	
 7002	0	 	
-7003	0	 Stage	
+7003	0	Stage	
 7004	0	Please select a Skill tree.	
 7005	0	Break Skill	
 7006	0	Outburst	
@@ -1572,10 +1572,10 @@ Unkown1	Unkown2	Unkown3
 10211	0	Alpha Mode	
 10212	0	Default Mode	
 10221	0	Second Stair	
-10231	0	E. Cloudream 	
-10232	0	W. Cloudream 	
-10233	0	S. Cloudream 	
-10234	0	N. Cloudream 	
+10231	0	E. Cloudream	
+10232	0	W. Cloudream	
+10233	0	S. Cloudream	
+10234	0	N. Cloudream	
 10241	0	Portal Activated	
 10242	0	Portal Deactivated	
 10243	0	Gate Opened	
@@ -2079,26 +2079,26 @@ Unkown1	Unkown2	Unkown3
 18556	0	Whirl Dance	
 18557	0	Phantom Release	
 18558	0	Trouble Pass	
-18559	0	Histeric Shock	
+18559	0	Hysteric Shock	
 18560	0	Beast Parade	
-18561	0	Biz Play	
-18562	0	Decade Pulse	
+18561	0	Beads Play	
+18562	0	Decayed Pulse	
 18563	0	Soul Scream	
-18564	0	Twist Pool	
-18565	0	Beast Team	
+18564	0	Twist Pull	
+18565	0	Beast Party	
 18566	0	Best Tempo	
-18567	0	Black Morath	
+18567	0	Black Morass	
 18568	0	Bass Attack	
 18569	0	Break Erosion	
 18570	0	Hammer Crash	
 18571	0	Camel Spin	
 18572	0	Assault Dive	
-18573	0	Fire Summer Salt	
+18573	0	Fire Somersault	
 18574	0	Spiral Pierce	
 18575	0	Eternal Abyss	
 18576	0	Pulse Fire	
 18577	0	Limit Break	
-18578	0	Bulletstorm	
+18578	0	Bullet Storm	
 18579	0	Full Burst	
 18580	0	Earthquake	
 18581	0	Electric Cannon	
@@ -2149,31 +2149,31 @@ Unkown1	Unkown2	Unkown3
 18816	0	NED Company April Fools Coupon	
 18817	0	Gold rush campaign Silver Chance Coupon	
 18818	0	Gold rush campaign Gold Chance Coupon	
-19000	0	<font color='#47C83E'>Attack +3%/partial Damage +5%</font>	
-19001	0	<font color='#4374D9'>Attack +5%/partial Damage +7%</font>	
-19002	0	<font color='#E0B94F'>Attack +7%/partial Damage +10%</font>	
-19003	0	<font color='#F15F5F'>Attack +10%/partial Damage +14%/Armor break +3%</font>	
-19004	0	<font color='#8041D9'>Attack +15%/partial Damage +20%/Armor break +5%</font>	
-19005	0	<font color='#47C83E'>Attack +240/defence +12%/HP +12%</font>	
-19006	0	<font color='#4374D9'>Attack +340/defence +17%/HP +17%</font>	
-19007	0	<font color='#E0B94F'>Attack +490/defence +25%/HP +25%</font>	
-19008	0	<font color='#F15F5F'>Attack +700/defence +35%/HP +35%</font>	
-19009	0	<font color='#8041D9'>Attack +1,000/defence +50%/HP +50%</font>	
-19010	0	<font color='#47C83E'>Evasion rate 24/crit Resist 1%</font>	
-19011	0	<font color='#4374D9'>Evasion rate 34/crit Resist 2%</font>	
-19012	0	<font color='#E0B94F'>Evasion rate 49/crit Resist 3%</font>	
-19013	0	<font color='#F15F5F'>Evasion rate 70/crit Resist 4%/Damage reduction 4%</font>	
-19014	0	<font color='#8041D9'>Evasion rate 100/crit Resist 5%/Damage reduction 5%</font>	
-19015	0	<font color='#47C83E'>Max. stamina 5/attack speed 1%</font>	
-19016	0	<font color='#4374D9'>Max. stamina 8/attack speed 2%</font>	
-19017	0	<font color='#E0B94F'>Max. stamina 11/attack speed 3%</font>	
-19018	0	<font color='#F15F5F'>Max. stamina 14/attack speed 4%/move speed 3%</font>	
-19019	0	<font color='#8041D9'>Max. stamina 17/attack speed 5%/move speed 4%</font>	
-19020	0	<font color='#47C83E'>Accuracy 28/crit Damage 600</font>	
-19021	0	<font color='#4374D9'>Accuracy 41/crit Damage 700</font>	
-19022	0	<font color='#E0B94F'>Accuracy 58/crit Damage 800</font>	
-19023	0	<font color='#F15F5F'>Accuracy 84/crit Damage 900/crit 1%</font>	
-19024	0	<font color='#8041D9'>Accuracy 120/crit Damage 1,000/crit 2%</font>	
+19000	0	<font color='#47C83E'>Attack +3%/Partial Damage +5%</font>	
+19001	0	<font color='#4374D9'>Attack +5%/Partial Damage +7%</font>	
+19002	0	<font color='#E0B94F'>Attack +7%/Partial Damage +10%</font>	
+19003	0	<font color='#F15F5F'>Attack +10%/Partial Damage +14%/Armor Break +3%</font>	
+19004	0	<font color='#8041D9'>Attack +15%/Partial Damage +20%/Armor Break +5%</font>	
+19005	0	<font color='#47C83E'>Attack +240/Defense +12%/HP +12%</font>	
+19006	0	<font color='#4374D9'>Attack +340/Defense +17%/HP +17%</font>	
+19007	0	<font color='#E0B94F'>Attack +490/Defense +25%/HP +25%</font>	
+19008	0	<font color='#F15F5F'>Attack +700/Defense +35%/HP +35%</font>	
+19009	0	<font color='#8041D9'>Attack +1,000/Defense +50%/HP +50%</font>	
+19010	0	<font color='#47C83E'>Evasion 24/Crit Resist 1%</font>	
+19011	0	<font color='#4374D9'>Evasion 34/Crit Resist 2%</font>	
+19012	0	<font color='#E0B94F'>Evasion 49/Crit Resist 3%</font>	
+19013	0	<font color='#F15F5F'>Evasion 70/Crit Resist 4%/Damage Reduction 4%</font>	
+19014	0	<font color='#8041D9'>Evasion 100/Crit Resist 5%/Damage Reduction 5%</font>	
+19015	0	<font color='#47C83E'>Stamina 5/Attack Speed 1%</font>	
+19016	0	<font color='#4374D9'>Stamina 8/Attack Speed 2%</font>	
+19017	0	<font color='#E0B94F'>Stamina 11/Attack Speed 3%</font>	
+19018	0	<font color='#F15F5F'>Stamina 14/Attack Speed 4%/Move Speed 3%</font>	
+19019	0	<font color='#8041D9'>Stamina 17/Attack Speed 5%/Move Speed 4%</font>	
+19020	0	<font color='#47C83E'>Accuracy 28/Crit Damage 600</font>	
+19021	0	<font color='#4374D9'>Accuracy 41/Crit Damage 700</font>	
+19022	0	<font color='#E0B94F'>Accuracy 58/Crit Damage 800</font>	
+19023	0	<font color='#F15F5F'>Accuracy 84/Crit Damage 900/Crit 1%</font>	
+19024	0	<font color='#8041D9'>Accuracy 120/Crit Damage 1,000/Crit 2%</font>	
 19025	0	<font color='#47C83E'>Attack 3%</font>	
 19026	0	<font color='#4374D9'>Attack 5%</font>	
 19027	0	<font color='#E0B94F'>Attack 10%</font>	
@@ -2184,15 +2184,15 @@ Unkown1	Unkown2	Unkown3
 19032	0	<font color='#E0B94F'>Crit Rate +3%</font>	
 19033	0	<font color='#F15F5F'>Crit Rate +4%</font>	
 19034	0	<font color='#8041D9'>Crit Rate +5%</font>	
-19035	0	<font color='#47C83E'>Super Armor break 3%</font>	
-19036	0	<font color='#4374D9'>Super Armor break 7%</font>	
-19037	0	<font color='#E0B94F'>Super Armor break 12%</font>	
-19038	0	<font color='#F15F5F'>Super Armor break 18%</font>	
-19039	0	<font color='#8041D9'>Super Armor break 25%</font>	
+19035	0	<font color='#47C83E'>Super Armor Break 3%</font>	
+19036	0	<font color='#4374D9'>Super Armor Break 7%</font>	
+19037	0	<font color='#E0B94F'>Super Armor Break 12%</font>	
+19038	0	<font color='#F15F5F'>Super Armor Break 18%</font>	
+19039	0	<font color='#8041D9'>Super Armor Break 25%</font>	
 19040	0	<font color='#47C83E'>Attack Speed +1%/Move Speed +1%</font>	
 19041	0	<font color='#4374D9'>Attack Speed +2%/Move Speed +2%</font>	
 19042	0	<font color='#E0B94F'>Attack Speed +3%/Move Speed +3%</font>	
-19043	0	<font color='#F15F5F'>Attack speed 5%/move speed 5%</font>	
+19043	0	<font color='#F15F5F'>Attack Speed 5%/Move Speed 5%</font>	
 19044	0	<font color='#8041D9'>Attack Speed +6%/Move Speed +6%</font>	
 19045	0	<font color='#47C83E'>Crit Damage +700</font>	
 19046	0	<font color='#4374D9'>Crit Damage +850</font>	
@@ -2961,9 +2961,9 @@ Unkown1	Unkown2	Unkown3
 24670	0	Socketable Item Extractor	
 24672	0	Energy Converter Parts	
 24750	0	Normal	
-24751	0	Standard Attack Brooch	
-24752	0	Standard Defense Brooch	
-24753	0	Standard Technical Brooch	
+24751	0	Attack Brooch	
+24752	0	Defense Brooch	
+24753	0	Technical Brooch	
 24754	0	Normal	
 24755	0	Costume Package	
 24756	0	Normal	
@@ -2997,9 +2997,9 @@ Unkown1	Unkown2	Unkown3
 24784	0	Earring	
 24785	0	Ring	
 24786	0	Weapon Familiar	
-24787	0	Standard Attack Brooch	
-24788	0	Standard Defense Brooch	
-24789	0	Standard Effect Brooch	
+24787	0	Attack Brooch	
+24788	0	Defense Brooch	
+24789	0	Technical Brooch	
 24790	0	Consumables	
 24791	0	Respawn	
 24792	0	Package	
@@ -3153,10 +3153,10 @@ Unkown1	Unkown2	Unkown3
 26010	0	HP[%]	
 26011	0	Luck	
 26012	0	Luck [%]	
-26013	0	Max HP	
+26013	0	HP	
 26014	0	HP[%]	
-26015	0	Max HP	
-26016	0	Max. HP [%]	
+26015	0	HP	
+26016	0	HP [%]	
 26017	0	SG	
 26018	0	SG[%]	
 26019	0	Max. SG	
@@ -3200,7 +3200,7 @@ Unkown1	Unkown2	Unkown3
 26057	0	Resist: Burn [%]	
 26058	0	Poison Resist [%]	
 26059	0	Electric Resist [%]	
-26060	0	Evade	
+26060	0	Evasion	
 26061	0	Evade Magic Attack [%]	
 26062	0	Attack Hit Rate: Effect (unused)	
 26063	0	Magic Hit Rate: Effect (unused)	
@@ -3423,7 +3423,7 @@ Unkown1	Unkown2	Unkown3
 27842	0	Received Damage increases your next attack Damage: +{0}% (reset on hit)	
 27843	0	Evasion has a 5% probability of recovers your HP: {0}%	
 27844	0	In District 6, your crit rate increases: +{0}%	
-27845	0	In District 6, your max HP increases: +{0}%	
+27845	0	In District 6, your HP increases: +{0}%	
 27846	0	In District 6, your crit Damage increases: +{0}%	
 27847	0	Crit Damage to opponents over 70% HP increases: +{0} (reset on a crit hit)	
 27848	0	HP from 20% downwards has a 20% probability of recovers your HP: {0}	
@@ -4316,7 +4316,7 @@ Unkown1	Unkown2	Unkown3
 37523	0	Rank	
 37524	0	Character Name	
 37525	0	Cumulate Soul Point	
-37526	0	#{0}	
+37526	0	Rank {0}	
 37527	0	Current Soul Point	
 37529	0	Guild Name	
 37530	0	Result	
@@ -4585,7 +4585,7 @@ Unkown1	Unkown2	Unkown3
 40270	0	A simulation controller will be summoned when the Land Crasher has been defeated.	
 40271	0	Operating the 2 simulation controllers will create a wave that significantly reduces Warlike's defence.	
 40272	0	Operate the simulation controller to get suppressive fire from the gun turret.<br>The gun turret will be destroyed after 1 use.	
-40273	0	When the simulation controller, which will appear in 30 s, is operated, a powerful laser gun will be fired.<br>The laser gun will damage both allies and enemies, adding 90% of max. HP as damage.	
+40273	0	When the simulation controller, which will appear in 30 s, is operated, a powerful laser gun will be fired.<br>The laser gun will damage both allies and enemies, adding 90% of HP as damage.	
 40274	0	The laser gun will be fired shortly.	
 40275	0	Destroy the Crystal Cube to recover your HP.	
 40276	0	Crowler is getting ready for a self-destruction attack. He is going to restore the enemies' HP.	
@@ -4992,8 +4992,8 @@ Unkown1	Unkown2	Unkown3
 42066	0	Senior Doctor	
 42067	0	Single Leg	
 42068	0	Sora	
-42069	0	 Flame Tempest	
-42070	0	 Vicious Flame Tempest	
+42069	0	Flame Tempest	
+42070	0	Vicious Flame Tempest	
 42071	0	Scar	
 42072	0	Bloody Giant Scar	
 42073	0	Raging Bloody Giant Scar	
@@ -6986,51 +6986,51 @@ Unkown1	Unkown2	Unkown3
 19052	0	<font color='#E0B94F'>Crit 3%</font>	
 19053	0	<font color='#F15F5F'>Crit 4%</font>	
 19054	0	<font color='#8041D9'>Crit 5%</font>	
-19055	0	<font color='#47C83E'>Evasion rate 40</font>	
-19056	0	<font color='#4374D9'>Evasion rate 80</font>	
-19057	0	<font color='#E0B94F'>Evasion rate 120</font>	
-19058	0	<font color='#F15F5F'>Evasion rate 160/attack speed 1%</font>	
-19059	0	<font color='#8041D9'>Evasion rate 200/attack speed 2%</font>	
+19055	0	<font color='#47C83E'>Evasion 40</font>	
+19056	0	<font color='#4374D9'>Evasion 80</font>	
+19057	0	<font color='#E0B94F'>Evasion 120</font>	
+19058	0	<font color='#F15F5F'>Evasion 160/Attack Speed 1%</font>	
+19059	0	<font color='#8041D9'>Evasion 200/Attack Speed 2%</font>	
 19060	0	<font color='#47C83E'>Crit Damage 550</font>	
 19061	0	<font color='#4374D9'>Crit Damage 750</font>	
-19062	0	<font color='#E0B94F'>Crit Damage 950 / Maze move speed 1%</font>	
-19063	0	<font color='#F15F5F'>Crit Damage 1150 / Maze move speed 2%</font>	
-19064	0	<font color='#8041D9'>Crit Damage 1350 / Maze move speed 3%</font>	
-19065	0	<font color='#47C83E'>Attack speed 1% / 1% critical hit</font>	
-19066	0	<font color='#4374D9'>Attack speed 2% / 1% critical hit</font>	
-19067	0	<font color='#E0B94F'>Attack speed 3% / 1% critical hit</font>	
-19068	0	<font color='#F15F5F'>Attack speed 5% / 2% critical hit</font>	
-19069	0	<font color='#8041D9'>Attack speed 6%/crit 3%</font>	
-19070	0	<font color='#47C83E'>Crit 1%/Super Armor break 3%</font>	
-19071	0	<font color='#4374D9'>Crit 1%/Super Armor break 5%</font>	
-19072	0	<font color='#E0B94F'>Crit 1%/Super Armor break 7%</font>	
-19073	0	<font color='#F15F5F'>Crit 2%/Super Armor break 10%</font>	
-19074	0	<font color='#8041D9'>Crit 3%/Super Armor break 15%</font>	
-19075	0	<font color='#47C83E'>Crit Damage 240/attack 190</font>	
-19076	0	<font color='#4374D9'>Crit Damage 340/attack 270</font>	
-19077	0	<font color='#E0B94F'>Crit Damage 490/attack 390</font>	
-19078	0	<font color='#F15F5F'>Crit Damage 700/attack 560/crit 3%</font>	
-19079	0	<font color='#8041D9'>Crit Damage 1,000/attack 800/crit 3%</font>	
-19080	0	<font color='#47C83E'>HP 24%/attack 600/Damage reduction 2%</font>	
-19081	0	<font color='#4374D9'>HP 34%/attack 857/Damage reduction 3%</font>	
-19082	0	<font color='#E0B94F'>HP 49%/attack 1,225/Damage reduction 5%</font>	
-19083	0	<font color='#F15F5F'>HP 70%/attack 1,750/Damage reduction 7%</font>	
-19084	0	<font color='#8041D9'>HP 100%/attack 2,500/Damage reduction 10%</font>	
-19085	0	<font color='#47C83E'>defense 24%/Damage reduction 1%/HP 1,200</font>	
-19086	0	<font color='#4374D9'>defense 34%/Damage reduction 2%/HP 1,715</font>	
-19087	0	<font color='#E0B94F'>defense 49%/Damage reduction 3%/HP 2,450</font>	
-19088	0	<font color='#F15F5F'>defense 70%/Damage reduction 4%/HP 3,500</font>	
-19089	0	<font color='#8041D9'>defense 100%/Damage reduction 5%/HP 5,000</font>	
-19090	0	<font color='#47C83E'>Max. stamina 5/crit Damage 192/hit 48</font>	
-19091	0	<font color='#4374D9'>Max. stamina 7/crit Damage 274/hit 68</font>	
-19092	0	<font color='#E0B94F'>Max. stamina 10/crit Damage 392/hit 98</font>	
-19093	0	<font color='#F15F5F'>Max. stamina 14/crit Damage 560/hit 140</font>	
-19094	0	<font color='#8041D9'>Max. stamina 20/crit Damage 800/hit 200</font>	
-19095	0	<font color='#47C83E'>Max. HP 1,920/stamina Recovery 1/Attack 120</font>	
-19096	0	<font color='#4374D9'>Max. HP 2,744/stamina Recovery 2/Attack 171</font>	
-19097	0	<font color='#E0B94F'>Max. HP 3,920/stamina Recovery 3/Attack 245</font>	
-19098	0	<font color='#F15F5F'>Max. HP 5,600/stamina Recovery 4/Attack 350</font>	
-19099	0	<font color='#8041D9'>Max. HP 8,000/stamina Recovery 5/Attack 500</font>	
+19062	0	<font color='#E0B94F'>Crit Damage 950 / Maze Move Speed 1%</font>	
+19063	0	<font color='#F15F5F'>Crit Damage 1150 / Maze Move Speed 2%</font>	
+19064	0	<font color='#8041D9'>Crit Damage 1350 / Maze Move Speed 3%</font>	
+19065	0	<font color='#47C83E'>Attack Speed 1% / 1% Crit</font>	
+19066	0	<font color='#4374D9'>Attack Speed 2% / 1% Crit</font>	
+19067	0	<font color='#E0B94F'>Attack Speed 3% / 1% Crit</font>	
+19068	0	<font color='#F15F5F'>Attack Speed 5% / 2% Crit</font>	
+19069	0	<font color='#8041D9'>Attack Speed 6%/Crit 3%</font>	
+19070	0	<font color='#47C83E'>Crit 1%/Super Armor Break 3%</font>	
+19071	0	<font color='#4374D9'>Crit 1%/Super Armor Break 5%</font>	
+19072	0	<font color='#E0B94F'>Crit 1%/Super Armor Break 7%</font>	
+19073	0	<font color='#F15F5F'>Crit 2%/Super Armor Break 10%</font>	
+19074	0	<font color='#8041D9'>Crit 3%/Super Armor Break 15%</font>	
+19075	0	<font color='#47C83E'>Crit Damage 240/Attack 190</font>	
+19076	0	<font color='#4374D9'>Crit Damage 340/Attack 270</font>	
+19077	0	<font color='#E0B94F'>Crit Damage 490/Attack 390</font>	
+19078	0	<font color='#F15F5F'>Crit Damage 700/Attack 560/Crit 3%</font>	
+19079	0	<font color='#8041D9'>Crit Damage 1,000/Attack 800/Crit 3%</font>	
+19080	0	<font color='#47C83E'>HP 24%/Attack 600/Damage Reduction 2%</font>	
+19081	0	<font color='#4374D9'>HP 34%/Attack 857/Damage Reduction 3%</font>	
+19082	0	<font color='#E0B94F'>HP 49%/Attack 1,225/Damage Reduction 5%</font>	
+19083	0	<font color='#F15F5F'>HP 70%/Attack 1,750/Damage Reduction 7%</font>	
+19084	0	<font color='#8041D9'>HP 100%/Attack 2,500/Damage Reduction 10%</font>	
+19085	0	<font color='#47C83E'>Defense 24%/Damage Reduction 1%/HP 1,200</font>	
+19086	0	<font color='#4374D9'>Defense 34%/Damage Reduction 2%/HP 1,715</font>	
+19087	0	<font color='#E0B94F'>Defense 49%/Damage Reduction 3%/HP 2,450</font>	
+19088	0	<font color='#F15F5F'>Defense 70%/Damage Reduction 4%/HP 3,500</font>	
+19089	0	<font color='#8041D9'>Defense 100%/Damage Reduction 5%/HP 5,000</font>	
+19090	0	<font color='#47C83E'>Stamina 5/Crit Damage 192/Hit 48</font>	
+19091	0	<font color='#4374D9'>Stamina 7/Crit Damage 274/Hit 68</font>	
+19092	0	<font color='#E0B94F'>Stamina 10/Crit Damage 392/Hit 98</font>	
+19093	0	<font color='#F15F5F'>Stamina 14/Crit Damage 560/Hit 140</font>	
+19094	0	<font color='#8041D9'>Stamina 20/Crit Damage 800/Hit 200</font>	
+19095	0	<font color='#47C83E'>HP 1,920/Stamina Recovery 1/Attack 120</font>	
+19096	0	<font color='#4374D9'>HP 2,744/Stamina Recovery 2/Attack 171</font>	
+19097	0	<font color='#E0B94F'>HP 3,920/Stamina Recovery 3/Attack 245</font>	
+19098	0	<font color='#F15F5F'>HP 5,600/Stamina Recovery 4/Attack 350</font>	
+19099	0	<font color='#8041D9'>HP 8,000/Stamina Recovery 5/Attack 500</font>	
 19402	0	Assassin	
 19403	0	Fortress	
 52801	0	Set effect change failed.	
@@ -7165,7 +7165,7 @@ Unkown1	Unkown2	Unkown3
 27880	0	There is a 3% probability that received damage will affect your opponent's attack speed: {0}%	
 27881	0	Opponent's Defense: {0}	
 27882	0	Received damage increases your attack speed for 1 sec: +{0}%	
-27894	0	In PvP you have a 5% probability to inflict the following damage: {0}% of enemy's max HP	
+27894	0	In PvP you have a 5% probability to inflict the following damage: {0}% of enemy's HP	
 28270	0	Rank	
 28271	0	Character	
 28272	0	Level	
@@ -7193,7 +7193,7 @@ Unkown1	Unkown2	Unkown3
 37703	0	Your Zenny will be moved to your Inventory.	
 37704	0	Cannot deposit Zenny.	
 37705	0	Cannot withdraw Zenny.	
-38017	0	Max. HP: +{0}%	
+38017	0	HP: +{0}%	
 38018	0	Max. SG: +{0}%	
 38019	0	FP Consumption: -{0}	
 38020	0	Secret Event Appearance {0}%	
@@ -7511,8 +7511,8 @@ Unkown1	Unkown2	Unkown3
 27932	0	When using a consumable item, 50% chance to<br>increase Critical Damage by {0} for 3 sec.	
 27933	0	When using a consumable item, 50% chance to<br>increase Defense by {0} for 3 sec.	
 18311	0	Pop Candy	
-18915	0	Daily limit/Character: {0}	
-18916	0	Daily limit/Account: {0}	
+18915	0	Char. Daily Limit : {0}	
+18916	0	Acc. Daily Limit : {0}	
 20172	0	Yin Yang Temple	
 20173	0	Cast Yin Yang Spell	
 20174	0	{0} is casting Yin Yang Spell.	
@@ -7564,12 +7564,12 @@ Unkown1	Unkown2	Unkown3
 19821	0	Mission Call	
 19822	0	Geometry Platoon	
 19830	0	Bloody Blossom	
-19831	0	Fury Maha	
+19831	0	Fury Mach	
 19832	0	Asmodeus	
 19840	0	Drastic Landing	
 19841	0	Counter Stream	
 19842	0	Activity Overcharge	
-19850	0	Neckless Princess	
+19850	0	Reckless Princess	
 19851	0	Wolves Showtime	
 19852	0	Stella's Symphony	
 22692	0	Show Help window	
@@ -7781,7 +7781,7 @@ Unkown1	Unkown2	Unkown3
 11023	0	Dawn	
 11024	0	Challenger's	
 11025	0	Obsessed	
-11026	0	Cloudy 	
+11026	0	Cloudy	
 11027	0	Tempest	
 11028	0	Trendy	
 11029	0	FALSE	
@@ -7829,7 +7829,7 @@ Unkown1	Unkown2	Unkown3
 11205	0	Dawn	
 11206	0	Challenger's	
 11207	0	Obsessed	
-11208	0	Cloudy 	
+11208	0	Cloudy	
 11209	0	Tempest	
 11210	0	Trendy	
 11211	0	FALSE	
@@ -7881,7 +7881,7 @@ Unkown1	Unkown2	Unkown3
 11257	0	Dawn	
 11258	0	Challenger's	
 11259	0	Obsessed	
-11260	0	Cloudy 	
+11260	0	Cloudy	
 11261	0	Tempest	
 11262	0	Trendy	
 11263	0	FALSE	
@@ -7914,7 +7914,7 @@ Unkown1	Unkown2	Unkown3
 11324	0	Supernatural	
 11325	0	Wild	
 11326	0	Simple	
-11327	0	Traveler's 	
+11327	0	Traveler's	
 11328	0	Vitality	
 11329	0	Weird	
 11330	0	Strange	
@@ -7932,7 +7932,7 @@ Unkown1	Unkown2	Unkown3
 11342	0	FALSE	
 11343	0	Arrogant	
 11344	0	Solid	
-11345	0	Winner's 	
+11345	0	Winner's	
 11346	0	Spiral	
 11347	0	Volcanic	
 11348	0	Explosive	
@@ -7941,7 +7941,7 @@ Unkown1	Unkown2	Unkown3
 11351	0	Dawn	
 11352	0	Challenger's	
 11353	0	Obsessed	
-11354	0	Cloudy 	
+11354	0	Cloudy	
 11355	0	Tempest	
 11356	0	Trendy	
 11357	0	FALSE	
@@ -7974,7 +7974,7 @@ Unkown1	Unkown2	Unkown3
 11418	0	Supernatural	
 11419	0	Wild	
 11420	0	Simple	
-11421	0	Traveler's 	
+11421	0	Traveler's	
 11422	0	Vitality	
 11423	0	Weird	
 11424	0	Strange	
@@ -8001,7 +8001,7 @@ Unkown1	Unkown2	Unkown3
 11445	0	Dawn	
 11446	0	Challenger's	
 11447	0	Obsessed	
-11448	0	Cloudy 	
+11448	0	Cloudy	
 11449	0	Tempest	
 11450	0	Trendy	
 11451	0	FALSE	
@@ -8034,7 +8034,7 @@ Unkown1	Unkown2	Unkown3
 11512	0	Supernatural	
 11513	0	Wild	
 11514	0	Simple	
-11515	0	Traveler's 	
+11515	0	Traveler's	
 11516	0	Passionate	
 11517	0	Weird	
 11518	0	Strange	
@@ -8061,7 +8061,7 @@ Unkown1	Unkown2	Unkown3
 11539	0	Dawn	
 11540	0	Challenger's	
 11541	0	Obsessed	
-11542	0	Cloudy 	
+11542	0	Cloudy	
 11543	0	Tempest	
 11544	0	Trendy	
 11545	0	FALSE	
@@ -8094,7 +8094,7 @@ Unkown1	Unkown2	Unkown3
 11606	0	Supernatural	
 11607	0	Wild	
 11608	0	Simple	
-11609	0	Traveler's 	
+11609	0	Traveler's	
 11610	0	Vitality	
 64002	0	<font color='#0099FF'>Tag Refine possible</font>	
 64001	0	Grade Modification	
@@ -8668,8 +8668,8 @@ Unkown1	Unkown2	Unkown3
 30204	0	Crit	
 30205	0	Normal	
 30206	0	Additional costume effect	
-21106	0	 Craft Limit/Character	
-21107	0	 Craft Limit/Account	
+21106	0	Craft Limit/Character	
+21107	0	Craft Limit/Account	
 21108	0	Craft Max.	
 52258	0	You have reached the crafting maximum and cannot craft further.	
 21109	0	Resets daily at 09:00 JST	
@@ -8868,7 +8868,7 @@ Unkown1	Unkown2	Unkown3
 20217	0	Sailor	
 20218	0	Cheer everyone's spirit up.	
 20219	0	{0} is cheering everyone's spirit up.	
-40770	0	Super Fantastic Nice Dynamite Attack! 	
+40770	0	Super Fantastic Nice Dynamite Attack!	
 40771	0	Ultra Miracle Sexy King Hyper Spin!	
 40772	0	Megatone Gorgeous Ultimate King-god Big Bang Ice Crash!	
 11714	0	Overly Confident	
@@ -8890,19 +8890,19 @@ Unkown1	Unkown2	Unkown3
 1061	0	Two-Point Bind Hairstyles	
 1064	0	Sweet Braided Blended Hairstyles	
 1065	0	Long Straight Blended Ponytail	
-18584	0	Slash Wound	
-18585	0	Drop Raven	
+18584	0	Slash Cut	
+18585	0	Crow Overturn	
 18586	0	Cat Blade, 1st Form: Flash	
 18587	0	Cat Blade, 2nd Form: Hidden Claw	
 18588	0	Bloody Battle Stance	
-18589	0	Predator's Craving	
+18589	0	Predator's Desire	
 18590	0	Cat Blade, 3rd Form: Falconry	
 18591	0	Cat Blade, 4th Form: Moon Slash	
 18592	0	Cat Blade, 5th Form: Air Raid	
 18593	0	Cat Blade, 6th Form: Oni	
 18594	0	Cat Blade, Zeroth Form: Blade Storm	
-18595	0	Predator's Rage	
-18596	0	End drawed by predator	
+18595	0	Rage of Predator	
+18596	0	Call of Predator: The End	
 18597	0	Break Erosion	
 771001	0	Desire DesperRoar	
 20226	0	Enemy Festa	
@@ -9477,17 +9477,17 @@ Unkown1	Unkown2	Unkown3
 5477	0	A girl created to resist and to not surrender against the world. Persist through with solid and unwavering willingness.	
 18598	0	Air Burst	
 18599	0	Sonic Boom	
-18605	0	Lightening Rod	
-18606	0	Swift Step	
+18605	0	Lightning Rod	
+18606	0	Swift Stab	
 18607	0	Rejection Field	
 18608	0	Spear Dance	
 18609	0	Vicious Woodpecker	
-18610	0	Angelic Step	
-18611	0	Amazon's Hunt	
+18610	0	Angelic Stab	
+18611	0	Amazoness Hunt	
 18612	0	Support Call	
-18613	0	Manbath Coil	
+18613	0	Mambas Coil	
 18614	0	Ascending Tornado	
-18615	0	Super Nova	
+18615	0	Supernova	
 1062	0	Single-Point Side Ponytail	
 781001	0	Indomitable Bombing Spear	
 782001	0	Renewal Spear	
@@ -9543,7 +9543,7 @@ Unkown1	Unkown2	Unkown3
 18269	0	Top	
 18270	0	Bottom	
 19100	0	Attack <font color='#E0B94F'>7%</font> / <font color='#F15F5F'>10%</font> / <font color='#8041D9'>15%</font> Increase	
-19101	0	Max Stamina <font color='#E0B94F'>11</font> / <font color='#F15F5F'>14</font> / <font color='#8041D9'>17</font> Increase	
+19101	0	Stamina <font color='#E0B94F'>11</font> / <font color='#F15F5F'>14</font> / <font color='#8041D9'>17</font> Increase	
 19102	0	Hit Rate <font color='#E0B94F'>58</font> / <font color='#F15F5F'>84</font> / <font color='#8041D9'>120</font> Increase	
 19103	0	Attack <font color='#E0B94F'>490</font> / <font color='#F15F5F'>700</font> / <font color='#8041D9'>1000</font> Increase	
 19104	0	Evasion <font color='#E0B94F'>49</font> / <font color='#F15F5F'>70</font> / <font color='#8041D9'>100</font> Increase	
@@ -9756,7 +9756,7 @@ Unkown1	Unkown2	Unkown3
 37372	0	Stats Growth	
 37373	0	Illusion Coin is substituted to reward when exiting the game.	
 37374	0	Level up	
-37375	0	 Add Count	
+37375	0	Add Count	
 37376	0	Close	
 37377	0	Number of Use :	
 37378	0	Selected Skills are used as much as the designated times in the following sector.<br><br>Can levelup or add more times through upgrade after clearing sector.	
@@ -9803,7 +9803,7 @@ Unkown1	Unkown2	Unkown3
 40322	0	The Expert checkpoint has been activated.	
 50116	0	Currently on Server Maintenance. Please check the Steam forum for detailed Information.	
 16877	0	View Item Option	
-33585	0	Ordermade Set 	
+33585	0	Ordermade Set	
 10127	0	White Out	
 10128	0	Project Resurrection	
 10129	0	Untouchable Pass	
@@ -10187,7 +10187,7 @@ Unkown1	Unkown2	Unkown3
 70028	0	{0}x Reward	
 70029	0	Completions: {0}	
 70030	0	{0}x Reward	
-710052	0	Spring Picnic 	
+710052	0	Spring Picnic	
 710053	0	Small and precious Priest Haru	
 710054	0	Small and precious Ranger Erwin	
 710055	0	Small and precious Alchemist Lily	
@@ -10299,8 +10299,8 @@ Unkown1	Unkown2	Unkown3
 24912	0	Rifle	
 5448	0	Weapon used: Rifle. <br>Able to impose serious damage to the enemy with a single blow. 	
 24913	0	Nabi	
-18616	0	Hit and Run	
-18617	0	Black Out	
+18616	0	Hit And Run	
+18617	0	BlackOut	
 18618	0	Reload	
 18619	0	Snaking Shotgun	
 18620	0	Acid Gas	
@@ -10309,7 +10309,7 @@ Unkown1	Unkown2	Unkown3
 18623	0	Honey Bee	
 18624	0	Close Quarters Combat	
 18625	0	Chainsaw	
-18626	0	Grenade Launcher 	
+18626	0	Grenade Launcher	
 18627	0	Save Energy	
 18628	0	Last Strike	
 10143	0	Cloud Border	
@@ -10411,7 +10411,7 @@ Unkown1	Unkown2	Unkown3
 710077	0	Blood Moon Eve	
 18278	0	Keep Fixed Option	
 51018	0	This item cannot be registered for sale because all of its listing counts have been used.	
-51019	0	Items purchased from Cash Shop cannot be registered in Guild Store. 	
+51019	0	Items purchased from Cash Shop cannot be registered in Guild Store.	
 10147	0	Blooming Road	
 10148	0	Day Dreamer	
 10610	0	Blossoming Path	
@@ -10884,7 +10884,7 @@ Unkown1	Unkown2	Unkown3
 1759	0	TIER9<br>Lv.99	
 1760	0	TIER10<br>Lv.99	
 1745	0	Use [Special Skill Reset] due to lack of [Skill Reset].<br>Are you really sure to continue?	
-1771	0	Special Skill Reset: 	
+1771	0	Special Skill Reset:	
 10157	0	Warmingflower Farm	
 10158	0	Starlight Garden	
 10159	0	Giant Fear	
@@ -11361,7 +11361,7 @@ Unkown1	Unkown2	Unkown3
 82131	0	Violent Sun - Phase 1	
 82132	0	Violent Sun - Phase 2	
 82133	0	Violent Sun - Phase 3	
-82134	0	Recommended: Lv. 72 or Higher<br>Boss: Flemma<br><br>Phase 1 has a time limit. Not possible to move on to Phase 2 if players don't clear within the time limit.<br>Phase 1: Basic Skills / Grabs and Throws / Consecutive Range Explosions / and more<br><br>Grabs and Throws: Flemma designates one target and grabs and throws that character. If any character is within the range, there has a chance to be caught. (Even the character is not the designated target)<br>Consecutive Range Explosions: Flemma strikes the ground 3 times, gives 50% DMG of Max HP to all targets on the ground. Enable to avoid this explosion by jumping at the timing of hitting the hammer.	
+82134	0	Recommended: Lv. 72 or Higher<br>Boss: Flemma<br><br>Phase 1 has a time limit. Not possible to move on to Phase 2 if players don't clear within the time limit.<br>Phase 1: Basic Skills / Grabs and Throws / Consecutive Range Explosions / and more<br><br>Grabs and Throws: Flemma designates one target and grabs and throws that character. If any character is within the range, there has a chance to be caught. (Even the character is not the designated target)<br>Consecutive Range Explosions: Flemma strikes the ground 3 times, gives 50% DMG of HP to all targets on the ground. Enable to avoid this explosion by jumping at the timing of hitting the hammer.	
 82135	0	Recommended Level: Lv. 72 or higher<br>Boss: Flemma<br><br>Phase 2 also has a time limit. Clear it within the limit to advance to Phase 3.<br>In Phase 2, she also uses skills such as powerful charges and flame floors.<br><br>The charge attack stuns all users and then charges at one of them. Lead the targeted user to the highway rubble in the map background to leave Flemma groggy.<br>The flame floor gives a buff to one random user and a debuff that deals heavy damage to the other 3. After a set time, step into the blue circle that appears around the buffed party member to remove the debuff.	
 82136	0	Recommended: Lv. 72 or Higher<br>Boss: Flemma<br><br>There is No Time Limit for Phase 3.<br>Phase 3: Phase 1 & 2 Skills / Meteor Attack / Counter-Attack / and more<br><br>Meteor Attack: Flemma drops flame meteors across the map. At the same time as the Meteor Attack, Flemma's subordinates begin firing straight flame blasting beam.<br><br>Counter-Attack: Flemma takes counterattack stance. He hits the ground hard and counterattacks when being attacked during this stance. It is important not to attack Flemma in a counter-attack posture.<br><br>There will be a (low) chance to obtain [Pale Ashes Hero] Equipment and Rapid Flame concept Costumes.	
 82137	0	Broken Savior - Phase 1	
@@ -11566,7 +11566,7 @@ Unkown1	Unkown2	Unkown3
 41803	0	Return Dash	
 32122	0	Emergency Evade	
 32123	0	Aerial	
-32124	0	Super Armor 	
+32124	0	Super Armor	
 32130	0	Client Level	
 32125	0	Rocco Town	
 32126	0	Candus City	
@@ -13025,7 +13025,7 @@ Unkown1	Unkown2	Unkown3
 88095	0	Maze [{0}]: Cleared<br>[{2}] is applied to the Maze [{1}].	
 88096	0	Maze [{0}]: Unlocked	
 88097	0	Boss {0}'s HP: Less Than 50%	
-88098	0	[Warning] {0}: Not Much Time Left 	
+88098	0	[Warning] {0}: Not Much Time Left	
 52721	0	Failed to Begin [Raid]: Please Join a Squad Group.	
 52722	0	Failed to Begin [Raid]: You are Not a Squad Leader.	
 52723	0	Failed: [Raid] is already in progress.	
@@ -13492,10 +13492,10 @@ Unkown1	Unkown2	Unkown3
 37055	0	Sat	
 37056	0	Sun	
 37057	0	[Entry Available]	
-37058	0	Daily Account Limit:	
-37059	0	Daily Character Limit:	
-37060	0	Weekly Account Limit:	
-37061	0	Weekly Character Limit:	
+37058	0	Acc. Daily Limit :	
+37059	0	Char. Daily Limit :	
+37060	0	Acc. Weekly Limit :	
+37061	0	Char. Weekly Limit :	
 37062	0	Daily Party Raid	
 37063	0	Weekly Party Raid	
 37064	0	Solo Raid	
@@ -13565,7 +13565,7 @@ Unkown1	Unkown2	Unkown3
 24701	0	Overclock Downgrade Protection	
 24702	0	Dual Overclock Protection	
 29311	0	Trollsverd is enhanced	
-29312	0	Special effect (CD 3s)<br>-10s Dmg +11%<br>-83%: Heal 15% Max HP<br>-17%: HP -50%	
+29312	0	Special effect (CD 3s)<br>-10s Dmg +11%<br>-83%: Heal 15% HP<br>-17%: HP -50%	
 29313	0	Death Guillotine is enhanced<br>Force Legion: no Atk Spd buff	
 29314	0	Counter/Counter Stream fail: HP -49% in 3s<br>On success: enhanced atk, all CD down	
 29315	0	Jump: boss Dmg +30%<br>Enhances Beast Party/Reckless Princess skills	
@@ -13976,7 +13976,7 @@ Unkown1	Unkown2	Unkown3
 88306	0	Make 10	
 88402	0	* Controls: Drag with the mouse to make 10.<br>* Rewards:<br>0-80: 3 Starry Forest League Coins<br>81-120: 4 Starry Forest League Coins<br>120 or more: 5 Starry Forest League Coins<br><br>[SoulWorker Mini-Game: Connect No. 10]<br><br>Connect the numbers and make exactly 10!<br>An intuitive puzzle game with depth.<br>SoulWorker Mini-Game - Connect No. 10<br>Burst your focus with simple controls!<br>A mini-game to spin your brain in a short time!	
 10917	0	Ruthless Gold [Solo]	
-10919	0	Ruthless Gold [Expert]	
+10919	0	Ruthless Gold [EX]	
 88304	0	Mini-Game may not function properly in full-screen mode.<br>For a smoother experience, please switch to windowed mode before playing.	
 88302	0	Game Start	
 88303	0	Event	
@@ -14209,7 +14209,7 @@ Unkown1	Unkown2	Unkown3
 711010	0	Phantom Waltz of Harmony	
 5170	0	You have been promoted to <Phantom Waltz of Harmony>.	
 29331	0	Trollsverd is further enhanced<br>Invincible while casting	
-29332	0	Special effect (CD 3s)<br>-10s Dmg +13%<br>-83%: Heal 15% Max HP<br>-17%: Cur. HP -25%	
+29332	0	Special effect (CD 3s)<br>-10s Dmg +13%<br>-83%: Heal 15% HP<br>-17%: Cur. HP -25%	
 29333	0	Death Guillotine further enhanced<br>Force Legion: no Atk Spd buff	
 29334	0	Counter fail: HP -20%/3s<br>Success: enhanced atk, CD down<br>C.Stream: auto counter	
 29335	0	Jump: boss Dmg +40%<br>Enhances jump active attack skills	
@@ -14306,7 +14306,7 @@ Unkown1	Unkown2	Unkown3
 19866	0	Swallow Bullet	
 19867	0	Belletto Straight	
 19868	0	Satellite	
-19869	0	Distegronail	
+19869	0	DestroNail	
 19870	0	Trollsverd	
 10929	0	Rebellious Star [Solo]	
 10932	0	* Rebellious Star [Solo] is a 1-player weekly raid.<br>* Rebellious Star [Solo], [Party], and [Force] share clear counts.<br>* Rebellious Star [Solo] can only be played if you enter alone.	
@@ -14317,7 +14317,7 @@ Unkown1	Unkown2	Unkown3
 710140	0	Last Origin: Vargr	
 710141	0	Last Origin: Constantia S2	
 710142	0	Last Origin: Fenrir	
-710143	0	Last Origin: Moonbit 	
+710143	0	Last Origin: Moonbit	
 20356	0	The objective is extermination. If you follow my orders, there won't be any problems.	
 20357	0	The objective is extermination. If you follow my orders, there won't be any problems.	
 20350	0	Bori, come here~	
@@ -14703,7 +14703,7 @@ Unkown1	Unkown2	Unkown3
 1006026	0	Bullet Storm can be used up to 3 times for a set duration.	
 1006027	0	Recovers 100 SV when using Limit Break (Cooldown: 60s).	
 1007001	0	Cat Blade, 2nd Form: Hidden Claw applies 3 stacks of Black Blood Mark.	
-1007002	0	Restores 20% Max HP when using Blood Stance.	
+1007002	0	Restores 20% HP when using Blood Stance.	
 1007003	0	When using Cat Blade, 1st Form Revised: Thunderclap Arrow, fire an additional projectile.	
 1007004	0	When Cat Blade, 4th Form: Moon Slash hits, apply up to 4 stacks of Black Blood Mark.	
 1007005	0	The final attack of Cat Blade, 6th Form: Demon God's Song deals additional damage.	
@@ -14915,7 +14915,7 @@ Unkown1	Unkown2	Unkown3
 62161	0	6th-10th	
 62162	0	Participation	
 62163	0	Players' Cooldown is reduced by 10% and Penetration increases by 30%.	
-62164	0	The boss monster recovers 1% of its Max HP every 10 sec.	
+62164	0	The boss monster recovers 1% of its HP every 10 sec.	
 62165	0	Monthly Ranking	
 62166	0	View Overall Ranking	
 10981	0	Split Personality	

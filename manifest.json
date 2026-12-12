@@ -1,7 +1,7 @@
 {
-  "version": "2026.1211.1358",
-  "released": "2026-12-11T04:58:18Z",
-  "notes": "kar work 2",
+  "version": "2026.1212.1244",
+  "released": "2026-12-12T03:44:22Z",
+  "notes": "kar work 3",
   "files": [
     {
       "path": "TL csv/tb_Achievement_Script.csv",
@@ -11,14 +11,14 @@
     },
     {
       "path": "TL csv/tb_Booster_Script.csv",
-      "size": 43918,
-      "sha256": "c4319cb627dd524cee1495d9f1156b4dbb22f13c6038b4fdcac913ebee832ffd",
+      "size": 43898,
+      "sha256": "a71322cd8aef920bbd029fe844958c93fb0eef7b8c60fec97be4e094184bf33b",
       "kind": "translation"
     },
     {
       "path": "TL csv/tb_Buff_Script.csv",
-      "size": 235559,
-      "sha256": "d591c020aa32aaced71f1e6e1817d21e7719854d1cb3321f3ce055ba010735d3",
+      "size": 235446,
+      "sha256": "1a8f05c3c9fb80d37dcdff21f84cf350c86a7c8eda207e67af79d9b2ff952769",
       "kind": "translation"
     },
     {
@@ -41,8 +41,8 @@
     },
     {
       "path": "TL csv/tb_Mastery_Script.csv",
-      "size": 3361,
-      "sha256": "291857a56f30c09ad22ce7ca648bb28eddf7fcc17c7ec0aac0777845a1407009",
+      "size": 3349,
+      "sha256": "6fa1a520a57417103520d14a579531a72530e02d26b61cee2f8fdea45e2f0691",
       "kind": "translation"
     },
     {
@@ -71,21 +71,27 @@
     },
     {
       "path": "TL csv/tb_Skill_Script.csv",
-      "size": 1144588,
-      "sha256": "0f4d6ee6bb84d3d06398e90ec5cb1994dd76cf583fc0c124c977afda275377e8",
+      "size": 1144548,
+      "sha256": "9511adeb8724183475c8f0b162c5060b6398e28d7296c047e2022cb29b7e1cd0",
       "kind": "translation",
       "patches": [
         {
+          "from": "0f4d6ee6bb84d3d06398e90ec5cb1994dd76cf583fc0c124c977afda275377e8",
+          "path": "patches/TL csv/tb_Skill_Script.csv.0f4d6ee6bb84.rp",
+          "size": 936,
+          "sha256": "89c1c0263dcda65554ec2d188cc10ed8149df020f9b1043efddeb87092093e39"
+        },
+        {
           "from": "2c57907fa1a5c8a0f8f918cb45740edb122b630697fea71c1a207a3c73cfcc45",
           "path": "patches/TL csv/tb_Skill_Script.csv.2c57907fa1a5.rp",
-          "size": 4474,
-          "sha256": "ec303815b029fbbc6c80bfb317899cfd5e5e8d82119de6bc296281b486830968"
+          "size": 5032,
+          "sha256": "470d6618aa6ad88dc2b3ae8cb0cafdf74a48e842e03a8b3984978c9689f4e26d"
         },
         {
           "from": "a0ac1cd5df6f416abc92463fbba1e6628b4b120422dc14642c3cecc98cf86975",
           "path": "patches/TL csv/tb_Skill_Script.csv.a0ac1cd5df6f.rp",
-          "size": 7259,
-          "sha256": "d189d633f67f34dde654265eaddb09395f29a58226a5cdd1befc8f7d19a412a4"
+          "size": 7834,
+          "sha256": "eb67a4f15b6d975ae423d632f948690c98b042d74b3a2e5d32f01007eeb2dd6a"
         }
       ]
     },
@@ -109,77 +115,89 @@
     },
     {
       "path": "TL csv/tb_Tooltip_String.csv",
-      "size": 21470,
-      "sha256": "230bb268caf3c1e967cc8b275772a9490922196f205b91ee45753bfa41872336",
+      "size": 21462,
+      "sha256": "2496ffdc73672b3c72cdab31a9700d46bb3c478ff8855e541d332b977c748092",
       "kind": "translation"
     },
     {
       "path": "TL csv/tb_UI_String.csv",
-      "size": 740958,
-      "sha256": "82cca377c10d4ec85f096fd2fcd0065823ccb2049d3d4eab39e3d3fc73f8ec80",
+      "size": 740654,
+      "sha256": "177849582e356efe419840d27766f18baa234f0dea46451f6092ae118c4bcc52",
       "kind": "translation",
       "patches": [
         {
+          "from": "82cca377c10d4ec85f096fd2fcd0065823ccb2049d3d4eab39e3d3fc73f8ec80",
+          "path": "patches/TL csv/tb_UI_String.csv.82cca377c10d.rp",
+          "size": 2884,
+          "sha256": "fc1d1e014c107a5166cb2ec15e0035adebefee0c6c0901907aa8d8e3829d55fd"
+        },
+        {
           "from": "a2375c76d2e402053defbe2b551c1cf9ecc3ce8ce8f2157e532853228432e580",
           "path": "patches/TL csv/tb_UI_String.csv.a2375c76d2e4.rp",
-          "size": 473,
-          "sha256": "82481a1eebd8eeb10c4cf683bbfe769dce2e8bf4336d8b3cf8da8ca5c7b5a609"
+          "size": 3197,
+          "sha256": "091bd95466ab5852a96cf70eecf1e98b0b504f488ef381585379d8490bce0648"
         },
         {
           "from": "fc6e197384d215d742983e5b6a800de1899b2a36b97c334f9ace55feb9731af3",
           "path": "patches/TL csv/tb_UI_String.csv.fc6e197384d2.rp",
-          "size": 1598,
-          "sha256": "0e733f14ba0b3428be8ffa352b0d843ca5f592b952d447c19222e5877a300725"
+          "size": 4232,
+          "sha256": "97a89d23f4d6dc38af9c273e8b637fb149c43bbba581ba97065d5ed3b7493529"
         },
         {
           "from": "73d891095387632454295905806c4774953b27b508d0789d116113cf0a390dc3",
           "path": "patches/TL csv/tb_UI_String.csv.73d891095387.rp",
-          "size": 3427,
-          "sha256": "d82448639bedf62b6ff14e725a2530e917e9035d93db6bd73927e88ef16cff60"
+          "size": 6011,
+          "sha256": "0a9c4f67b220bf4c4d6cba47b01c3ff6a8b67d91808f5d8c74b288a76b005da9"
         },
         {
           "from": "16bd2c5312932fc9806fd214721599cb62ad4a7e0bd8c5ba778c027b14138a21",
           "path": "patches/TL csv/tb_UI_String.csv.16bd2c531293.rp",
-          "size": 4035,
-          "sha256": "36ec1c7e60c8c772540d91f1fcf60b74b2f1fcf8f6e18ade5a87cbba8292173c"
+          "size": 6616,
+          "sha256": "701aa30ff9a01c75d4771cc49ef711e4a88b90e5bf159504da6d983d0b196a03"
         }
       ]
     },
     {
       "path": "TL csv/tb_item_script.csv",
-      "size": 11906734,
-      "sha256": "a336f2470f8ecbcf029b97ae17f6f52b0b5ed44b80b58e9de3bc35d30565619a",
+      "size": 11904372,
+      "sha256": "bd4bdad67fea11a040932d16a2583f80bf5e2aff2d66b43239b12b7ec328dba8",
       "kind": "translation",
       "patches": [
         {
+          "from": "a336f2470f8ecbcf029b97ae17f6f52b0b5ed44b80b58e9de3bc35d30565619a",
+          "path": "patches/TL csv/tb_item_script.csv.a336f2470f8e.rp",
+          "size": 74383,
+          "sha256": "52fc46daa033c098a627a13a7b986a99e1f81c88cef55ea15869ca4b4507570a"
+        },
+        {
           "from": "c5dc97dff3c57f91a00ace25f8d417adc6fdb4c9e384453b609d045bb6ce82a7",
           "path": "patches/TL csv/tb_item_script.csv.c5dc97dff3c5.rp",
-          "size": 1357,
-          "sha256": "af039af365658ccfc3dac81c9227db0239eadedf97d6f8bdb2c65aa145513379"
+          "size": 74977,
+          "sha256": "f68d96bde58e0d9dc245b8ee60962ddc4d18d3c223a5bc6a99bad9f8d93cbe5b"
         },
         {
           "from": "0b8a8d4aab02572445dfa5978d122a5d1f98ff62f98edff4e642f0a9e344af1f",
           "path": "patches/TL csv/tb_item_script.csv.0b8a8d4aab02.rp",
-          "size": 18365,
-          "sha256": "b175b2dde9673573a0e797a43a281fcba3481bf02db5d74e1e07afed081f2bbc"
+          "size": 91999,
+          "sha256": "e0dc1df11c3abd29ec758a65d14ff44b63a69fe02ecca54b7bd66a7a9e217d59"
         },
         {
           "from": "5fb1de4438b001aed3f75825ed03c5b87551c9521a69e074c062be1b8425f71d",
           "path": "patches/TL csv/tb_item_script.csv.5fb1de4438b0.rp",
-          "size": 40125,
-          "sha256": "1f9b11b1a35b836099b30c43a53c5ba25ed86a0895c574ec4ede7de7b5a85927"
+          "size": 112647,
+          "sha256": "e34e37506aedf18c94cd7a9f4d9dae34c01f74eeb5234821883bb8686809c9a6"
         },
         {
           "from": "31efd95df7df4c46c94c551bb6079d5f828d5750dfafa44b383cb014d8855449",
           "path": "patches/TL csv/tb_item_script.csv.31efd95df7df.rp",
-          "size": 40237,
-          "sha256": "fe6ce41a3b814b6a0953adc42c9fa2d9f4fb008ae0ae67aa02cb22687131bc4c"
+          "size": 112759,
+          "sha256": "61d6842be2fd9a800374cf4a1f121505515dd5f9da68cf53a3c92fed222b95d2"
         },
         {
           "from": "13929ba6243446e1e683465592f8b1c3b59ad36e67b5a35e940bcb0399d3a871",
           "path": "patches/TL csv/tb_item_script.csv.13929ba62434.rp",
-          "size": 40635,
-          "sha256": "96b86eb1fefda9a3d0913ab847d9e5ca4571018e3fc8ebd3cbacd05e01415089"
+          "size": 113171,
+          "sha256": "569cfe9750c6ed8b8b6ba40241c9b2fbfa6626898af0fc17e52f8d949ee734b8"
         }
       ]
     },

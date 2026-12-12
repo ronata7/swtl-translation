@@ -131,8 +131,8 @@ Unkown1	Unkown2	Unkown3
 1002	Grade	{0}	
 10	HP	Your Health Points (HP). You get incapacitated when your HP reaches 0.	
 14	Stamina	Consumed when you evade or use skills.	
-103	Extra Damage: Standard	An additional damage rate against standard type monsters.	
-104	Extra Damage: Boss/Named	An additional damage rate against Boss and Named type monsters.	
+103	More DMG: Normal	An additional damage rate against standard type monsters.	
+104	More DMG: Boss / Named	An additional damage rate against Boss and Named type monsters.	
 100	Cooldown Reduction	The rate at which skill cooldowns are reduced after using a skill.	
 11039	Animal Pajamas	Imitates an animal.	
 11040	Servant in Café	Strikes a Servant in Café pose.	
