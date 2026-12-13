@@ -454,7 +454,7 @@ Unkown1	Unkown2	Unkown3
 733	0	The most difficult raid, [Golden Citadel], takes place in a Maze with 5 sections. Be sure that you aren't blinded by the golden temptation.	
 734	0	Challenge your limits in the extreme combat training simulation, Steel Grave. You can challenge it 5 times per day.	
 735	0	Normal	
-736	0	Hard	
+736	0	Very Hard	
 737	0	Expert	
 738	0	Team only	
 739	0	Team only [4 Players]	
@@ -471,7 +471,7 @@ Unkown1	Unkown2	Unkown3
 750	0	Level Restriction	
 751	0	Equipped Items	
 752	0	{0}[+{1}]	
-753	0	Revive Limit (Individual)	
+753	0	Revive Limit (Self)	
 754	0	Switching Zones [{0}]	
 755	1	<font color='#0099FF'>Can be dismantled</font>	
 756	1	<font color='#0099FF'>Can be upgraded</font>	
@@ -885,7 +885,7 @@ Unkown1	Unkown2	Unkown3
 2273	0	Your H.E.M.S invoice was sent to {0}.	
 2274	0	You returned the H.E.M.S message to {0}.	
 2275	0	Messages containing invoices cannot be returned.	
-2276	0	Returned messages cannot be returned again.	
+2276	0	Returned messages cannot be returned again. 	
 2277	0	You cannot return system messages.	
 2278	0	Delete all	
 2279	0	Receive all	
@@ -1324,7 +1324,7 @@ Unkown1	Unkown2	Unkown3
 7000	0	Preset	
 7001	0	Reset<br>Skill tree	
 7002	0	 	
-7003	0	Stage	
+7003	0	 Stage	
 7004	0	Please select a Skill tree.	
 7005	0	Break Skill	
 7006	0	Outburst	
@@ -1572,10 +1572,10 @@ Unkown1	Unkown2	Unkown3
 10211	0	Alpha Mode	
 10212	0	Default Mode	
 10221	0	Second Stair	
-10231	0	E. Cloudream	
-10232	0	W. Cloudream	
-10233	0	S. Cloudream	
-10234	0	N. Cloudream	
+10231	0	E. Cloudream 	
+10232	0	W. Cloudream 	
+10233	0	S. Cloudream 	
+10234	0	N. Cloudream 	
 10241	0	Portal Activated	
 10242	0	Portal Deactivated	
 10243	0	Gate Opened	
@@ -4992,8 +4992,8 @@ Unkown1	Unkown2	Unkown3
 42066	0	Senior Doctor	
 42067	0	Single Leg	
 42068	0	Sora	
-42069	0	Flame Tempest	
-42070	0	Vicious Flame Tempest	
+42069	0	 Flame Tempest	
+42070	0	 Vicious Flame Tempest	
 42071	0	Scar	
 42072	0	Bloody Giant Scar	
 42073	0	Raging Bloody Giant Scar	
@@ -7781,7 +7781,7 @@ Unkown1	Unkown2	Unkown3
 11023	0	Dawn	
 11024	0	Challenger's	
 11025	0	Obsessed	
-11026	0	Cloudy	
+11026	0	Cloudy 	
 11027	0	Tempest	
 11028	0	Trendy	
 11029	0	FALSE	
@@ -7829,7 +7829,7 @@ Unkown1	Unkown2	Unkown3
 11205	0	Dawn	
 11206	0	Challenger's	
 11207	0	Obsessed	
-11208	0	Cloudy	
+11208	0	Cloudy 	
 11209	0	Tempest	
 11210	0	Trendy	
 11211	0	FALSE	
@@ -7881,7 +7881,7 @@ Unkown1	Unkown2	Unkown3
 11257	0	Dawn	
 11258	0	Challenger's	
 11259	0	Obsessed	
-11260	0	Cloudy	
+11260	0	Cloudy 	
 11261	0	Tempest	
 11262	0	Trendy	
 11263	0	FALSE	
@@ -7914,7 +7914,7 @@ Unkown1	Unkown2	Unkown3
 11324	0	Supernatural	
 11325	0	Wild	
 11326	0	Simple	
-11327	0	Traveler's	
+11327	0	Traveler's 	
 11328	0	Vitality	
 11329	0	Weird	
 11330	0	Strange	
@@ -7932,7 +7932,7 @@ Unkown1	Unkown2	Unkown3
 11342	0	FALSE	
 11343	0	Arrogant	
 11344	0	Solid	
-11345	0	Winner's	
+11345	0	Winner's 	
 11346	0	Spiral	
 11347	0	Volcanic	
 11348	0	Explosive	
@@ -7941,7 +7941,7 @@ Unkown1	Unkown2	Unkown3
 11351	0	Dawn	
 11352	0	Challenger's	
 11353	0	Obsessed	
-11354	0	Cloudy	
+11354	0	Cloudy 	
 11355	0	Tempest	
 11356	0	Trendy	
 11357	0	FALSE	
@@ -7974,7 +7974,7 @@ Unkown1	Unkown2	Unkown3
 11418	0	Supernatural	
 11419	0	Wild	
 11420	0	Simple	
-11421	0	Traveler's	
+11421	0	Traveler's 	
 11422	0	Vitality	
 11423	0	Weird	
 11424	0	Strange	
@@ -8001,7 +8001,7 @@ Unkown1	Unkown2	Unkown3
 11445	0	Dawn	
 11446	0	Challenger's	
 11447	0	Obsessed	
-11448	0	Cloudy	
+11448	0	Cloudy 	
 11449	0	Tempest	
 11450	0	Trendy	
 11451	0	FALSE	
@@ -8034,7 +8034,7 @@ Unkown1	Unkown2	Unkown3
 11512	0	Supernatural	
 11513	0	Wild	
 11514	0	Simple	
-11515	0	Traveler's	
+11515	0	Traveler's 	
 11516	0	Passionate	
 11517	0	Weird	
 11518	0	Strange	
@@ -8061,7 +8061,7 @@ Unkown1	Unkown2	Unkown3
 11539	0	Dawn	
 11540	0	Challenger's	
 11541	0	Obsessed	
-11542	0	Cloudy	
+11542	0	Cloudy 	
 11543	0	Tempest	
 11544	0	Trendy	
 11545	0	FALSE	
@@ -8094,7 +8094,7 @@ Unkown1	Unkown2	Unkown3
 11606	0	Supernatural	
 11607	0	Wild	
 11608	0	Simple	
-11609	0	Traveler's	
+11609	0	Traveler's 	
 11610	0	Vitality	
 64002	0	<font color='#0099FF'>Tag Refine possible</font>	
 64001	0	Grade Modification	
@@ -8668,8 +8668,8 @@ Unkown1	Unkown2	Unkown3
 30204	0	Crit	
 30205	0	Normal	
 30206	0	Additional costume effect	
-21106	0	Craft Limit/Character	
-21107	0	Craft Limit/Account	
+21106	0	 Craft Limit/Character	
+21107	0	 Craft Limit/Account	
 21108	0	Craft Max.	
 52258	0	You have reached the crafting maximum and cannot craft further.	
 21109	0	Resets daily at 09:00 JST	
@@ -8868,7 +8868,7 @@ Unkown1	Unkown2	Unkown3
 20217	0	Sailor	
 20218	0	Cheer everyone's spirit up.	
 20219	0	{0} is cheering everyone's spirit up.	
-40770	0	Super Fantastic Nice Dynamite Attack!	
+40770	0	Super Fantastic Nice Dynamite Attack! 	
 40771	0	Ultra Miracle Sexy King Hyper Spin!	
 40772	0	Megatone Gorgeous Ultimate King-god Big Bang Ice Crash!	
 11714	0	Overly Confident	
@@ -9756,7 +9756,7 @@ Unkown1	Unkown2	Unkown3
 37372	0	Stats Growth	
 37373	0	Illusion Coin is substituted to reward when exiting the game.	
 37374	0	Level up	
-37375	0	Add Count	
+37375	0	 Add Count	
 37376	0	Close	
 37377	0	Number of Use :	
 37378	0	Selected Skills are used as much as the designated times in the following sector.<br><br>Can levelup or add more times through upgrade after clearing sector.	
@@ -9803,7 +9803,7 @@ Unkown1	Unkown2	Unkown3
 40322	0	The Expert checkpoint has been activated.	
 50116	0	Currently on Server Maintenance. Please check the Steam forum for detailed Information.	
 16877	0	View Item Option	
-33585	0	Ordermade Set	
+33585	0	Ordermade Set 	
 10127	0	White Out	
 10128	0	Project Resurrection	
 10129	0	Untouchable Pass	
@@ -10187,7 +10187,7 @@ Unkown1	Unkown2	Unkown3
 70028	0	{0}x Reward	
 70029	0	Completions: {0}	
 70030	0	{0}x Reward	
-710052	0	Spring Picnic	
+710052	0	Spring Picnic 	
 710053	0	Small and precious Priest Haru	
 710054	0	Small and precious Ranger Erwin	
 710055	0	Small and precious Alchemist Lily	
@@ -10309,7 +10309,7 @@ Unkown1	Unkown2	Unkown3
 18623	0	Honey Bee	
 18624	0	Close Quarters Combat	
 18625	0	Chainsaw	
-18626	0	Grenade Launcher	
+18626	0	Grenade Launcher 	
 18627	0	Save Energy	
 18628	0	Last Strike	
 10143	0	Cloud Border	
@@ -10411,7 +10411,7 @@ Unkown1	Unkown2	Unkown3
 710077	0	Blood Moon Eve	
 18278	0	Keep Fixed Option	
 51018	0	This item cannot be registered for sale because all of its listing counts have been used.	
-51019	0	Items purchased from Cash Shop cannot be registered in Guild Store.	
+51019	0	Items purchased from Cash Shop cannot be registered in Guild Store. 	
 10147	0	Blooming Road	
 10148	0	Day Dreamer	
 10610	0	Blossoming Path	
@@ -10884,7 +10884,7 @@ Unkown1	Unkown2	Unkown3
 1759	0	TIER9<br>Lv.99	
 1760	0	TIER10<br>Lv.99	
 1745	0	Use [Special Skill Reset] due to lack of [Skill Reset].<br>Are you really sure to continue?	
-1771	0	Special Skill Reset:	
+1771	0	Special Skill Reset: 	
 10157	0	Warmingflower Farm	
 10158	0	Starlight Garden	
 10159	0	Giant Fear	
@@ -11264,51 +11264,51 @@ Unkown1	Unkown2	Unkown3
 82005	0	Last Carnival	
 82006	0	Altar of Void [Expert]	
 82007	0	Broken Savior [Hard]	
-82011	0	Recommended: Lv. 2 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Awakening / Skulking Predators / Rescue Mission / Wolf of Greed	
-82012	0	Recommended: Lv. 6 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Puppet's Legion / Soulless / Indomitable / Giant of Disaster	
-82013	0	Recommended: Lv. 9 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Omnious Energy / Confused Dolls / Evil Spreads / Tower Anomaly	
-82014	0	Recommended: Lv. 11 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Silence of the Dead / Sad Wink / Blue Flame Clown / Moonlight Scythe	
+82011	0	Recommended: Lv. 2 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Awakening / Skulking Predators / Rescue Mission / Wolf of Greed	
+82012	0	Recommended: Lv. 6 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Puppet's Legion / Soulless / Indomitable / Giant of Disaster	
+82013	0	Recommended: Lv. 9 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Omnious Energy / Confused Dolls / Evil Spreads / Tower Anomaly	
+82014	0	Recommended: Lv. 11 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Silence of the Dead / Sad Wink / Blue Flame Clown / Moonlight Scythe	
 82015	0	Recommended: Lv. 55 or Higher<br>Boss: Madness Puppet Edgar<br><br>Mad Edgar is preparing the final parade, which is to be the culmination of the attack on Rocco Town. <br>But this is where the brutal festival will end.<br><br>Casual Raids are also known as the [Alternate Vacuum] that 1 ~ 4 Players can challenge as Solo or Party.<br>Various useful items can be obtained in Casual Raids including Crafting Materials of [Darkness Born] Set (Lv. 55). <br>If "Level 55 Reward PKG" is already equipped, there is no need to obtain [Darkness Born] Set. As this Set is just entry-level equipment for entering Golden Citadel.<br>However, Casual Raids are the place to earn a lot of Zenny. So, it is recommended to enter depending on the situation.<br>Casual Raids can be found at Rocco Town, Candus City, Grace City, and Ruin Fortress.	
-82021	0	Recommended: Lv. 13 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Blocked Road / Hot Wind / Blurred Horizon / Greyrock	
-82022	0	Recommended: Lv. 16 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Monster below Feet / Heavy Air / Ebony Nightmare / Ebony Armor	
-82023	0	Recommended: Lv. 19 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Mansion with Lights off / The Beings in the Dark / The Search / Greedy and Foolish Predator	
-82024	0	Recommended: Lv. 21 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Black Hell / Black and Omnious / Egg with Tragedy / Red Evil Eye	
-82025	0	Recommended: Lv. 24 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Ray of Light / Invaders / Gathering Shadow / Skies of Sorrow	
+82021	0	Recommended: Lv. 13 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Blocked Road / Hot Wind / Blurred Horizon / Greyrock	
+82022	0	Recommended: Lv. 16 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Monster below Feet / Heavy Air / Ebony Nightmare / Ebony Armor	
+82023	0	Recommended: Lv. 19 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Mansion with Lights off / The Beings in the Dark / The Search / Greedy and Foolish Predator	
+82024	0	Recommended: Lv. 21 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Black Hell / Black and Omnious / Egg with Tragedy / Red Evil Eye	
+82025	0	Recommended: Lv. 24 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Ray of Light / Invaders / Gathering Shadow / Skies of Sorrow	
 82026	0	Recommended: Lv. 55 or Higher<br>Boss: Violet Murderess<br><br>Casual Raids are also known as the [Alternate Vacuum] that 1 ~ 4 Players can challenge as Solo or Party.<br>Various useful items can be obtained in Casual Raids including Crafting Materials of [Darkness Born] Set (Lv. 55). <br>If "Level 55 Reward PKG" is already equipped, there is no need to obtain [Darkness Born] Set. As this Set is just entry-level equipment for entering Golden Citadel.<br>However, Casual Raids are the place to earn a lot of Zenny. So, it is recommended to enter depending on the situation.<br>Casual Raids can be found at Rocco Town, Candus City, Grace City, and Ruin Fortress.	
-82031	0	Recommended: Lv. 25 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Nemesis-like / Power and Power / Tracking / Crimson Giant	
-82032	0	Recommended: Lv. 28 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: The Rescue / Air Fissure / Cruel Blade of Knife / Green Wind Witch	
-82033	0	Recommended: Lv. 30 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Dark Cloud / Hot Wind / Crying Wolf / Jockey of Storm	
-82034	0	Recommended: Lv. 33 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: A Cold Rain / Dark Town / Trace of Immorality / New Leap	
-82035	0	Recommended: Lv. 36 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Surprise Attack of Night / Burning Street / The Trap / Devouring Shadow	
-82036	0	Recommended: Lv. 38 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Revealed Dagger / Concentrated Force / Time of Punishment / Hundred Sword	
+82031	0	Recommended: Lv. 25 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Nemesis-like / Power and Power / Tracking / Crimson Giant	
+82032	0	Recommended: Lv. 28 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: The Rescue / Air Fissure / Cruel Blade of Knife / Green Wind Witch	
+82033	0	Recommended: Lv. 30 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Dark Cloud / Hot Wind / Crying Wolf / Jockey of Storm	
+82034	0	Recommended: Lv. 33 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: A Cold Rain / Dark Town / Trace of Immorality / New Leap	
+82035	0	Recommended: Lv. 36 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Surprise Attack of Night / Burning Street / The Trap / Devouring Shadow	
+82036	0	Recommended: Lv. 38 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Revealed Dagger / Concentrated Force / Time of Punishment / Hundred Sword	
 82037	0	Recommended: Lv. 55 or Higher<br>Boss: Phantom Shadow<br><br>Casual Raids are also known as the [Alternate Vacuum] that 1 ~ 4 Players can challenge as Solo or Party.<br>Various useful items can be obtained in Casual Raids including Crafting Materials of [Darkness Born] Set (Lv. 55). <br>If "Level 55 Reward PKG" is already equipped, there is no need to obtain [Darkness Born] Set. As this Set is just entry-level equipment for entering Golden Citadel.<br>However, Casual Raids are the place to earn a lot of Zenny. So, it is recommended to enter depending on the situation.<br>Casual Raids can be found at Rocco Town, Candus City, Grace City, and Ruin Fortress.	
-82041	0	Recommended: Lv. 40 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Girl's World / The Uninvited / Left alone Kid / Girl's Knight	
-82042	0	Recommended: Lv. 43 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Rusted Heart / Cold Floor / Third Heart / Spear causes Storm	
-82043	0	Recommended: Lv. 45 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Lonely Road / Careless Shadow / The Trace / Running Frenzy	
-82044	0	Recommended: Lv. 47 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Conceal of the Dead / Steel and Gunpowder / Blocking Light / Steel Nest	
-82045	0	Recommended: Lv. 49 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Another Heart / Under the Dark / Shaking Ground / Sun in the Ground	
-82046	0	Recommended: Lv. 51 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Silent Road / Concentrated Force / Rising Monster / Nightmare Return	
-82047	0	Recommended: Lv. 53 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: The Ark / Blue Heart / Time for Penance / Clashing Destiny	
+82041	0	Recommended: Lv. 40 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Girl's World / The Uninvited / Left alone Kid / Girl's Knight	
+82042	0	Recommended: Lv. 43 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Rusted Heart / Cold Floor / Third Heart / Spear causes Storm	
+82043	0	Recommended: Lv. 45 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Lonely Road / Careless Shadow / The Trace / Running Frenzy	
+82044	0	Recommended: Lv. 47 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Conceal of the Dead / Steel and Gunpowder / Blocking Light / Steel Nest	
+82045	0	Recommended: Lv. 49 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Another Heart / Under the Dark / Shaking Ground / Sun in the Ground	
+82046	0	Recommended: Lv. 51 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Silent Road / Concentrated Force / Rising Monster / Nightmare Return	
+82047	0	Recommended: Lv. 53 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: The Ark / Blue Heart / Time for Penance / Clashing Destiny	
 82048	0	Recommended: Lv. 55 or Higher<br>Boss: Siege Proto Zero<br><br>Casual Raids are also known as the [Alternate Vacuum] that 1 ~ 4 Players can challenge as Solo or Party.<br>Various useful items can be obtained in Casual Raids including Crafting Materials of [Darkness Born] Set (Lv. 55). <br>If "Level 55 Reward PKG" is already equipped, there is no need to obtain [Darkness Born] Set. As this Set is just entry-level equipment for entering Golden Citadel.<br>However, Casual Raids are the place to earn a lot of Zenny. So, it is recommended to enter depending on the situation.<br>Casual Raids can be found at Rocco Town, Candus City, Grace City, and Ruin Fortress.	
-82051	0	Recommended: Lv. 55 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Fire Flame Reappeared / Bloody Land / Glowing Streets / Path of Damnation	
-82052	0	Recommended: Lv. 56 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: First Voice / Ha-Ha-Ha Square / Mould in the Darkness / Corrupted Memory	
-82053	0	Recommended: Lv. 57 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Garden Entrance / Bloody Harvest / Fallen Path / Hunting Area of Predator	
-82054	0	Recommended: Lv. 58 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Dead Meat Breeding Ground / Greed and Decline / Lost Salvation / Best Toy	
-82061	0	Recommended: Lv. 60 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: The Last Scout / Great Air Defense / Red Alert / Baal Crushing	
+82051	0	Recommended: Lv. 55 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Fire Flame Reappeared / Bloody Land / Glowing Streets / Path of Damnation	
+82052	0	Recommended: Lv. 56 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: First Voice / Ha-Ha-Ha Square / Mould in the Darkness / Corrupted Memory	
+82053	0	Recommended: Lv. 57 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Garden Entrance / Bloody Harvest / Fallen Path / Hunting Area of Predator	
+82054	0	Recommended: Lv. 58 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Dead Meat Breeding Ground / Greed and Decline / Lost Salvation / Best Toy	
+82061	0	Recommended: Lv. 60 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: The Last Scout / Great Air Defense / Red Alert / Baal Crushing	
 82062	0	Recommended Level: Lv. 61 or higher<br><br>Entry Difficulty: N/VH/EX<br><br>Episodes: Fleet 1 Transport Operation / Fleet 1 Defense Operation / Fleet 1 Return Operation / Fleet 1 Rescue Operation	
-82063	0	Recommended: Lv. 62 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Betrayers' Territory / Pact with the Unblessed / Secret Mission / Into the Trap	
-82064	0	Recommended: Lv. 63 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Blue Armored Vessi / Thirsty Battle / Knight's Guardian Tree / Sacred Battlefield	
-82065	0	Recommended: Lv. 65 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Biological Reaction Lab / Physique Upgrade Diagnostic Room / Experiment Record Storage / Danger Object Isolation Room	
-82066	0	Recommended: Lv. 66 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Underground Cathedral Entrance / Road to Eternal Life / Bless of Feast / Reunion	
-82067	0	Recommended: Lv. 67 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Base of Cults / Downfall of Hero / Justice Hidden by Light / Dawn of Destiny	
-82071	0	Recommended: Lv. 68 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Snowy Mountain / Frozen Battlefield / Cold Grave / White Hell	
-82072	0	Recommended: Lv. 69 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Lower Depth / Top Secret Research / World Resurrection Project / The End of Failure	
-82073	0	Recommended: Lv. 70 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Unreachable Path / Bloody Fight in the Passage / The Lost Voice / Turning Point	
-82074	0	Recommended: Lv. 71 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: City turned into Hell / Pyrophobia / Marching Through Flames / Lord of Fire	
-82075	0	Recommended: Lv. 72 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Blossoming Path / Beginning of Invasion / Path of Fallen Salvation / Flower Road of Desire	
-82076	0	Recommended: Lv. 73 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Lucid Dream of Treason and Passion / Delusion of Wrath and Gluttony / Daydream of Lunacy and Sorrow / Nightmare of Vengeance and Pleasure	
-82077	0	Recommended: Lv. 74 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: March to War / Fierce Resistance / Final Defense / Where the Last Justice Lies	
-82078	0	Recommended: Lv. 75 or Higher<br><br>Difficulty Levels: Normal / Hard / Expert<br><br>Episode Names: Final War in the West / March of Despair / Stroll of God / Hopeless Battle	
+82063	0	Recommended: Lv. 62 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Betrayers' Territory / Pact with the Unblessed / Secret Mission / Into the Trap	
+82064	0	Recommended: Lv. 63 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Blue Armored Vessi / Thirsty Battle / Knight's Guardian Tree / Sacred Battlefield	
+82065	0	Recommended: Lv. 65 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Biological Reaction Lab / Physique Upgrade Diagnostic Room / Experiment Record Storage / Danger Object Isolation Room	
+82066	0	Recommended: Lv. 66 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Underground Cathedral Entrance / Road to Eternal Life / Bless of Feast / Reunion	
+82067	0	Recommended: Lv. 67 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Base of Cults / Downfall of Hero / Justice Hidden by Light / Dawn of Destiny	
+82071	0	Recommended: Lv. 68 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Snowy Mountain / Frozen Battlefield / Cold Grave / White Hell	
+82072	0	Recommended: Lv. 69 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Lower Depth / Top Secret Research / World Resurrection Project / The End of Failure	
+82073	0	Recommended: Lv. 70 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Unreachable Path / Bloody Fight in the Passage / The Lost Voice / Turning Point	
+82074	0	Recommended: Lv. 71 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: City turned into Hell / Pyrophobia / Marching Through Flames / Lord of Fire	
+82075	0	Recommended: Lv. 72 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Blossoming Path / Beginning of Invasion / Path of Fallen Salvation / Flower Road of Desire	
+82076	0	Recommended: Lv. 73 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Lucid Dream of Treason and Passion / Delusion of Wrath and Gluttony / Daydream of Lunacy and Sorrow / Nightmare of Vengeance and Pleasure	
+82077	0	Recommended: Lv. 74 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: March to War / Fierce Resistance / Final Defense / Where the Last Justice Lies	
+82078	0	Recommended: Lv. 75 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Final War in the West / March of Despair / Stroll of God / Hopeless Battle	
 82101	0	Recommended Level: Lv. 55 or higher<br>Boss: Ultimatum<br><br>Golden Citadel is a raid for 1 to 4 players.<br>In Golden Citadel you can obtain various items, including crafting materials for the "Aurate" set, which can be equipped at Lv. 55 or higher.<br>The "Aurate" set is provided in the Reward Package (Lv. 55), so you don't need to go out of your way to obtain it.<br><br>Talk to Ajin in District 6 to enter Golden Citadel.	
 82102	0	Golden Citadel has 4 different halls to clear, and each hall has unique attack patterns.<br><br>Hall of Discord: Boss [Juggernaut] - After a certain period of time, summon Obelisk that uses Self-Destruct Attack.<br>Hall of Chaos: Boss [Pandemonium] - Fire multiple spheres that give 3 kinds of Debuffs.<br>Hall of Aeons: Boss [Eternity] - Erupt lava throughout the map, and gives continuous damages until the Flame Crystal is destroyed.<br>Hall of Depravity: Boss [Apocalypse] - Use blizzard throughout the map and it gives Freezing Debuff. Must press the Heat Switch to gain Frost Resistance Buff.<br>Hall of Ruin: Final Boss [Ultimatum] - Summon the shadows of bosses in previous halls. It will be a difficult battle.	
 82103	0	Recommended Level: Lv. 60 or higher<br>Boss: Big Axe Guy<br><br>Daydream Maze is a Maze for solo play.<br>Defeat the monsters and boss that appear in waves to clear it and earn lots of Zenny and items.<br>All Daydream and Zenny Farming Mazes can be entered up to 7 times per day, and the entry count is shared.<br>(Account limit)<br><br>Talk to Ajin in District 6 to enter Daydream Maze.	
@@ -11317,7 +11317,7 @@ Unkown1	Unkown2	Unkown3
 82106	0	Recommended: Lv. 60 or Higher<br>Boss: Near SoulWorker<br><br>Skyclock Palace is the Maze that 1 ~ 4 Players can challenge as Solo or Party.<br>Battle with the Near SoulWorker in turn. Defeat all of Near SoulWorkers! Gain Tags that provide new options for equipment.<br><br>Skyclock Palace can be entered through NPC [Ajin] in District 6. (Golden Citadel Entry)	
 82107	0	Recommended: Lv. 60 or Higher<br>Boss: Near SoulWorker<br><br>Skyclock Palace is the Maze that 1 ~ 4 Players can challenge as Solo or Party.<br>Battle with the Near SoulWorker in turn. Defeat all of Near SoulWorkers! Enable to gain Tags that provide new options for equipment.<br><br>Skyclock Palace can be entered through NPC [Ajin] in District 6. (Golden Citadel Entry)	
 82108	0	Recommended Level: Lv. 76 or higher<br>Boss: Kent<br><br>The Beyond is a Maze for solo play.<br>Defeat the monsters that appear to earn points, and when you reach a certain amount, a mid-boss appears. Defeating the mid-boss grants a buff, and defeating the final boss "Kent" clears the Maze.<br>Clearing it earns you a tag that can add an option to an accessory.<br>You can enter up to 2 times per day.<br>(Account limit)<br><br>Talk to Arin in Grace City to enter The Beyond.	
-82109	0	Recommended Level: Lv. 60 or higher<br>Boss: Yorhaka<br><br>[Hard] Altar of Void is a raid for 1 to 4 players.<br>Defeat the Void army that appears first, then fight Yorhaka in 3 phases.<br>Clearing it earns various items, including crafting materials for the "Void" set, which can be equipped at Lv. 60 or higher.<br>The "Void" set is provided in the Reward Package (Lv. 60), so you don't need to go out of your way to obtain it.<br><br>Enter [Hard] Altar of Void from Grasscover Camp.	
+82109	0	Recommended Level: Lv. 60 or higher<br>Boss: Yorhaka<br><br>[Very Hard] Altar of Void is a raid for 1 to 4 players.<br>Defeat the Void army that appears first, then fight Yorhaka in 3 phases.<br>Clearing it earns various items, including crafting materials for the "Void" set, which can be equipped at Lv. 60 or higher.<br>The "Void" set is provided in the Reward Package (Lv. 60), so you don't need to go out of your way to obtain it.<br><br>Enter [Very Hard] Altar of Void from Grasscover Camp.	
 82110	0	Recommended Level: Lv. 60 or higher<br>Boss: Yorhaka<br><br>Altar of Void Ex is a raid for 1 to 4 players.<br>Defeat the Void army that appears first, then fight Yorhaka in 3 phases.<br>Yorhaka absorbs melee attacks, and if you are too far away, it leaps to close in quickly and deals near-lethal damage.<br>Clearing it earns various items, including crafting materials for the "Disorders" set, which can be equipped at Lv. 60 or higher.<br>The "Disorders" set is provided in the Reward Package (Lv. 65), so you don't need to go out of your way to obtain it.<br><br>Enter Altar of Void Ex from Grasscover Camp.	
 82111	0	Recommended Level: Lv. 65 or higher<br>Boss: RaphaKumba<br><br>Hidden Hideout is a raid for 1 to 4 players.<br>Fight the sorcerer "RaphaKumba"; clearing it earns various items, including crafting materials for the "Primacy" set, which can be equipped at Lv. 65 or higher.<br>Each time RaphaKumba's HP drops to a certain value, he seals a specific skill, and using a sealed skill forcibly freezes all party members.<br>The "Primacy" set is provided in the Reward Package (Lv. 68), so you don't need to go out of your way to obtain it.<br><br>Enter Hidden Hideout from Dipluce Horizon.	
 82112	0	Recommended Level: Lv. 68 or higher<br>Boss: Lunar Nox<br><br>Luna Fall is a raid for 1 to 8 players.<br>Defeat 2 knights of the Azure Army and the Junk Queen "Lunar Nox" to clear it.<br>The Junk Queen summons 3 of her followers during battle, and if even one joins the Junk Queen, your party is wiped out.<br>Clearing it earns various items, including crafting materials for the "Twilight" set, which can be equipped at Lv. 68 or higher.<br><br>You can enter up to 10 times per day.<br>(Character limit)<br><br>Enter Luna Fall from Dipluce Horizon.	
@@ -11566,7 +11566,7 @@ Unkown1	Unkown2	Unkown3
 41803	0	Return Dash	
 32122	0	Emergency Evade	
 32123	0	Aerial	
-32124	0	Super Armor	
+32124	0	Super Armor 	
 32130	0	Client Level	
 32125	0	Rocco Town	
 32126	0	Candus City	
@@ -11906,7 +11906,7 @@ Unkown1	Unkown2	Unkown3
 5986	0	<font color='#FFFFFF'><font size="30">Tip.</font> Standing on a Circular Floor → Get Massive<br>DMG from Ferdelance → But, gain Powerful Buff	
 5987	0	<font color='#FFFFFF'><font size="30">Tip.</font> Ferdelance regularly scatters dust on players Away From Her.	
 10629	0	Tragedy Fairy	
-78129	0	Hard	
+78129	0	Very Hard	
 78130	0	Expert	
 78131	0	Normal	
 40875	0	Do... not... R... Run Away... W-What did I just...?	
@@ -11942,8 +11942,8 @@ Unkown1	Unkown2	Unkown3
 82152	0	Recommended: Lv. 78 or Higher<br><br>Only birds sing and play in this lonely mountain range... and here is the old railroad track to the lost city that was gone into the Vacuum.	
 82153	0	Recommended Level: Lv. 79 or higher<br>Boss: Ferdelance<br><br>Tragedy Fairy is a raid split into Solo and 1-4 player versions.<br>Entry is unlimited, and you can earn rewards 9 times per week.<br>(Account limit)<br>Reward counts are shared between the Solo and 1-4 player raids; the reward types are the same but the quantities differ.<br><br>Talk to Rona in Arcadia Realm to enter Tragedy Fairy.	
 82154	0	Tragedy Fairy [Solo]	
-82155	0	Tragedy Fairy [Hard]	
-82156	0	Recommended Level: Lv. 79 or higher<br>Boss: Ferdelance<br><br>This is the Solo raid of Tragedy Fairy.<br>Entry is unlimited, and you can earn rewards 9 times per week.<br>(Account limit)<br>Reward counts are shared with the [Hard] difficulty of the 1-4 player raid.<br><br>Talk to Rona in Arcadia Realm to enter Tragedy Fairy.	
+82155	0	Tragedy Fairy [Very Hard]	
+82156	0	Recommended Level: Lv. 79 or higher<br>Boss: Ferdelance<br><br>This is the Solo raid of Tragedy Fairy.<br>Entry is unlimited, and you can earn rewards 9 times per week.<br>(Account limit)<br>Reward counts are shared with the [Very Hard] difficulty of the 1-4 player raid.<br><br>Talk to Rona in Arcadia Realm to enter Tragedy Fairy.	
 82157	0	Recommended: Lv. 79 or Higher<br>Boss: Ferdelance<br><br>Tragedy Fairy Raid - Party (1~4 Players)<br>Tragedy Fairy can be entered without any entry limit. However, Max Reward Limit is 9 times a week. (Acct Limit)<br>[Note] Share the Max Reward Limit with Normal Mode (Solo: 1 Player)<br>The Reward Types are the Same, but the Quantity of Rewards is Different.<br><br>Tragedy Fairy can be entered through NPC [Rona] in Arcadia Realm.	
 82546	0	Nostalgic Weapon	
 82547	0	Nostalgic Gear	
@@ -11952,9 +11952,9 @@ Unkown1	Unkown2	Unkown3
 82550	0	Nostalgic Accessory III	
 82551	0	Nostalgic	
 10658	0	Tragedy Fairy [Solo]	
-10659	0	Tragedy Fairy [Hard]	
+10659	0	Tragedy Fairy [Very Hard]	
 10660	0	Tragedy Fairy [Party]	
-76023	0	Tragedy Fairy [Normal / Hard]	
+76023	0	Tragedy Fairy [Normal / Very Hard]	
 76024	0	Tragedy Fairy [Expert]	
 40889	0	R-Run, No.. Don't Run Away... Stay... with me... Forever...	
 40890	0	DO NOT LOOK AT ME LIKE THAT!	
@@ -11990,7 +11990,7 @@ Unkown1	Unkown2	Unkown3
 54233	0	Failed: Speech Bubble Change	
 54234	0	Cannot be used.	
 82158	0	Tragedy Fairy [Expert]	
-82159	0	Recommended Level: Lv. 79 or higher<br>Boss: Ferdelance<br><br>This is the 1-4 player raid of Tragedy Fairy.<br>Entry is unlimited, and you can earn rewards 7 times per week.<br>(Account limit)<br>Reward counts are not shared with the [N]/[Hard] difficulties.<br>Phase 1 of [EX] Tragedy Fairy has a time limit, and if you cannot clear it within 3 minutes, you cannot advance to Phase 2.<br>On [EX] difficulty you can obtain Familiars, and the "Fairy's Embrace" avatar as a special reward.<br><br>Talk to Rona in Arcadia Realm to enter Tragedy Fairy.	
+82159	0	Recommended Level: Lv. 79 or higher<br>Boss: Ferdelance<br><br>This is the 1-4 player raid of Tragedy Fairy.<br>Entry is unlimited, and you can earn rewards 7 times per week.<br>(Account limit)<br>Reward counts are not shared with the [N]/[Very Hard] difficulties.<br>Phase 1 of [EX] Tragedy Fairy has a time limit, and if you cannot clear it within 3 minutes, you cannot advance to Phase 2.<br>On [EX] difficulty you can obtain Familiars, and the "Fairy's Embrace" avatar as a special reward.<br><br>Talk to Rona in Arcadia Realm to enter Tragedy Fairy.	
 12007	0	Setsuka's Daydream	
 71007	0	Soul Pass Season 7	
 710080	0	Sunny Day Vacation	
@@ -12195,7 +12195,7 @@ Unkown1	Unkown2	Unkown3
 20741	0	When Using Skills (20% Chance): Evade +{0} for [7sec]	
 20742	0	When Using Skills (20% Chance): Recover HP +{0}% (Cooldown: 30sec)	
 20743	0	When Using Skills (20% Chance): Recover SG +{0}% (Cooldown: 30sec)	
-76025	0	Parallel Metronome [Normal / Hard]	
+76025	0	Parallel Metronome [Normal / Very Hard]	
 90023	0	No Options Currently Applied	
 26383	0	More DMG: Parallel Keeper [%]	
 26384	0	DMG Reduction: Parallel Keeper [%]	
@@ -12207,7 +12207,7 @@ Unkown1	Unkown2	Unkown3
 5991	0	<font color='#FFFFFF'><font size="30">Tip.</font> How to Get Rewards: Must defeat Parallel Thing and Doom! Both of Them!	
 10661	0	Parallel Metronome	
 10662	0	Parallel Metronome [Normal]	
-10663	0	Parallel Metronome [Hard]	
+10663	0	Parallel Metronome [Very Hard]	
 40896	0	Get... Lost...	
 40897	0	Kill... You...	
 40898	0	Die... Die... Die...	
@@ -12224,12 +12224,12 @@ Unkown1	Unkown2	Unkown3
 82160	0	Parallel Metronome	
 82161	0	Recommended Level: Lv. 79 or higher<br>Boss: Parallel Thing, Parallel Doom<br><br>Parallel Metronome is a raid split into Solo and 1-4 player versions.<br>Parallel Metronome has unlimited entry, and you can earn rewards 9 times per week. (Account limit)<br>Reward counts are shared between the Solo and 1-4 player raids.<br><br>Talk to Rona in Arcadia Realm to enter Parallel Metronome.	
 82162	0	Parallel Metronome [Normal]	
-82163	0	Recommended Level: Lv. 79 or higher<br>Boss: Parallel Thing, Parallel Doom<br><br>This is the Solo raid of Parallel Metronome.<br>Entry is unlimited, and you can earn rewards 9 times per week. (Account limit)<br>Reward counts are shared with the [Hard] difficulty of the 1-4 player raid.<br><br>Talk to Rona in Arcadia Realm to enter Parallel Metronome.	
-82164	0	Parallel Metronome [Hard]	
+82163	0	Recommended Level: Lv. 79 or higher<br>Boss: Parallel Thing, Parallel Doom<br><br>This is the Solo raid of Parallel Metronome.<br>Entry is unlimited, and you can earn rewards 9 times per week. (Account limit)<br>Reward counts are shared with the [Very Hard] difficulty of the 1-4 player raid.<br><br>Talk to Rona in Arcadia Realm to enter Parallel Metronome.	
+82164	0	Parallel Metronome [Very Hard]	
 82165	0	Recommended: Lv. 79 or Higher<br>Boss: Parallel Thing / Parallel Doom<br><br>Parallel Metronome Raid - Party (1~4 Players)<br>Parallel Metronome can be entered without any entry limit. However, Max Reward Limit is 9 times a week. (Acct Limit)<br>[Note] Share the Max Reward Limit with Normal Mode (Solo: 1 Player) The Reward Types are the Same, but the Quantity of Rewards is Different.<br><br>Parallel Metronome can be entered through NPC [Rona] in Arcadia Realm.	
 82552	0	Parallel Metronome	
 82553	0	Parallel Metronome Spirit	
-39019	0	[Parallel Metronome] Hard Clear Records	
+39019	0	[Parallel Metronome] Very Hard Clear Records	
 65000	0	Damage Contribution	
 65001	0	Skill	
 65002	0	Use (Number)	
@@ -12917,7 +12917,7 @@ Unkown1	Unkown2	Unkown3
 82169	0	Recommended Level: Lv. 82 or higher<br>Boss: Vista<br><br>Vile Predator is a Squad Raid split into Solo and 1-12 player versions.<br>Entry is unlimited, and you can earn rewards 5 times per week (limit 2 per day). (Account limit)<br>Reward counts are shared between the Solo and 1-12 player raids; the reward types are the same but the quantities differ.<br>Enter Vile Predator through Raid Recruitment.	
 82170	0	Vile Predator [Solo]	
 82171	0	Vile Predator [Party]	
-82172	0	Recommended Level: Lv. 82 or higher<br>Boss: Vista<br><br>This is the Solo Squad Raid of Vile Predator.<br>Entry is unlimited, and you can earn rewards 5 times per week (limit 2 per day). (Account limit)<br>Reward counts are shared with the 1-12 player [Hard] difficulty.<br>Enter Vile Predator through Raid Recruitment.	
+82172	0	Recommended Level: Lv. 82 or higher<br>Boss: Vista<br><br>This is the Solo Squad Raid of Vile Predator.<br>Entry is unlimited, and you can earn rewards 5 times per week (limit 2 per day). (Account limit)<br>Reward counts are shared with the 1-12 player [Very Hard] difficulty.<br>Enter Vile Predator through Raid Recruitment.	
 82173	0	Recommended Level: Lv. 82 or higher<br>Boss: Vista<br><br>This is the 1-12 player Squad Raid of Vile Predator.<br>Entry is unlimited, and you can earn rewards 5 times per week (limit 2 per day). (Account limit)<br>Reward counts are shared with the Solo [N] difficulty.<br>Enter Vile Predator through Raid Recruitment.	
 89000	0	Combat Support Skill is used by {0}.	
 89001	0	Available Combat Support Skills	
@@ -13025,7 +13025,7 @@ Unkown1	Unkown2	Unkown3
 88095	0	Maze [{0}]: Cleared<br>[{2}] is applied to the Maze [{1}].	
 88096	0	Maze [{0}]: Unlocked	
 88097	0	Boss {0}'s HP: Less Than 50%	
-88098	0	[Warning] {0}: Not Much Time Left	
+88098	0	[Warning] {0}: Not Much Time Left 	
 52721	0	Failed to Begin [Raid]: Please Join a Squad Group.	
 52722	0	Failed to Begin [Raid]: You are Not a Squad Leader.	
 52723	0	Failed: [Raid] is already in progress.	
@@ -13288,7 +13288,7 @@ Unkown1	Unkown2	Unkown3
 230540	0	Corrupted Savior of Star [Dhana]	
 9150301	0	Orca's Idol	
 76027	0	Collateral Damage [Solo / Party]	
-76028	0	Collateral Damage [Hard]-[N] Count Shared	
+76028	0	Collateral Damage [Very Hard]-[N] Count Shared	
 10194	0	EP2.5. Prelude to War	
 76203	0	When Ayame hears of Vista's defeat by Heitz and the SoulWorkers, Orca's leader Belletto is put into action on her orders. With the SoulWorkers and Air Force going against Belletto, Arcadia Realm is engulfed in war.	
 10692	0	Collateral Damage	
@@ -13304,12 +13304,12 @@ Unkown1	Unkown2	Unkown3
 6201	0	<font color='#FFFFFF'><font size="30">Tip.</font> You can avoid Belletto's jump attack by jumping along with him.	
 6202	0	<font color='#FFFFFF'><font size="30">Tip.</font> The more of one of Belletto's attacks you take, the more the damage is split.	
 6203	0	<font color='#FFFFFF'><font size="30">Tip.</font> When enemies are far away, Belletto always uses wide-area attacks.	
-39067	0	Collateral Damage [Hard] Phase 2 Clear	
+39067	0	Collateral Damage [Very Hard] Phase 2 Clear	
 39068	0	{0}	
 20912	0	Successful Critical Hits: More DMG to Boss / Named +[2%] (Cooldown: 1sec / Max Stack: 20 / Reset on Death)	
-82174	0	Recommended Level: Lv. 82 or higher<br>Boss: Belletto<br><br>This is the Solo raid of Collateral Damage.<br>Collateral Damage [N] has a weekly entry limit of 8. (Account limit)<br>Reward counts are shared with the [Hard] difficulty of the 1-4 player raid.<br>Talk to Rona in Arcadia Realm to enter Collateral Damage.	
-82175	0	Recommended Level: Lv. 82 or higher<br>Boss: Belletto<br><br>This is the 1-4 player raid of Collateral Damage.<br>Collateral Damage [Hard] has a weekly entry limit of 8. (Account limit)<br>Reward counts are shared with the [N] difficulty of the Solo raid.<br>Talk to Rona in Arcadia Realm to enter Collateral Damage.	
-82176	0	Recommended Level: Lv. 82 or higher<br>Boss: Belletto<br><br>Collateral Damage is a raid split into Solo and 1-4 player versions.<br>Collateral Damage shares entry counts between [N] and [Hard]. (Account limit)<br>The reward types are the same, but the reward drop rates differ.<br>Orca's Idol "Lugman Avatar Random Box" drops with a set chance only when you clear Phase 2 on [Hard] difficulty.<br>Talk to Rona in Arcadia Realm to enter Collateral Damage.	
+82174	0	Recommended Level: Lv. 82 or higher<br>Boss: Belletto<br><br>This is the Solo raid of Collateral Damage.<br>Collateral Damage [N] has a weekly entry limit of 8. (Account limit)<br>Reward counts are shared with the [Very Hard] difficulty of the 1-4 player raid.<br>Talk to Rona in Arcadia Realm to enter Collateral Damage.	
+82175	0	Recommended Level: Lv. 82 or higher<br>Boss: Belletto<br><br>This is the 1-4 player raid of Collateral Damage.<br>Collateral Damage [Very Hard] has a weekly entry limit of 8. (Account limit)<br>Reward counts are shared with the [N] difficulty of the Solo raid.<br>Talk to Rona in Arcadia Realm to enter Collateral Damage.	
+82176	0	Recommended Level: Lv. 82 or higher<br>Boss: Belletto<br><br>Collateral Damage is a raid split into Solo and 1-4 player versions.<br>Collateral Damage shares entry counts between [N] and [Very Hard]. (Account limit)<br>The reward types are the same, but the reward drop rates differ.<br>Orca's Idol "Lugman Avatar Random Box" drops with a set chance only when you clear Phase 2 on [Very Hard] difficulty.<br>Talk to Rona in Arcadia Realm to enter Collateral Damage.	
 82562	0	Trahison	
 82563	0	Trahison Weapon I	
 82564	0	Trahison Weapon II	
@@ -14304,7 +14304,7 @@ Unkown1	Unkown2	Unkown3
 41954	0	Something is over there!	
 41955	0	…	
 19866	0	Swallow Bullet	
-19867	0	Belletto Straight	
+19867	0	Barrett Straight	
 19868	0	Satellite	
 19869	0	DestroNail	
 19870	0	Trollsverd	
@@ -14317,7 +14317,7 @@ Unkown1	Unkown2	Unkown3
 710140	0	Last Origin: Vargr	
 710141	0	Last Origin: Constantia S2	
 710142	0	Last Origin: Fenrir	
-710143	0	Last Origin: Moonbit	
+710143	0	Last Origin: Moonbit 	
 20356	0	The objective is extermination. If you follow my orders, there won't be any problems.	
 20357	0	The objective is extermination. If you follow my orders, there won't be any problems.	
 20350	0	Bori, come here~	
@@ -14628,13 +14628,13 @@ Unkown1	Unkown2	Unkown3
 1004001	0	Increases the number of projectiles for Quadra Blow.	
 1004002	0	When using Fusion Armor, restores 100% HP to allies (Cooldown: 60s).	
 1004003	0	Increases Rapid Puncher's channeling duration by 20%.	
-1004004	0	Bullet Straight can be used 1 additional time for a set duration.	
+1004004	0	Barrett Straight can be used 1 additional time for a set duration.	
 1004005	0	Increases Counter Attack's damage by 30%.	
 1004006	0	When using Spirit Surge, pulls monsters in a very wide area.	
 1004007	0	Fires an energy orb when using Spirit Shooter.	
 1004008	0	When using Perfect Combination, uses an additional Boost Shield to deal additional damage.	
 1004009	0	Grants Invincibility while using Rapid Puncher.	
-1004010	0	When using Bullet Straight, creates a zone at the dash location that deals additional damage.	
+1004010	0	When using Barrett Straight, creates a zone at the dash location that deals additional damage.	
 1004011	0	When using Fusion Armor, restores 100% SG to allies (Cooldown: 60s).	
 1004012	0	Counter Attack can be used 1 additional time for a set duration.	
 1004013	0	Further increases the number of projectiles for Quadra Blow.	
@@ -14646,7 +14646,7 @@ Unkown1	Unkown2	Unkown3
 1004019	0	Increases Rapid Puncher's channeling duration by 50%. Also increases hit speed and deals powerful additional damage on the final attack.	
 1004020	0	When using Fusion Armor, restores 100 SV to allies (Cooldown: 60s).	
 1004021	0	Heavy Drop can be used up to 5 times for a set duration.	
-1004022	0	Increases Bullet Straight's damage by 100%, and can be used up to 2 times for a set duration.	
+1004022	0	Increases Barrett Straight's damage by 100%, and can be used up to 2 times for a set duration.	
 1004023	0	Counter Attack changes to trigger automatic counter, and casting speed becomes faster.	
 1004024	0	Quadra Blow can be used up to 4 times for a set duration.	
 1004025	0	Triggers a powerful massive explosion on the final attack of Perfect Combination, dealing additional damage.	
