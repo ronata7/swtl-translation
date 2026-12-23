@@ -1692,9 +1692,9 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 9604	Sharp Strike II	Super Armor Break +[20%] for [10sec]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_SGPassive2	Sharp Strike	
 9605	Sharp Strike III	Super Armor Break +[30%] for [10sec]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_SGPassive2	Sharp Strike	
 9606	Gap	-	Icon/Buff/Icon_Common_Debuff_Taboo_Skill	0	
-9607	Dreamscape I [ SELF ]	Penetration +[3%] & Attack Speed +[1%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Individual)	
-9608	Dreamscape II [ SELF ]	Penetration +[6%] & Attack Speed +[3%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Individual)	
-9609	Dreamscape III [ SELF ]	Penetration +[10%] & Attack Speed +[5%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Individual)	
+9607	Dreamscape I [ SELF ]	Penetration +[3%] & Attack Speed +[1%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Self)	
+9608	Dreamscape II [ SELF ]	Penetration +[6%] & Attack Speed +[3%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Self)	
+9609	Dreamscape III [ SELF ]	Penetration +[10%] & Attack Speed +[5%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape	Dreamscape (Self)	
 9610	Dreamscape I [ TEAM ]	Penetration +[1%] & Attack Speed +[1%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape_A	Dreamscape (Party)	
 9611	Dreamscape II [ TEAM ]	Penetration +[3%] & Attack Speed +[3%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape_A	Dreamscape (Party)	
 9612	Dreamscape III [ TEAM ]	Penetration +[5%] & Attack Speed +[5%]	Icon/Skill/Phantomwaltz/Icon_Phantomwaltz_Skill_Dreamscape_A	Dreamscape (Party)	
@@ -1973,3 +1973,8 @@ Unkown1	Unkown2	Unkown3	Unkown4	Unkown5
 46049	Core - Save Energy	Invincible for 3s	Icon/Buff/CoreI_03	Core - Save Energy	
 46018	Core - Fusion Armor	Recover 100% HP (Cooldown: 60s)	Icon/Buff/CoreD_02	Core - Fusion Armor	
 46019	Core - Fusion Armor	Recover 100% SG (Cooldown: 60s)	Icon/Buff/CoreD_03	Core - Fusion Armor	
+42518	Seed of Erosion I	Poison that seeped into the body eats away at the flesh and awakens hidden power.<br>The further the erosion progresses, the greater the power gained, but death follows when the body reaches its limit.<br>(More DMG: Boss / Named +5%. Dies at 5 stacks)	Icon/Buff/Death_Aura_01	Seed of Erosion I	
+42519	Seed of Erosion II	Poison that seeped into the body eats away at the flesh and awakens hidden power.<br>The further the erosion progresses, the greater the power gained, but death follows when the body reaches its limit.<br>(More DMG: Boss / Named +15%. Dies at 5 stacks)	Icon/Buff/Death_Aura_02	Seed of Erosion II	
+42520	Seed of Erosion III	Poison that seeped into the body eats away at the flesh and awakens hidden power.<br>The further the erosion progresses, the greater the power gained, but death follows when the body reaches its limit.<br>(More DMG: Boss / Named +30%. Dies at 5 stacks)	Icon/Buff/Death_Aura_03	Seed of Erosion III	
+42521	Seed of Erosion IV	Poison that seeped into the body eats away at the flesh and awakens hidden power.<br>The further the erosion progresses, the greater the power gained, but death follows when the body reaches its limit.<br>(More DMG: Boss / Named +50%. Dies at 5 stacks)	Icon/Buff/Death_Aura_04	Seed of Erosion IV	
+42522	Seed of Erosion V	The body has reached its limit, leading to death.	Icon/Buff/Death_Aura_05	Seed of Erosion V	
