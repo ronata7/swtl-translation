@@ -2132,7 +2132,7 @@ Unkown1	Unkown2	Unkown3
 18750	0	The Player has been asked for verification.<br>Please wait a moment!	
 18751	0	The Player has been verified.<br>Please wait a moment!	
 18752	0	The server list is being checked.<br>Please wait a moment.	
-18753	0	No server currently Available.	
+18753	0	No server available.	
 18754	0	All servers are currently overloaded.<br>Try again later.<br>Please select another server.	
 18755	0	Char. purchase limit	
 18756	0	Acc. purchase limit	
@@ -10304,7 +10304,7 @@ Unkown1	Unkown2	Unkown3
 18618	0	Reload	
 18619	0	Snaking Shotgun	
 18620	0	Acid Gas	
-18621	0	Bust Driver	
+18621	0	Burst Driver	
 18622	0	Plague Bomb	
 18623	0	Honey Bee	
 18624	0	Close Quarters Combat	
@@ -11262,7 +11262,7 @@ Unkown1	Unkown2	Unkown3
 82003	0	Tower of Greed	
 82004	0	Best Showtime	
 82005	0	Last Carnival	
-82006	0	Altar of Void [Expert]	
+82006	0	Altar of Void [EX]	
 82007	0	Broken Savior [Hard]	
 82011	0	Recommended: Lv. 2 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Awakening / Skulking Predators / Rescue Mission / Wolf of Greed	
 82012	0	Recommended: Lv. 6 or Higher<br><br>Difficulty Levels: Normal / Very Hard / Expert<br><br>Episode Names: Puppet's Legion / Soulless / Indomitable / Giant of Disaster	
@@ -11955,7 +11955,7 @@ Unkown1	Unkown2	Unkown3
 10659	0	Tragedy Fairy [Very Hard]	
 10660	0	Tragedy Fairy [Party]	
 76023	0	Tragedy Fairy [Normal / Very Hard]	
-76024	0	Tragedy Fairy [Expert]	
+76024	0	Tragedy Fairy [EX]	
 40889	0	R-Run, No.. Don't Run Away... Stay... with me... Forever...	
 40890	0	DO NOT LOOK AT ME LIKE THAT!	
 40891	0	Bring Me Your Vitality! ...Oh, Thank you for Sharing...!	
@@ -11989,7 +11989,7 @@ Unkown1	Unkown2	Unkown3
 54232	0	Speech Bubble: Not Found / Not Existed	
 54233	0	Failed: Speech Bubble Change	
 54234	0	Cannot be used.	
-82158	0	Tragedy Fairy [Expert]	
+82158	0	Tragedy Fairy [EX]	
 82159	0	Recommended Level: Lv. 79 or higher<br>Boss: Ferdelance<br><br>This is the 1-4 player raid of Tragedy Fairy.<br>Entry is unlimited, and you can earn rewards 7 times per week.<br>(Account limit)<br>Reward counts are not shared with the [N]/[Very Hard] difficulties.<br>Phase 1 of [EX] Tragedy Fairy has a time limit, and if you cannot clear it within 3 minutes, you cannot advance to Phase 2.<br>On [EX] difficulty you can obtain Familiars, and the "Fairy's Embrace" avatar as a special reward.<br><br>Talk to Rona in Arcadia Realm to enter Tragedy Fairy.	
 12007	0	Setsuka's Daydream	
 71007	0	Soul Pass Season 7	
@@ -13087,7 +13087,7 @@ Unkown1	Unkown2	Unkown3
 191632	0	[Vicious Woodpecker - Final Strike] Damage per Hit +[5%]	
 191633	0	[Supernova - Overcharge] Total Damage +[5%]	
 191634	0	[Ascending Tornado - Movement] Total Damage +[5%]	
-191635	0	[Bust Driver - Alter Mode] Total Damage +[5%]	
+191635	0	[Burst Driver - Alter Mode] Total Damage +[5%]	
 191636	0	[Last Strike - Aftermath] Total Damage +[5%]	
 191637	0	[DestroNail] Total Damage +[5%]	
 191638	0	[Blade Waltz] Damage per Hit +[5%]	
@@ -13294,11 +13294,11 @@ Unkown1	Unkown2	Unkown3
 10692	0	Collateral Damage	
 10693	0	Collateral Damage [Solo]	
 10694	0	Collateral Damage [Party]	
-10695	0	Collateral Damage [Expert]	
+10695	0	Collateral Damage [EX]	
 10696	0	Collateral Damage	
 10697	0	Collateral Damage [Solo]	
 10698	0	Collateral Damage [Party]	
-10699	0	Collateral Damage [Expert]	
+10699	0	Collateral Damage [EX]	
 10700	0	Collateral Damage [Ranking]	
 6200	0	<font color='#FFFFFF'><font size="30">Tip.</font> If you do not defeat Belletto within the time limit, you cannot enter Phase 2.	
 6201	0	<font color='#FFFFFF'><font size="30">Tip.</font> You can avoid Belletto's jump attack by jumping along with him.	
@@ -13798,7 +13798,7 @@ Unkown1	Unkown2	Unkown3
 10905	0	Broken Savior Hero	
 10906	0	Broken Savior Hero [Solo]	
 10907	0	Broken Savior Hero [Party]	
-10908	0	Broken Savior Hero [Expert]	
+10908	0	Broken Savior Hero [EX]	
 10909	0	* Required Soul Retention: 400<br>* Broken Savior: Hero [Solo] is a 1-player weekly raid.<br><br>Having won the battle against the SoulWorkers, Tenebris eliminated the weak under his creed that "power is justice."<br>It is a world where those who could not accept Desire Energy were removed and only his worshippers survived.<br><br>The survivors organized a resistance against Tenebris,<br>but after losing the SoulWorkers, their strongest force, the situation is dire.<br><br>Then one day... the SoulWorkers who should have died appear before Tenebris.	
 9111140	0	Another Justice Wings	
 48563	0	Looking at this, it seems the rainbow bridge will be crossed once again.	
